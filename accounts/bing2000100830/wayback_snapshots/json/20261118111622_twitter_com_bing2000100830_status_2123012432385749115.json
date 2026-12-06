@@ -1,0 +1,296 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2122803487545110528"
+      ],
+      "media_source_tweet_id": [
+        "2122803497414345084"
+      ]
+    },
+    "author_id": "1243590342911410176",
+    "conversation_id": "2123012432385749115",
+    "created_at": "2026-11-18T11:16:22.000Z",
+    "display_text_range": [
+      0,
+      44
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-18T12:16:22.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123012432385749115"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 19,
+          "id": "1332381790028386305",
+          "start": 3,
+          "username": "SatiricalCookie"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/jHM1tTg90c",
+          "end": 44,
+          "expanded_url": "https://x.com/SatiricalCookie/status/2122803497414345084/video/1",
+          "media_key": "13_2122803487545110528",
+          "start": 21,
+          "url": "https://t.co/jHM1tTg90c"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123012432385749115",
+    "lang": "zxx",
+    "media_metadata": [
+      {
+        "media_key": "13_2122803487545110528"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 157
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122803497414345084",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @SatiricalCookie: https://t.co/jHM1tTg90c"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 8266,
+        "height": 458,
+        "media_key": "13_2122803487545110528",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2122803487545110528/img/40rMaY1PAXfOA4Ui.jpg",
+        "public_metrics": {
+          "view_count": 38792
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2122803487545110528/vid/avc1/282x270/C0ASizjVe8srWdrx.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2122803487545110528/vid/avc1/480x458/8i98eLzzun_dNzjO.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2122803487545110528/pl/hS5spzX7sbNd8ihF.m3u8"
+          }
+        ],
+        "width": 480
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2122803487545110528"
+          ],
+          "media_source_tweet_id": [
+            "2122803497414345084"
+          ]
+        },
+        "author_id": "1243590342911410176",
+        "conversation_id": "2123012432385749115",
+        "created_at": "2026-11-18T11:16:22.000Z",
+        "display_text_range": [
+          0,
+          44
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T12:16:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123012432385749115"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 19,
+              "id": "1332381790028386305",
+              "start": 3,
+              "username": "SatiricalCookie"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/jHM1tTg90c",
+              "end": 44,
+              "expanded_url": "https://x.com/SatiricalCookie/status/2122803497414345084/video/1",
+              "media_key": "13_2122803487545110528",
+              "start": 21,
+              "url": "https://t.co/jHM1tTg90c"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123012432385749115",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "13_2122803487545110528"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 157
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122803497414345084",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @SatiricalCookie: https://t.co/jHM1tTg90c"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2122803487545110528"
+          ]
+        },
+        "author_id": "1332381790028386305",
+        "conversation_id": "2122803497414345084",
+        "created_at": "2026-11-17T21:26:08.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T22:26:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122803497414345084"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/jHM1tTg90c",
+              "end": 23,
+              "expanded_url": "https://x.com/SatiricalCookie/status/2122803497414345084/video/1",
+              "media_key": "13_2122803487545110528",
+              "start": 0,
+              "url": "https://t.co/jHM1tTg90c"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122803497414345084",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "13_2122803487545110528"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 387,
+          "impression_count": 58306,
+          "like_count": 4576,
+          "quote_count": 0,
+          "reply_count": 4,
+          "retweet_count": 157
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/jHM1tTg90c"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-03-27T17:27:10.000Z",
+        "description": "世界还有很多值得我们逃避的东西。",
+        "id": "1243590342911410176",
+        "is_identity_verified": false,
+        "location": "可以躲起来的软软的地方",
+        "most_recent_tweet_id": "2123012432385749115",
+        "name": "饼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1243590342911410176/1762679177",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043756949473497088/uBMN18oS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1046,
+          "following_count": 1483,
+          "like_count": 75529,
+          "listed_count": 1,
+          "media_count": 134,
+          "tweet_count": 5356
+        },
+        "url": "",
+        "username": "bing2000100830",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-11-27T17:52:33.000Z",
+        "description": "posting whatever but mainly shitpost | DM for credit or removal\n\ni also repost bs sometimes (usually Fate art)",
+        "id": "1332381790028386305",
+        "is_identity_verified": false,
+        "location": "basement",
+        "most_recent_tweet_id": "2123005212633731495",
+        "name": "SatiricalCookie",
+        "pinned_tweet_id": "2081992585212809459",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1332381790028386305/1670454263",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2062160105190141952/-mONx6yI_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2404,
+          "following_count": 111,
+          "like_count": 310786,
+          "listed_count": 9,
+          "media_count": 4422,
+          "tweet_count": 5000
+        },
+        "url": "",
+        "username": "SatiricalCookie",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

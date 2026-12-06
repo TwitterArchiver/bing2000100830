@@ -1,0 +1,329 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2115390145130369024"
+      ],
+      "media_source_tweet_id": [
+        "2115390154399707601"
+      ]
+    },
+    "author_id": "1243590342911410176",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2115945684759388331",
+    "created_at": "2026-10-29T23:15:38.000Z",
+    "display_text_range": [
+      0,
+      43
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-30T00:15:38.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2115945684759388331"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1727578327970656256",
+          "start": 3,
+          "username": "rukaru06"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/KeXzvqyxW5",
+          "end": 43,
+          "expanded_url": "https://x.com/rukaru06/status/2115390154399707601/photo/1",
+          "media_key": "3_2115390145130369024",
+          "start": 20,
+          "url": "https://t.co/KeXzvqyxW5"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115945684759388331",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2115390145130369024"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 380
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115390154399707601",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @rukaru06: え……！？ https://t.co/KeXzvqyxW5"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 4096,
+        "media_key": "3_2115390145130369024",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVtgIRHbkAAJu8m.jpg",
+        "width": 4096
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2115390145130369024"
+          ],
+          "media_source_tweet_id": [
+            "2115390154399707601"
+          ]
+        },
+        "author_id": "1243590342911410176",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2115945684759388331",
+        "created_at": "2026-10-29T23:15:38.000Z",
+        "display_text_range": [
+          0,
+          43
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-30T00:15:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115945684759388331"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1727578327970656256",
+              "start": 3,
+              "username": "rukaru06"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/KeXzvqyxW5",
+              "end": 43,
+              "expanded_url": "https://x.com/rukaru06/status/2115390154399707601/photo/1",
+              "media_key": "3_2115390145130369024",
+              "start": 20,
+              "url": "https://t.co/KeXzvqyxW5"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115945684759388331",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2115390145130369024"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 380
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115390154399707601",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @rukaru06: え……！？ https://t.co/KeXzvqyxW5"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2115390145130369024"
+          ]
+        },
+        "author_id": "1727578327970656256",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2115390154399707601",
+        "created_at": "2026-10-28T10:28:09.000Z",
+        "display_text_range": [
+          0,
+          5
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-28T11:28:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115390154399707601"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/KeXzvqyxW5",
+              "end": 29,
+              "expanded_url": "https://x.com/rukaru06/status/2115390154399707601/photo/1",
+              "media_key": "3_2115390145130369024",
+              "start": 6,
+              "url": "https://t.co/KeXzvqyxW5"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115390154399707601",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2115390145130369024"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 129,
+          "impression_count": 19538,
+          "like_count": 2418,
+          "quote_count": 8,
+          "reply_count": 0,
+          "retweet_count": 380
+        },
+        "reply_settings": "everyone",
+        "text": "え……！？ https://t.co/KeXzvqyxW5"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-03-27T17:27:10.000Z",
+        "description": "世界还有很多值得我们逃避的东西。",
+        "id": "1243590342911410176",
+        "is_identity_verified": false,
+        "location": "可以躲起来的软软的地方",
+        "most_recent_tweet_id": "2115945698583810449",
+        "name": "饼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1243590342911410176/1762679177",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043756949473497088/uBMN18oS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1020,
+          "following_count": 1447,
+          "like_count": 71527,
+          "listed_count": 0,
+          "media_count": 131,
+          "tweet_count": 4926
+        },
+        "url": "",
+        "username": "bing2000100830",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-11-23T06:42:36.000Z",
+        "description": "いんたーねっとえんじぇるのしんじゃᰔᩚ                                  💍あり裏垢 @yayysr",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 66,
+                "start": 59,
+                "username": "yayysr"
+              }
+            ]
+          }
+        },
+        "id": "1727578327970656256",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2115430223512764897",
+        "name": "るかる",
+        "pinned_tweet_id": "2074146357594697801",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1727578327970656256/1766456546",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2003283056598388736/O41eK01h_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 141,
+          "following_count": 38,
+          "like_count": 895,
+          "listed_count": 0,
+          "media_count": 84,
+          "tweet_count": 468
+        },
+        "url": "",
+        "username": "rukaru06",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

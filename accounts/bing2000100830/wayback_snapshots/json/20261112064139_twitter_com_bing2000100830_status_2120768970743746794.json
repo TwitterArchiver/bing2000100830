@@ -1,0 +1,219 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1243590342911410176",
+    "conversation_id": "2120768970743746794",
+    "created_at": "2026-11-12T06:41:39.000Z",
+    "display_text_range": [
+      0,
+      48
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-12T07:41:39.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2120768970743746794"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1202327152907165701",
+          "start": 3,
+          "username": "tofamzzz"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120768970743746794",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 381
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120591273790677476",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @tofamzzz: I hope I die in my sleep tonight 🙂"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1243590342911410176",
+        "conversation_id": "2120768970743746794",
+        "created_at": "2026-11-12T06:41:39.000Z",
+        "display_text_range": [
+          0,
+          48
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-12T07:41:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120768970743746794"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1202327152907165701",
+              "start": 3,
+              "username": "tofamzzz"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120768970743746794",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 381
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120591273790677476",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @tofamzzz: I hope I die in my sleep tonight 🙂"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1202327152907165701",
+        "conversation_id": "2120591273790677476",
+        "created_at": "2026-11-11T18:55:33.000Z",
+        "display_text_range": [
+          0,
+          34
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-11T19:55:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120591273790677476"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/yabaleftonline…",
+              "end": 58,
+              "expanded_url": "https://twitter.com/yabaleftonline/status/2120529560781406616",
+              "start": 35,
+              "url": "https://t.co/P0DennvIHc"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120591273790677476",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 63,
+          "impression_count": 43957,
+          "like_count": 2154,
+          "quote_count": 22,
+          "reply_count": 66,
+          "retweet_count": 381
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120529560781406616",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "I hope I die in my sleep tonight 🙂 https://t.co/P0DennvIHc"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-03-27T17:27:10.000Z",
+        "description": "世界还有很多值得我们逃避的东西。",
+        "id": "1243590342911410176",
+        "is_identity_verified": false,
+        "location": "可以躲起来的软软的地方",
+        "most_recent_tweet_id": "2120768970743746794",
+        "name": "饼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1243590342911410176/1762679177",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043756949473497088/uBMN18oS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1022,
+          "following_count": 1454,
+          "like_count": 74312,
+          "listed_count": 0,
+          "media_count": 132,
+          "tweet_count": 5229
+        },
+        "url": "",
+        "username": "bing2000100830",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2019-12-04T20:42:00.000Z",
+        "description": "misanthropist",
+        "id": "1202327152907165701",
+        "is_identity_verified": false,
+        "location": "Royal Niger Company Territory",
+        "most_recent_tweet_id": "2120760247681700107",
+        "name": "oni",
+        "pinned_tweet_id": "2120291257847046357",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1202327152907165701/1784073885",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2091222467607973888/u-WfxwWb_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1538,
+          "following_count": 2196,
+          "like_count": 12630,
+          "listed_count": 0,
+          "media_count": 655,
+          "tweet_count": 10966
+        },
+        "url": "",
+        "username": "tofamzzz",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

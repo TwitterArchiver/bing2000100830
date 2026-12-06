@@ -1,0 +1,545 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2111896094204436480",
+        "3_2111896094158282752",
+        "3_2111896094162460673"
+      ],
+      "media_source_tweet_id": [
+        "2111896130543862187",
+        "2111896130543862187",
+        "2111896130543862187"
+      ]
+    },
+    "author_id": "1243590342911410176",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Top level interests and hobbies groupings, like Food or Travel",
+          "id": "65",
+          "name": "Interests and Hobbies Vertical"
+        },
+        "entity": {
+          "id": "1280550787207147521",
+          "name": "Arts & culture"
+        }
+      },
+      {
+        "domain": {
+          "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+          "id": "66",
+          "name": "Interests and Hobbies Category"
+        },
+        "entity": {
+          "description": "Cosplay",
+          "id": "1047106191829028865",
+          "name": "Cosplay"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Cosplay",
+          "id": "1047106191829028865",
+          "name": "Cosplay"
+        }
+      }
+    ],
+    "conversation_id": "2111976303847145546",
+    "created_at": "2026-10-19T00:22:44.000Z",
+    "display_text_range": [
+      0,
+      119
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-19T01:22:44.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111976303847145546"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 59,
+          "start": 39,
+          "tag": "NEEDY_GIRL_OVERDOSE"
+        },
+        {
+          "end": 75,
+          "start": 60,
+          "tag": "NEEDY_GIRL_pic"
+        },
+        {
+          "end": 83,
+          "start": 77,
+          "tag": "あめちゃん"
+        },
+        {
+          "end": 95,
+          "start": 85,
+          "tag": "cosplayer"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1830213377052037120",
+          "start": 3,
+          "username": "jiu_yokki"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/En8uFZ0wyJ",
+          "end": 119,
+          "expanded_url": "https://x.com/jiu_yokki/status/2111896130543862187/photo/1",
+          "media_key": "3_2111896094204436480",
+          "start": 96,
+          "url": "https://t.co/En8uFZ0wyJ"
+        },
+        {
+          "display_url": "pic.x.com/En8uFZ0wyJ",
+          "end": 119,
+          "expanded_url": "https://x.com/jiu_yokki/status/2111896130543862187/photo/1",
+          "media_key": "3_2111896094158282752",
+          "start": 96,
+          "url": "https://t.co/En8uFZ0wyJ"
+        },
+        {
+          "display_url": "pic.x.com/En8uFZ0wyJ",
+          "end": 119,
+          "expanded_url": "https://x.com/jiu_yokki/status/2111896130543862187/photo/1",
+          "media_key": "3_2111896094162460673",
+          "start": 96,
+          "url": "https://t.co/En8uFZ0wyJ"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111976303847145546",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2111896094204436480"
+      },
+      {
+        "media_key": "3_2111896094158282752"
+      },
+      {
+        "media_key": "3_2111896094162460673"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 3
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111896130543862187",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @jiu_yokki: 「愛とデータが彼女の精神的な栄養なんだよ。」\n\n#NEEDY_GIRL_OVERDOSE #NEEDY_GIRL_pic \n#あめちゃん  #cosplayer https://t.co/En8uFZ0wyJ"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1962,
+        "media_key": "3_2111896094204436480",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU72TvGXIAA4Fmz.jpg",
+        "width": 1472
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2111896094158282752",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU72Tu7W4AAFSo2.jpg",
+        "width": 1536
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2111896094162460673",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU72Tu8WoAE7g8-.jpg",
+        "width": 1536
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2111896094204436480",
+            "3_2111896094158282752",
+            "3_2111896094162460673"
+          ],
+          "media_source_tweet_id": [
+            "2111896130543862187",
+            "2111896130543862187",
+            "2111896130543862187"
+          ]
+        },
+        "author_id": "1243590342911410176",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "id": "1280550787207147521",
+              "name": "Arts & culture"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Cosplay",
+              "id": "1047106191829028865",
+              "name": "Cosplay"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Cosplay",
+              "id": "1047106191829028865",
+              "name": "Cosplay"
+            }
+          }
+        ],
+        "conversation_id": "2111976303847145546",
+        "created_at": "2026-10-19T00:22:44.000Z",
+        "display_text_range": [
+          0,
+          119
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-19T01:22:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111976303847145546"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 59,
+              "start": 39,
+              "tag": "NEEDY_GIRL_OVERDOSE"
+            },
+            {
+              "end": 75,
+              "start": 60,
+              "tag": "NEEDY_GIRL_pic"
+            },
+            {
+              "end": 83,
+              "start": 77,
+              "tag": "あめちゃん"
+            },
+            {
+              "end": 95,
+              "start": 85,
+              "tag": "cosplayer"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1830213377052037120",
+              "start": 3,
+              "username": "jiu_yokki"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/En8uFZ0wyJ",
+              "end": 119,
+              "expanded_url": "https://x.com/jiu_yokki/status/2111896130543862187/photo/1",
+              "media_key": "3_2111896094204436480",
+              "start": 96,
+              "url": "https://t.co/En8uFZ0wyJ"
+            },
+            {
+              "display_url": "pic.x.com/En8uFZ0wyJ",
+              "end": 119,
+              "expanded_url": "https://x.com/jiu_yokki/status/2111896130543862187/photo/1",
+              "media_key": "3_2111896094158282752",
+              "start": 96,
+              "url": "https://t.co/En8uFZ0wyJ"
+            },
+            {
+              "display_url": "pic.x.com/En8uFZ0wyJ",
+              "end": 119,
+              "expanded_url": "https://x.com/jiu_yokki/status/2111896130543862187/photo/1",
+              "media_key": "3_2111896094162460673",
+              "start": 96,
+              "url": "https://t.co/En8uFZ0wyJ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111976303847145546",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2111896094204436480"
+          },
+          {
+            "media_key": "3_2111896094158282752"
+          },
+          {
+            "media_key": "3_2111896094162460673"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 3
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111896130543862187",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @jiu_yokki: 「愛とデータが彼女の精神的な栄養なんだよ。」\n\n#NEEDY_GIRL_OVERDOSE #NEEDY_GIRL_pic \n#あめちゃん  #cosplayer https://t.co/En8uFZ0wyJ"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2111896094204436480",
+            "3_2111896094158282752",
+            "3_2111896094162460673"
+          ]
+        },
+        "author_id": "1830213377052037120",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "id": "1280550787207147521",
+              "name": "Arts & culture"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Cosplay",
+              "id": "1047106191829028865",
+              "name": "Cosplay"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Cosplay",
+              "id": "1047106191829028865",
+              "name": "Cosplay"
+            }
+          }
+        ],
+        "conversation_id": "2111896130543862187",
+        "created_at": "2026-10-18T19:04:09.000Z",
+        "display_text_range": [
+          0,
+          80
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-18T20:04:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111896130543862187"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 44,
+              "start": 24,
+              "tag": "NEEDY_GIRL_OVERDOSE"
+            },
+            {
+              "end": 60,
+              "start": 45,
+              "tag": "NEEDY_GIRL_pic"
+            },
+            {
+              "end": 68,
+              "start": 62,
+              "tag": "あめちゃん"
+            },
+            {
+              "end": 80,
+              "start": 70,
+              "tag": "cosplayer"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/En8uFZ0wyJ",
+              "end": 104,
+              "expanded_url": "https://x.com/jiu_yokki/status/2111896130543862187/photo/1",
+              "media_key": "3_2111896094204436480",
+              "start": 81,
+              "url": "https://t.co/En8uFZ0wyJ"
+            },
+            {
+              "display_url": "pic.x.com/En8uFZ0wyJ",
+              "end": 104,
+              "expanded_url": "https://x.com/jiu_yokki/status/2111896130543862187/photo/1",
+              "media_key": "3_2111896094158282752",
+              "start": 81,
+              "url": "https://t.co/En8uFZ0wyJ"
+            },
+            {
+              "display_url": "pic.x.com/En8uFZ0wyJ",
+              "end": 104,
+              "expanded_url": "https://x.com/jiu_yokki/status/2111896130543862187/photo/1",
+              "media_key": "3_2111896094162460673",
+              "start": 81,
+              "url": "https://t.co/En8uFZ0wyJ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111896130543862187",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2111896094204436480"
+          },
+          {
+            "media_key": "3_2111896094158282752"
+          },
+          {
+            "media_key": "3_2111896094162460673"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 4,
+          "impression_count": 671,
+          "like_count": 68,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 3
+        },
+        "reply_settings": "everyone",
+        "text": "「愛とデータが彼女の精神的な栄養なんだよ。」\n\n#NEEDY_GIRL_OVERDOSE #NEEDY_GIRL_pic \n#あめちゃん  #cosplayer https://t.co/En8uFZ0wyJ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-03-27T17:27:10.000Z",
+        "description": "世界还有很多值得我们逃避的东西。",
+        "id": "1243590342911410176",
+        "is_identity_verified": false,
+        "location": "可以躲起来的软软的地方",
+        "most_recent_tweet_id": "2111976303847145546",
+        "name": "饼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1243590342911410176/1762679177",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043756949473497088/uBMN18oS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1021,
+          "following_count": 1447,
+          "like_count": 70089,
+          "listed_count": 2,
+          "media_count": 130,
+          "tweet_count": 4781
+        },
+        "url": "",
+        "username": "bing2000100830",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-09-01T11:57:39.000Z",
+        "description": "叫我小玖就好｜精分｜躁郁\ndm欢迎 互关直fo看成分回",
+        "id": "1830213377052037120",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2111909757921436118",
+        "name": "Namida",
+        "pinned_tweet_id": "2109426636550451616",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1830213377052037120/1785736374",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109292207249281024/WcpMihSm_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 678,
+          "following_count": 335,
+          "like_count": 3252,
+          "listed_count": 0,
+          "media_count": 189,
+          "tweet_count": 1093
+        },
+        "url": "",
+        "username": "jiu_yokki",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

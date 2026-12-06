@@ -1,0 +1,435 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2117643704353656832"
+      ],
+      "media_source_tweet_id": [
+        "2117643933346075135"
+      ]
+    },
+    "author_id": "1243590342911410176",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Top level interests and hobbies groupings, like Food or Travel",
+          "id": "65",
+          "name": "Interests and Hobbies Vertical"
+        },
+        "entity": {
+          "id": "1280550787207147521",
+          "name": "Arts & culture"
+        }
+      },
+      {
+        "domain": {
+          "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+          "id": "66",
+          "name": "Interests and Hobbies Category"
+        },
+        "entity": {
+          "description": "Cosplay",
+          "id": "1047106191829028865",
+          "name": "Cosplay"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Cosplay",
+          "id": "1047106191829028865",
+          "name": "Cosplay"
+        }
+      }
+    ],
+    "conversation_id": "2117757335288651927",
+    "created_at": "2026-11-03T23:14:29.000Z",
+    "display_text_range": [
+      0,
+      66
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-04T00:14:29.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2117757335288651927"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 31,
+          "start": 23,
+          "tag": "cosplay"
+        },
+        {
+          "end": 42,
+          "start": 32,
+          "tag": "NEEDY_pic"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1894345033391759360",
+          "start": 3,
+          "username": "FirusanUwU"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/rVqA89Mt2P",
+          "end": 66,
+          "expanded_url": "https://x.com/FirusanUwU/status/2117643933346075135/photo/1",
+          "media_key": "3_2117643704353656832",
+          "start": 43,
+          "url": "https://t.co/rVqA89Mt2P"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117757335288651927",
+    "lang": "und",
+    "media_metadata": [
+      {
+        "media_key": "3_2117643704353656832"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 7
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117643933346075135",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @FirusanUwU: Ame ❤︎\n#cosplay #NEEDY_pic https://t.co/rVqA89Mt2P"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1280,
+        "media_key": "3_2117643704353656832",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWNhurbXkAA5k06.jpg",
+        "width": 788
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2117643704353656832"
+          ],
+          "media_source_tweet_id": [
+            "2117643933346075135"
+          ]
+        },
+        "author_id": "1243590342911410176",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "id": "1280550787207147521",
+              "name": "Arts & culture"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Cosplay",
+              "id": "1047106191829028865",
+              "name": "Cosplay"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Cosplay",
+              "id": "1047106191829028865",
+              "name": "Cosplay"
+            }
+          }
+        ],
+        "conversation_id": "2117757335288651927",
+        "created_at": "2026-11-03T23:14:29.000Z",
+        "display_text_range": [
+          0,
+          66
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T00:14:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117757335288651927"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 31,
+              "start": 23,
+              "tag": "cosplay"
+            },
+            {
+              "end": 42,
+              "start": 32,
+              "tag": "NEEDY_pic"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1894345033391759360",
+              "start": 3,
+              "username": "FirusanUwU"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/rVqA89Mt2P",
+              "end": 66,
+              "expanded_url": "https://x.com/FirusanUwU/status/2117643933346075135/photo/1",
+              "media_key": "3_2117643704353656832",
+              "start": 43,
+              "url": "https://t.co/rVqA89Mt2P"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117757335288651927",
+        "lang": "und",
+        "media_metadata": [
+          {
+            "media_key": "3_2117643704353656832"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 7
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117643933346075135",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @FirusanUwU: Ame ❤︎\n#cosplay #NEEDY_pic https://t.co/rVqA89Mt2P"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2117643704353656832"
+          ]
+        },
+        "author_id": "1894345033391759360",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "id": "1280550787207147521",
+              "name": "Arts & culture"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Cosplay",
+              "id": "1047106191829028865",
+              "name": "Cosplay"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Cosplay",
+              "id": "1047106191829028865",
+              "name": "Cosplay"
+            }
+          }
+        ],
+        "conversation_id": "2117643933346075135",
+        "created_at": "2026-11-03T15:43:52.000Z",
+        "display_text_range": [
+          0,
+          26
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-03T16:43:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117643933346075135"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 15,
+              "start": 7,
+              "tag": "cosplay"
+            },
+            {
+              "end": 26,
+              "start": 16,
+              "tag": "NEEDY_pic"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/rVqA89Mt2P",
+              "end": 50,
+              "expanded_url": "https://x.com/FirusanUwU/status/2117643933346075135/photo/1",
+              "media_key": "3_2117643704353656832",
+              "start": 27,
+              "url": "https://t.co/rVqA89Mt2P"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117643933346075135",
+        "lang": "und",
+        "media_metadata": [
+          {
+            "media_key": "3_2117643704353656832"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 37,
+          "impression_count": 1101,
+          "like_count": 180,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 7
+        },
+        "reply_settings": "everyone",
+        "text": "Ame ❤︎\n#cosplay #NEEDY_pic https://t.co/rVqA89Mt2P"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-03-27T17:27:10.000Z",
+        "description": "世界还有很多值得我们逃避的东西。",
+        "id": "1243590342911410176",
+        "is_identity_verified": false,
+        "location": "可以躲起来的软软的地方",
+        "most_recent_tweet_id": "2117757335288651927",
+        "name": "饼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1243590342911410176/1762679177",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043756949473497088/uBMN18oS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1017,
+          "following_count": 1448,
+          "like_count": 72501,
+          "listed_count": 0,
+          "media_count": 131,
+          "tweet_count": 5053
+        },
+        "url": "",
+        "username": "bing2000100830",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-02-25T11:13:50.000Z",
+        "description": "Gaming and taking cute pics that feel cozy and comfy",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "linktr.ee/Firu_san",
+                "end": 23,
+                "expanded_url": "http://linktr.ee/Firu_san",
+                "start": 0,
+                "url": "https://t.co/xpUmdAtPfe"
+              }
+            ]
+          }
+        },
+        "id": "1894345033391759360",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2117643933346075135",
+        "name": "Firu",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1894345033391759360/1740482358",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1894346351892201472/G--6AYCu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1868,
+          "following_count": 50,
+          "like_count": 3039,
+          "listed_count": 5,
+          "media_count": 549,
+          "tweet_count": 600
+        },
+        "url": "https://t.co/xpUmdAtPfe",
+        "username": "FirusanUwU",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

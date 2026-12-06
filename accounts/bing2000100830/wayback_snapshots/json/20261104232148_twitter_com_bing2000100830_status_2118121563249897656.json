@@ -1,0 +1,310 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1243590342911410176",
+    "conversation_id": "2118121563249897656",
+    "created_at": "2026-11-04T23:21:48.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-05T00:21:48.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2118121563249897656"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1166327291548450816",
+          "start": 3,
+          "username": "gilescor3y"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118121563249897656",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 6
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118090504197853557",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @gilescor3y: Ame chan! I’ve never digitally drawn before so pls give me tips 💗 (the picture on the right is the reference I used :P) #Ne…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2118090496421527552",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWT4FZlWAAAfM4k.jpg",
+        "width": 1536
+      },
+      {
+        "height": 725,
+        "media_key": "3_2118090496379621376",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWT4FZbWkAA_kyd.jpg",
+        "width": 735
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1243590342911410176",
+        "conversation_id": "2118121563249897656",
+        "created_at": "2026-11-04T23:21:48.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T00:21:48.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118121563249897656"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1166327291548450816",
+              "start": 3,
+              "username": "gilescor3y"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118121563249897656",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 6
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118090504197853557",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @gilescor3y: Ame chan! I’ve never digitally drawn before so pls give me tips 💗 (the picture on the right is the reference I used :P) #Ne…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2118090496421527552",
+            "3_2118090496379621376"
+          ]
+        },
+        "author_id": "1166327291548450816",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Social causes",
+              "id": "1074751614123008000",
+              "name": "Social causes"
+            }
+          }
+        ],
+        "conversation_id": "2118090504197853557",
+        "created_at": "2026-11-04T21:18:23.000Z",
+        "display_text_range": [
+          0,
+          188
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T22:18:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118090504197853557"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 142,
+              "start": 120,
+              "tag": "NeedyStreamerOverload"
+            },
+            {
+              "end": 151,
+              "start": 143,
+              "tag": "AmeChan"
+            },
+            {
+              "end": 170,
+              "start": 152,
+              "tag": "NeedyGirlOverdose"
+            },
+            {
+              "end": 178,
+              "start": 171,
+              "tag": "kangel"
+            },
+            {
+              "end": 183,
+              "start": 179,
+              "tag": "NSO"
+            },
+            {
+              "end": 188,
+              "start": 184,
+              "tag": "NGO"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/dax7QrXMbl",
+              "end": 212,
+              "expanded_url": "https://x.com/gilescor3y/status/2118090504197853557/photo/1",
+              "media_key": "3_2118090496421527552",
+              "start": 189,
+              "url": "https://t.co/dax7QrXMbl"
+            },
+            {
+              "display_url": "pic.x.com/dax7QrXMbl",
+              "end": 212,
+              "expanded_url": "https://x.com/gilescor3y/status/2118090504197853557/photo/1",
+              "media_key": "3_2118090496379621376",
+              "start": 189,
+              "url": "https://t.co/dax7QrXMbl"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118090504197853557",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2118090496421527552"
+          },
+          {
+            "media_key": "3_2118090496379621376"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 182,
+          "like_count": 13,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 6
+        },
+        "reply_settings": "everyone",
+        "text": "Ame chan! I’ve never digitally drawn before so pls give me tips 💗 (the picture on the right is the reference I used :P) #NeedyStreamerOverload #AmeChan #NeedyGirlOverdose #kangel #NSO #NGO https://t.co/dax7QrXMbl"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-03-27T17:27:10.000Z",
+        "description": "世界还有很多值得我们逃避的东西。",
+        "id": "1243590342911410176",
+        "is_identity_verified": false,
+        "location": "可以躲起来的软软的地方",
+        "most_recent_tweet_id": "2118121563249897656",
+        "name": "饼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1243590342911410176/1762679177",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043756949473497088/uBMN18oS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1013,
+          "following_count": 1448,
+          "like_count": 72912,
+          "listed_count": 0,
+          "media_count": 131,
+          "tweet_count": 5115
+        },
+        "url": "",
+        "username": "bing2000100830",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2019-08-27T12:31:19.000Z",
+        "description": "pussy so fat they shame me on #edtwt",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 36,
+                "start": 30,
+                "tag": "edtwt"
+              }
+            ]
+          }
+        },
+        "id": "1166327291548450816",
+        "is_identity_verified": false,
+        "location": "tilted towers",
+        "most_recent_tweet_id": "2118116456776769994",
+        "name": "melissa",
+        "pinned_tweet_id": "1378987385929744384",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1166327291548450816/1793264039",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115728670748778496/fJK-Zhzj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6,
+          "following_count": 23,
+          "like_count": 161,
+          "listed_count": 0,
+          "media_count": 3,
+          "tweet_count": 8
+        },
+        "url": "",
+        "username": "gilescor3y",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

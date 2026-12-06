@@ -1,0 +1,240 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1243590342911410176",
+    "conversation_id": "2109300660386861268",
+    "created_at": "2026-10-11T15:10:41.000Z",
+    "display_text_range": [
+      0,
+      25
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-11T16:10:41.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2109300660386861268"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 21,
+          "start": 17,
+          "tag": "드친소"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1824365018886049798",
+          "start": 3,
+          "username": "angelverace"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109300660386861268",
+    "lang": "ko",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 6
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109285609022062941",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @angelverace: #드친소 니디걸"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1243590342911410176",
+        "conversation_id": "2109300660386861268",
+        "created_at": "2026-10-11T15:10:41.000Z",
+        "display_text_range": [
+          0,
+          25
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-11T16:10:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109300660386861268"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 21,
+              "start": 17,
+              "tag": "드친소"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1824365018886049798",
+              "start": 3,
+              "username": "angelverace"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109300660386861268",
+        "lang": "ko",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 6
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109285609022062941",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @angelverace: #드친소 니디걸"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1824365018886049798",
+        "conversation_id": "2109285609022062941",
+        "created_at": "2026-10-11T14:10:52.000Z",
+        "display_text_range": [
+          0,
+          8
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-11T15:10:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2109285609022062941"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 4,
+              "start": 0,
+              "tag": "드친소"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "x.com/angelverace/st…",
+              "end": 32,
+              "expanded_url": "https://twitter.com/angelverace/status/2066451886673404045",
+              "start": 9,
+              "url": "https://t.co/t7VZ4WS7T9"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109285609022062941",
+        "lang": "ko",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3,
+          "impression_count": 860,
+          "like_count": 60,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 6
+        },
+        "referenced_tweets": [
+          {
+            "id": "2066451886673404045",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "#드친소 니디걸 https://t.co/t7VZ4WS7T9"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-03-27T17:27:10.000Z",
+        "description": "世界还有很多值得我们逃避的东西。",
+        "id": "1243590342911410176",
+        "is_identity_verified": false,
+        "location": "可以躲起来的软软的地方",
+        "most_recent_tweet_id": "2109300660386861268",
+        "name": "饼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1243590342911410176/1762679177",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043756949473497088/uBMN18oS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1023,
+          "following_count": 1448,
+          "like_count": 69167,
+          "listed_count": 2,
+          "media_count": 130,
+          "tweet_count": 4659
+        },
+        "url": "",
+        "username": "bing2000100830",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-08-16T08:38:18.000Z",
+        "description": "用法用量を守って楽しくインターネット",
+        "id": "1824365018886049798",
+        "is_identity_verified": false,
+        "location": "oc x canon 夢",
+        "most_recent_tweet_id": "2109289738863858169",
+        "name": "໊",
+        "pinned_tweet_id": "1977010155805196320",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1824365018886049798/1740417477",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2090838812041875456/vIdX73LP_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2055,
+          "following_count": 6,
+          "like_count": 64,
+          "listed_count": 1,
+          "media_count": 14,
+          "tweet_count": 27
+        },
+        "url": "",
+        "username": "angelverace",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

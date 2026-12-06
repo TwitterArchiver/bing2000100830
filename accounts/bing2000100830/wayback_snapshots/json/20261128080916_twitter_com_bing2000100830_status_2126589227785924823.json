@@ -1,0 +1,418 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2126261206629691392"
+      ],
+      "media_source_tweet_id": [
+        "2126261218902237273"
+      ]
+    },
+    "author_id": "1243590342911410176",
+    "conversation_id": "2126589227785924823",
+    "created_at": "2026-11-28T08:09:16.000Z",
+    "display_text_range": [
+      0,
+      111
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-28T09:09:16.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126589227785924823"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 37,
+          "start": 17,
+          "tag": "NEEDY_GIRL_OVERDOSE"
+        },
+        {
+          "end": 50,
+          "start": 40,
+          "tag": "地雷系と繋がりたい"
+        },
+        {
+          "end": 57,
+          "start": 51,
+          "tag": "病み垢女子"
+        },
+        {
+          "end": 64,
+          "start": 58,
+          "tag": "自撮り界隈"
+        },
+        {
+          "end": 68,
+          "start": 65,
+          "tag": "门槛"
+        },
+        {
+          "end": 73,
+          "start": 69,
+          "tag": "门槛妹"
+        },
+        {
+          "end": 77,
+          "start": 74,
+          "tag": "纯绿"
+        },
+        {
+          "end": 81,
+          "start": 78,
+          "tag": "陪聊"
+        },
+        {
+          "end": 87,
+          "start": 82,
+          "tag": "电子女友"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 11,
+          "id": "2108419575704657920",
+          "start": 3,
+          "username": "zlyxdtd"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/dqbFDGlIxX",
+          "end": 111,
+          "expanded_url": "https://x.com/zlyxdtd/status/2126261218902237273/photo/1",
+          "media_key": "3_2126261206629691392",
+          "start": 88,
+          "url": "https://t.co/dqbFDGlIxX"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126589227785924823",
+    "lang": "qme",
+    "media_metadata": [
+      {
+        "media_key": "3_2126261206629691392"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 6
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126261218902237273",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @zlyxdtd: ✡️\n #NEEDY_GIRL_OVERDOSE  \n#地雷系と繋がりたい #病み垢女子 #自撮り界隈 #门槛 #门槛妹 #纯绿 #陪聊 #电子女友 https://t.co/dqbFDGlIxX"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2126261206629691392",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYH_TVDbMAAhBzr.jpg",
+        "width": 1536
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2126261206629691392"
+          ],
+          "media_source_tweet_id": [
+            "2126261218902237273"
+          ]
+        },
+        "author_id": "1243590342911410176",
+        "conversation_id": "2126589227785924823",
+        "created_at": "2026-11-28T08:09:16.000Z",
+        "display_text_range": [
+          0,
+          111
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T09:09:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126589227785924823"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 37,
+              "start": 17,
+              "tag": "NEEDY_GIRL_OVERDOSE"
+            },
+            {
+              "end": 50,
+              "start": 40,
+              "tag": "地雷系と繋がりたい"
+            },
+            {
+              "end": 57,
+              "start": 51,
+              "tag": "病み垢女子"
+            },
+            {
+              "end": 64,
+              "start": 58,
+              "tag": "自撮り界隈"
+            },
+            {
+              "end": 68,
+              "start": 65,
+              "tag": "门槛"
+            },
+            {
+              "end": 73,
+              "start": 69,
+              "tag": "门槛妹"
+            },
+            {
+              "end": 77,
+              "start": 74,
+              "tag": "纯绿"
+            },
+            {
+              "end": 81,
+              "start": 78,
+              "tag": "陪聊"
+            },
+            {
+              "end": 87,
+              "start": 82,
+              "tag": "电子女友"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2108419575704657920",
+              "start": 3,
+              "username": "zlyxdtd"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/dqbFDGlIxX",
+              "end": 111,
+              "expanded_url": "https://x.com/zlyxdtd/status/2126261218902237273/photo/1",
+              "media_key": "3_2126261206629691392",
+              "start": 88,
+              "url": "https://t.co/dqbFDGlIxX"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126589227785924823",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2126261206629691392"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 6
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126261218902237273",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @zlyxdtd: ✡️\n #NEEDY_GIRL_OVERDOSE  \n#地雷系と繋がりたい #病み垢女子 #自撮り界隈 #门槛 #门槛妹 #纯绿 #陪聊 #电子女友 https://t.co/dqbFDGlIxX"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2126261206629691392"
+          ]
+        },
+        "author_id": "2108419575704657920",
+        "conversation_id": "2126261218902237273",
+        "created_at": "2026-11-27T10:25:53.000Z",
+        "display_text_range": [
+          0,
+          74
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T11:25:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126261218902237273"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 24,
+              "start": 4,
+              "tag": "NEEDY_GIRL_OVERDOSE"
+            },
+            {
+              "end": 37,
+              "start": 27,
+              "tag": "地雷系と繋がりたい"
+            },
+            {
+              "end": 44,
+              "start": 38,
+              "tag": "病み垢女子"
+            },
+            {
+              "end": 51,
+              "start": 45,
+              "tag": "自撮り界隈"
+            },
+            {
+              "end": 55,
+              "start": 52,
+              "tag": "门槛"
+            },
+            {
+              "end": 60,
+              "start": 56,
+              "tag": "门槛妹"
+            },
+            {
+              "end": 64,
+              "start": 61,
+              "tag": "纯绿"
+            },
+            {
+              "end": 68,
+              "start": 65,
+              "tag": "陪聊"
+            },
+            {
+              "end": 74,
+              "start": 69,
+              "tag": "电子女友"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/dqbFDGlIxX",
+              "end": 98,
+              "expanded_url": "https://x.com/zlyxdtd/status/2126261218902237273/photo/1",
+              "media_key": "3_2126261206629691392",
+              "start": 75,
+              "url": "https://t.co/dqbFDGlIxX"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126261218902237273",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2126261206629691392"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3,
+          "impression_count": 945,
+          "like_count": 47,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 6
+        },
+        "reply_settings": "everyone",
+        "text": "✡️\n #NEEDY_GIRL_OVERDOSE  \n#地雷系と繋がりたい #病み垢女子 #自撮り界隈 #门槛 #门槛妹 #纯绿 #陪聊 #电子女友 https://t.co/dqbFDGlIxX"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-03-27T17:27:10.000Z",
+        "description": "世界还有很多值得我们逃避的东西",
+        "id": "1243590342911410176",
+        "is_identity_verified": false,
+        "location": "Northeast Asisa",
+        "most_recent_tweet_id": "2126589227785924823",
+        "name": "饼",
+        "pinned_tweet_id": "2126034069511442610",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1243590342911410176/1762679177",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043756949473497088/uBMN18oS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1103,
+          "following_count": 1557,
+          "like_count": 79936,
+          "listed_count": 2,
+          "media_count": 138,
+          "tweet_count": 5737
+        },
+        "url": "",
+        "username": "bing2000100830",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-09T04:50:52.000Z",
+        "description": "すべてのかわいいものが好きです🎀",
+        "id": "2108419575704657920",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2126581898315252105",
+        "name": "hanami",
+        "pinned_tweet_id": "2123315488466047295",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2108419575704657920/1795379675",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2125997477019164672/_hzZNznO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 596,
+          "following_count": 19,
+          "like_count": 352,
+          "listed_count": 1,
+          "media_count": 86,
+          "tweet_count": 428
+        },
+        "url": "",
+        "username": "zlyxdtd",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

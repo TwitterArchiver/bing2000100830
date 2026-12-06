@@ -1,0 +1,541 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1243590342911410176",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+          "id": "1557696802391859201",
+          "name": "Entertainment & Leisure Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "A genre for books, like Fiction",
+          "id": "85",
+          "name": "Book Genre"
+        },
+        "entity": {
+          "description": "Comics",
+          "id": "847521144173350912",
+          "name": "Comics"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "839544274442051584",
+          "name": "Entertainment"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Comics",
+          "id": "847521144173350912",
+          "name": "Comics"
+        }
+      }
+    ],
+    "conversation_id": "2126575239358521655",
+    "created_at": "2026-11-28T07:13:41.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-28T08:13:41.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126575239358521655"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1790319108875227136",
+          "start": 3,
+          "username": "needygirl_o"
+        },
+        {
+          "end": 55,
+          "id": "150283751",
+          "start": 39,
+          "username": "choboraunyopomi"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126575239358521655",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 74
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126511653113995599",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @needygirl_o: ✝　第15話　✝\n\nちょぼらうにょぽみ先生（@choboraunyopomi）の漫画\n『NEEDY GIRL OVERDOSE 絶対革命病病事変 ミッドナイト配信LOVE♡ †ピをしあわせにする100の方法†』\n\n超てんちゃんが連れてきた意外な…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1528,
+        "media_key": "3_2126511650542911488",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYLjFFVXAAAPwMH.jpg",
+        "width": 1080
+      },
+      {
+        "height": 1528,
+        "media_key": "3_2126511650601676800",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYLjFFjXsAAeBbC.jpg",
+        "width": 1080
+      },
+      {
+        "height": 1528,
+        "media_key": "3_2126511650479988736",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYLjFFGW4AAvZCR.jpg",
+        "width": 1080
+      },
+      {
+        "height": 1528,
+        "media_key": "3_2126511650459033600",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYLjFFBXIAAy7p5.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1243590342911410176",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A genre for books, like Fiction",
+              "id": "85",
+              "name": "Book Genre"
+            },
+            "entity": {
+              "description": "Comics",
+              "id": "847521144173350912",
+              "name": "Comics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "839544274442051584",
+              "name": "Entertainment"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Comics",
+              "id": "847521144173350912",
+              "name": "Comics"
+            }
+          }
+        ],
+        "conversation_id": "2126575239358521655",
+        "created_at": "2026-11-28T07:13:41.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T08:13:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126575239358521655"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1790319108875227136",
+              "start": 3,
+              "username": "needygirl_o"
+            },
+            {
+              "end": 55,
+              "id": "150283751",
+              "start": 39,
+              "username": "choboraunyopomi"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126575239358521655",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 74
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126511653113995599",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @needygirl_o: ✝　第15話　✝\n\nちょぼらうにょぽみ先生（@choboraunyopomi）の漫画\n『NEEDY GIRL OVERDOSE 絶対革命病病事変 ミッドナイト配信LOVE♡ †ピをしあわせにする100の方法†』\n\n超てんちゃんが連れてきた意外な…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2126511650542911488",
+            "3_2126511650601676800",
+            "3_2126511650479988736",
+            "3_2126511650459033600"
+          ]
+        },
+        "author_id": "1790319108875227136",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A genre for books, like Fiction",
+              "id": "85",
+              "name": "Book Genre"
+            },
+            "entity": {
+              "description": "Comics",
+              "id": "847521144173350912",
+              "name": "Comics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "839544274442051584",
+              "name": "Entertainment"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Comics",
+              "id": "847521144173350912",
+              "name": "Comics"
+            }
+          }
+        ],
+        "conversation_id": "2126511653113995599",
+        "created_at": "2026-11-28T03:01:01.000Z",
+        "display_text_range": [
+          0,
+          143
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T04:01:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126511653113995599"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 137,
+              "start": 132,
+              "tag": "病病事変"
+            },
+            {
+              "end": 143,
+              "start": 138,
+              "tag": "ニディガ"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 38,
+              "id": "150283751",
+              "start": 22,
+              "username": "choboraunyopomi"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/BYgfnugVkA",
+              "end": 167,
+              "expanded_url": "https://x.com/needygirl_o/status/2126511653113995599/photo/1",
+              "media_key": "3_2126511650542911488",
+              "start": 144,
+              "url": "https://t.co/BYgfnugVkA"
+            },
+            {
+              "display_url": "pic.x.com/BYgfnugVkA",
+              "end": 167,
+              "expanded_url": "https://x.com/needygirl_o/status/2126511653113995599/photo/2",
+              "media_key": "3_2126511650601676800",
+              "start": 144,
+              "url": "https://t.co/BYgfnugVkA"
+            },
+            {
+              "display_url": "pic.x.com/BYgfnugVkA",
+              "end": 167,
+              "expanded_url": "https://x.com/needygirl_o/status/2126511653113995599/photo/3",
+              "media_key": "3_2126511650479988736",
+              "start": 144,
+              "url": "https://t.co/BYgfnugVkA"
+            },
+            {
+              "display_url": "pic.x.com/BYgfnugVkA",
+              "end": 167,
+              "expanded_url": "https://x.com/needygirl_o/status/2126511653113995599/photo/4",
+              "media_key": "3_2126511650459033600",
+              "start": 144,
+              "url": "https://t.co/BYgfnugVkA"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126511653113995599",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2126511650542911488"
+          },
+          {
+            "media_key": "3_2126511650601676800"
+          },
+          {
+            "media_key": "3_2126511650479988736"
+          },
+          {
+            "media_key": "3_2126511650459033600"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 55,
+          "impression_count": 35541,
+          "like_count": 504,
+          "quote_count": 4,
+          "reply_count": 2,
+          "retweet_count": 74
+        },
+        "reply_settings": "everyone",
+        "text": "✝　第15話　✝\n\nちょぼらうにょぽみ先生（@choboraunyopomi）の漫画\n『NEEDY GIRL OVERDOSE 絶対革命病病事変 ミッドナイト配信LOVE♡ †ピをしあわせにする100の方法†』\n\n超てんちゃんが連れてきた意外な人物とは……？🐴\n\n#病病事変 #ニディガ https://t.co/BYgfnugVkA"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-03-27T17:27:10.000Z",
+        "description": "世界还有很多值得我们逃避的东西",
+        "id": "1243590342911410176",
+        "is_identity_verified": false,
+        "location": "Northeast Asisa",
+        "most_recent_tweet_id": "2126575239358521655",
+        "name": "饼",
+        "pinned_tweet_id": "2126034069511442610",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1243590342911410176/1762679177",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043756949473497088/uBMN18oS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1102,
+          "following_count": 1555,
+          "like_count": 79869,
+          "listed_count": 2,
+          "media_count": 138,
+          "tweet_count": 5734
+        },
+        "url": "",
+        "username": "bing2000100830",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-05-14T09:52:26.000Z",
+        "description": "最強配信者（インターネット・エンジェル）と暮らすADV「NEEDY GIRL OVERDOSE」（ニディガと呼ぶ人もいるよ！）の公式アカウントです。\nYouTube：https://t.co/BKpkQo5DFg\nお問い合わせ：https://t.co/nXwN8xhR49",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "youtube.com/@wssplayground",
+                "end": 106,
+                "expanded_url": "https://www.youtube.com/@wssplayground",
+                "start": 83,
+                "url": "https://t.co/BKpkQo5DFg"
+              },
+              {
+                "display_url": "angelkawaii.com",
+                "end": 137,
+                "expanded_url": "https://angelkawaii.com/",
+                "start": 114,
+                "url": "https://t.co/nXwN8xhR49"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "whysoserious.jp/needy/",
+                "end": 23,
+                "expanded_url": "https://whysoserious.jp/needy/",
+                "start": 0,
+                "url": "https://t.co/M5DW5V8xeX"
+              }
+            ]
+          }
+        },
+        "id": "1790319108875227136",
+        "is_identity_verified": true,
+        "most_recent_tweet_id": "2126511654783340730",
+        "name": "NEEDY GIRL Official",
+        "pinned_tweet_id": "2121800363615703283",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1790319108875227136/1715680819",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1790321034090147840/ohWusD8Z_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 64982,
+          "following_count": 8,
+          "like_count": 48,
+          "listed_count": 80,
+          "media_count": 854,
+          "tweet_count": 1472
+        },
+        "url": "https://t.co/M5DW5V8xeX",
+        "username": "needygirl_o",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2010-05-31T15:02:53.000Z",
+        "description": "🍀一児の母です💝マジキチ（マジで貴重な）4コマを描いているらしい。FXで有り金全部溶かした顔の人。あいまいみー・ソメラちゃん・弱酸性MA・叛逆のニジガサキ・ホロじょい・リヴェルン・ピース×２・ 病病事変・バじゃなくて、etc…■お仕事は📧nyopomi@yahoo.co.jp",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "choboraunyopomi.blog.jp",
+                "end": 23,
+                "expanded_url": "https://choboraunyopomi.blog.jp/",
+                "start": 0,
+                "url": "https://t.co/qPiudA63v1"
+              }
+            ]
+          }
+        },
+        "id": "150283751",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2126544389808013471",
+        "name": "ちょぼらうにょぽみ",
+        "pinned_tweet_id": "968086119962169344",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/150283751/1780062586",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2060379172086898688/bKZicFBG_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 114303,
+          "following_count": 0,
+          "like_count": 3696,
+          "listed_count": 1202,
+          "media_count": 2227,
+          "tweet_count": 15537
+        },
+        "url": "https://t.co/qPiudA63v1",
+        "username": "choboraunyopomi",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

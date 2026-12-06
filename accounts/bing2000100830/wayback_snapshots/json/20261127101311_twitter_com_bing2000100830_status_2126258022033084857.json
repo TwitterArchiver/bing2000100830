@@ -1,0 +1,329 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2125936314369392640"
+      ],
+      "media_source_tweet_id": [
+        "2125936326503452936"
+      ]
+    },
+    "author_id": "1243590342911410176",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "id": "10045225402",
+          "name": "X"
+        }
+      }
+    ],
+    "conversation_id": "2126258022033084857",
+    "created_at": "2026-11-27T10:13:11.000Z",
+    "display_text_range": [
+      0,
+      86
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-27T11:13:11.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126258022033084857"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1750259925324865536",
+          "start": 3,
+          "username": "skibidinoir"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/mJV9LcE6uw",
+          "end": 86,
+          "expanded_url": "https://x.com/skibidinoir/status/2125936326503452936/photo/1",
+          "media_key": "3_2125936314369392640",
+          "start": 63,
+          "url": "https://t.co/mJV9LcE6uw"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126258022033084857",
+    "lang": "fr",
+    "media_metadata": [
+      {
+        "media_key": "3_2125936314369392640"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 2537
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125936326503452936",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @skibidinoir: Quand mes mutus tweet des trucs problématique https://t.co/mJV9LcE6uw"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 666,
+        "media_key": "3_2125936314369392640",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYDX0HEXQAAIyYH.jpg",
+        "width": 959
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125936314369392640"
+          ],
+          "media_source_tweet_id": [
+            "2125936326503452936"
+          ]
+        },
+        "author_id": "1243590342911410176",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10045225402",
+              "name": "X"
+            }
+          }
+        ],
+        "conversation_id": "2126258022033084857",
+        "created_at": "2026-11-27T10:13:11.000Z",
+        "display_text_range": [
+          0,
+          86
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T11:13:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126258022033084857"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1750259925324865536",
+              "start": 3,
+              "username": "skibidinoir"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/mJV9LcE6uw",
+              "end": 86,
+              "expanded_url": "https://x.com/skibidinoir/status/2125936326503452936/photo/1",
+              "media_key": "3_2125936314369392640",
+              "start": 63,
+              "url": "https://t.co/mJV9LcE6uw"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126258022033084857",
+        "lang": "fr",
+        "media_metadata": [
+          {
+            "media_key": "3_2125936314369392640"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 2537
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125936326503452936",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @skibidinoir: Quand mes mutus tweet des trucs problématique https://t.co/mJV9LcE6uw"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125936314369392640"
+          ]
+        },
+        "author_id": "1750259925324865536",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10045225402",
+              "name": "X"
+            }
+          }
+        ],
+        "conversation_id": "2125936326503452936",
+        "created_at": "2026-11-26T12:54:52.000Z",
+        "display_text_range": [
+          0,
+          45
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T13:54:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125936326503452936"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/mJV9LcE6uw",
+              "end": 69,
+              "expanded_url": "https://x.com/skibidinoir/status/2125936326503452936/photo/1",
+              "media_key": "3_2125936314369392640",
+              "start": 46,
+              "url": "https://t.co/mJV9LcE6uw"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125936326503452936",
+        "lang": "fr",
+        "media_metadata": [
+          {
+            "media_key": "3_2125936314369392640"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 722,
+          "impression_count": 127490,
+          "like_count": 12413,
+          "quote_count": 176,
+          "reply_count": 21,
+          "retweet_count": 2537
+        },
+        "reply_settings": "everyone",
+        "text": "Quand mes mutus tweet des trucs problématique https://t.co/mJV9LcE6uw"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-03-27T17:27:10.000Z",
+        "description": "世界还有很多值得我们逃避的东西",
+        "id": "1243590342911410176",
+        "is_identity_verified": false,
+        "location": "Northeast Asisa",
+        "most_recent_tweet_id": "2126258022033084857",
+        "name": "饼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1243590342911410176/1762679177",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043756949473497088/uBMN18oS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1086,
+          "following_count": 1546,
+          "like_count": 79141,
+          "listed_count": 2,
+          "media_count": 138,
+          "tweet_count": 5675
+        },
+        "url": "",
+        "username": "bing2000100830",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-01-24T20:51:13.000Z",
+        "description": "🗣️🔥 | compte dont l'utilité principale est de prodiguer la bienveillance",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "youtube.com/watch?v=mumN6B…",
+                "end": 23,
+                "expanded_url": "https://www.youtube.com/watch?v=mumN6BjP1Lk&list=RDmumN6BjP1Lk&start_radio=1",
+                "start": 0,
+                "url": "https://t.co/cqdTfNNatF"
+              }
+            ]
+          }
+        },
+        "id": "1750259925324865536",
+        "is_identity_verified": false,
+        "location": "Dark Continent ",
+        "most_recent_tweet_id": "2126203118933127527",
+        "name": "Paris me manque 𖣂︎",
+        "pinned_tweet_id": "2067406203861311730",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1750259925324865536/1745188887",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2063673673404293120/bPaaYe98_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 192,
+          "following_count": 185,
+          "like_count": 25847,
+          "listed_count": 2,
+          "media_count": 862,
+          "tweet_count": 10678
+        },
+        "url": "https://t.co/cqdTfNNatF",
+        "username": "skibidinoir",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

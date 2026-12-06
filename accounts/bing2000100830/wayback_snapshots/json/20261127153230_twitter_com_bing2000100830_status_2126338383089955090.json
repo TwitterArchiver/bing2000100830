@@ -1,0 +1,236 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1243590342911410176",
+    "conversation_id": "2125940519172022385",
+    "created_at": "2026-11-27T15:32:30.000Z",
+    "display_text_range": [
+      8,
+      10
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-27T16:32:30.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126338383089955090"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 7,
+          "id": "1911299855240323072",
+          "start": 0,
+          "username": "st_lbl"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126338383089955090",
+    "in_reply_to_user_id": "1911299855240323072",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125940519172022385",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@st_lbl 傻乐"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 3072,
+        "media_key": "3_2125940506463178752",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYDboH1aEAAhqz8.jpg",
+        "width": 4096
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1243590342911410176",
+        "conversation_id": "2125940519172022385",
+        "created_at": "2026-11-27T15:32:30.000Z",
+        "display_text_range": [
+          8,
+          10
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T16:32:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126338383089955090"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "1911299855240323072",
+              "start": 0,
+              "username": "st_lbl"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126338383089955090",
+        "in_reply_to_user_id": "1911299855240323072",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125940519172022385",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@st_lbl 傻乐"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125940506463178752"
+          ]
+        },
+        "author_id": "1911299855240323072",
+        "conversation_id": "2125940519172022385",
+        "created_at": "2026-11-26T13:11:32.000Z",
+        "display_text_range": [
+          0,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T14:11:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125940519172022385"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/pw3QerjbKW",
+              "end": 42,
+              "expanded_url": "https://x.com/st_lbl/status/2125940519172022385/photo/1",
+              "media_key": "3_2125940506463178752",
+              "start": 19,
+              "url": "https://t.co/pw3QerjbKW"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125940519172022385",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2125940506463178752"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 96,
+          "like_count": 6,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "之前在医院拍的茨菇，\n我觉得很可爱。 https://t.co/pw3QerjbKW"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-03-27T17:27:10.000Z",
+        "description": "世界还有很多值得我们逃避的东西",
+        "id": "1243590342911410176",
+        "is_identity_verified": false,
+        "location": "Northeast Asisa",
+        "most_recent_tweet_id": "2126338383089955090",
+        "name": "饼",
+        "pinned_tweet_id": "2126034069511442610",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1243590342911410176/1762679177",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043756949473497088/uBMN18oS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1089,
+          "following_count": 1548,
+          "like_count": 79440,
+          "listed_count": 2,
+          "media_count": 138,
+          "tweet_count": 5704
+        },
+        "url": "",
+        "username": "bing2000100830",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-04-13T06:06:28.000Z",
+        "description": "10年，一个很温良的人，女，休学高中生，欢迎找我玩",
+        "id": "1911299855240323072",
+        "is_identity_verified": false,
+        "location": "Southern District, Hong Kong",
+        "most_recent_tweet_id": "2126315342784065665",
+        "name": "不凉，。。",
+        "pinned_tweet_id": "2054969860149678235",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1911299855240323072/1778795158",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2034604168254783488/E4A8KYOe_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 50,
+          "following_count": 257,
+          "like_count": 1916,
+          "listed_count": 0,
+          "media_count": 12,
+          "tweet_count": 164
+        },
+        "url": "",
+        "username": "st_lbl",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

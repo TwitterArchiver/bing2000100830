@@ -1,0 +1,300 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2111091694196445184"
+      ],
+      "media_source_tweet_id": [
+        "2111091700886286641"
+      ]
+    },
+    "author_id": "1243590342911410176",
+    "conversation_id": "2111382108442964192",
+    "created_at": "2026-10-17T09:01:36.000Z",
+    "display_text_range": [
+      0,
+      44
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-17T10:01:36.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111382108442964192"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1722952488268259328",
+          "start": 3,
+          "username": "dd6_16"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/gzkWGkGy6A",
+          "end": 44,
+          "expanded_url": "https://x.com/dd6_16/status/2111091700886286641/photo/1",
+          "media_key": "3_2111091694196445184",
+          "start": 21,
+          "url": "https://t.co/gzkWGkGy6A"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111382108442964192",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2111091694196445184"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 214
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111091700886286641",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @dd6_16: ピ…すきだよ！♡ https://t.co/gzkWGkGy6A"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2111091694196445184",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUwatfjbUAAIP47.jpg",
+        "width": 1493
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2111091694196445184"
+          ],
+          "media_source_tweet_id": [
+            "2111091700886286641"
+          ]
+        },
+        "author_id": "1243590342911410176",
+        "conversation_id": "2111382108442964192",
+        "created_at": "2026-10-17T09:01:36.000Z",
+        "display_text_range": [
+          0,
+          44
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T10:01:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111382108442964192"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1722952488268259328",
+              "start": 3,
+              "username": "dd6_16"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/gzkWGkGy6A",
+              "end": 44,
+              "expanded_url": "https://x.com/dd6_16/status/2111091700886286641/photo/1",
+              "media_key": "3_2111091694196445184",
+              "start": 21,
+              "url": "https://t.co/gzkWGkGy6A"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111382108442964192",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2111091694196445184"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 214
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111091700886286641",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @dd6_16: ピ…すきだよ！♡ https://t.co/gzkWGkGy6A"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2111091694196445184"
+          ]
+        },
+        "author_id": "1722952488268259328",
+        "conversation_id": "2111091700886286641",
+        "created_at": "2026-10-16T13:47:38.000Z",
+        "display_text_range": [
+          0,
+          8
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-16T14:47:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111091700886286641"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/gzkWGkGy6A",
+              "end": 32,
+              "expanded_url": "https://x.com/dd6_16/status/2111091700886286641/photo/1",
+              "media_key": "3_2111091694196445184",
+              "start": 9,
+              "url": "https://t.co/gzkWGkGy6A"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111091700886286641",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2111091694196445184"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 123,
+          "impression_count": 8958,
+          "like_count": 1617,
+          "quote_count": 3,
+          "reply_count": 1,
+          "retweet_count": 214
+        },
+        "reply_settings": "everyone",
+        "text": "ピ…すきだよ！♡ https://t.co/gzkWGkGy6A"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-03-27T17:27:10.000Z",
+        "description": "世界还有很多值得我们逃避的东西。",
+        "id": "1243590342911410176",
+        "is_identity_verified": false,
+        "location": "可以躲起来的软软的地方",
+        "most_recent_tweet_id": "2111382108442964192",
+        "name": "饼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1243590342911410176/1762679177",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043756949473497088/uBMN18oS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1019,
+          "following_count": 1447,
+          "like_count": 69909,
+          "listed_count": 2,
+          "media_count": 130,
+          "tweet_count": 4759
+        },
+        "url": "",
+        "username": "bing2000100830",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-11-10T12:21:14.000Z",
+        "description": "skeb募集中です。\n🔗https://t.co/eBzuK1ZsSS",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "skeb.jp/@dd6_16",
+                "end": 35,
+                "expanded_url": "http://skeb.jp/@dd6_16",
+                "start": 12,
+                "url": "https://t.co/eBzuK1ZsSS"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "lit.link/mizoresan",
+                "end": 23,
+                "expanded_url": "https://lit.link/mizoresan",
+                "start": 0,
+                "url": "https://t.co/Js6fI5fP4y"
+              }
+            ]
+          }
+        },
+        "id": "1722952488268259328",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2111359375260655949",
+        "name": "4",
+        "pinned_tweet_id": "2100868988914012448",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1722952488268259328/1787480741",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1995813388388327424/CNPxvTTT_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2800,
+          "following_count": 99,
+          "like_count": 21292,
+          "listed_count": 11,
+          "media_count": 51,
+          "tweet_count": 1157
+        },
+        "url": "https://t.co/Js6fI5fP4y",
+        "username": "dd6_16",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

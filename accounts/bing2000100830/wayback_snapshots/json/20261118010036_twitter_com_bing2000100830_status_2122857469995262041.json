@@ -1,0 +1,302 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1243590342911410176",
+    "conversation_id": "2122718279060107440",
+    "created_at": "2026-11-18T01:00:36.000Z",
+    "display_text_range": [
+      29,
+      41
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-18T02:00:36.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122857469995262041"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1700191122956627969",
+          "start": 0,
+          "username": "lovelyshuimao2"
+        },
+        {
+          "end": 28,
+          "id": "1500855672480489475",
+          "start": 16,
+          "username": "Science_010"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122857469995262041",
+    "in_reply_to_user_id": "1700191122956627969",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122718382978191515",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@lovelyshuimao2 @Science_010 还是一起把徐师傅打一顿吧"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1243590342911410176",
+        "conversation_id": "2122718279060107440",
+        "created_at": "2026-11-18T01:00:36.000Z",
+        "display_text_range": [
+          29,
+          41
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T02:00:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122857469995262041"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1700191122956627969",
+              "start": 0,
+              "username": "lovelyshuimao2"
+            },
+            {
+              "end": 28,
+              "id": "1500855672480489475",
+              "start": 16,
+              "username": "Science_010"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122857469995262041",
+        "in_reply_to_user_id": "1700191122956627969",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122718382978191515",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@lovelyshuimao2 @Science_010 还是一起把徐师傅打一顿吧"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1700191122956627969",
+        "conversation_id": "2122718279060107440",
+        "created_at": "2026-11-17T15:47:55.000Z",
+        "display_text_range": [
+          13,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T16:47:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122718382978191515"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1500855672480489475",
+              "start": 0,
+              "username": "Science_010"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122718382978191515",
+        "in_reply_to_user_id": "1500855672480489475",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 364,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 5,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122718279060107440",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Science_010 我没有提到药物吧"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-03-27T17:27:10.000Z",
+        "description": "世界还有很多值得我们逃避的东西。",
+        "id": "1243590342911410176",
+        "is_identity_verified": false,
+        "location": "可以躲起来的软软的地方",
+        "most_recent_tweet_id": "2122857469995262041",
+        "name": "饼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1243590342911410176/1762679177",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043756949473497088/uBMN18oS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1045,
+          "following_count": 1483,
+          "like_count": 75399,
+          "listed_count": 1,
+          "media_count": 134,
+          "tweet_count": 5347
+        },
+        "url": "",
+        "username": "bing2000100830",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-09-08T16:55:32.000Z",
+        "description": "🐱神仙水水猫\n🙋🏻‍♀️提問box——————↓\n @kilock_1208",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 38,
+                "start": 26,
+                "username": "kilock_1208"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/lovely%E6%B0%B4",
+                "end": 23,
+                "expanded_url": "https://ngl.link/lovely%E6%B0%B4",
+                "start": 0,
+                "url": "https://t.co/3pZSTL2frq"
+              }
+            ]
+          }
+        },
+        "id": "1700191122956627969",
+        "is_identity_verified": false,
+        "location": "距離你4.3km",
+        "most_recent_tweet_id": "2122764062799041014",
+        "name": "lovely水",
+        "pinned_tweet_id": "2117302095636480404",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1700191122956627969/1791274967",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2107387309842903041/mFdLwq3B_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 260,
+          "following_count": 8,
+          "like_count": 8,
+          "listed_count": 0,
+          "media_count": 95,
+          "tweet_count": 401
+        },
+        "url": "https://t.co/3pZSTL2frq",
+        "username": "lovelyshuimao2",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-03-07T15:27:45.000Z",
+        "description": "世界上最区的人 男的 18 4i ISFJ/喜欢东方/平泽进/cs2/钢四欧四/后室/术/osu\n里推@Science_108",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 63,
+                "start": 51,
+                "username": "Science_108"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/usep_111",
+                "end": 23,
+                "expanded_url": "https://ngl.link/usep_111",
+                "start": 0,
+                "url": "https://t.co/Lu4Wy2XqtK"
+              }
+            ]
+          }
+        },
+        "id": "1500855672480489475",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2122835289320411143",
+        "name": "卡塔丽娜",
+        "pinned_tweet_id": "2122160444043567405",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1500855672480489475/1769914627",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2087092802748616704/4WPyJ9kY_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 750,
+          "following_count": 1155,
+          "like_count": 4612,
+          "listed_count": 1,
+          "media_count": 266,
+          "tweet_count": 3507
+        },
+        "url": "https://t.co/Lu4Wy2XqtK",
+        "username": "Science_010",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,275 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2125558072563339264"
+      ],
+      "media_source_tweet_id": [
+        "2125558077755912486"
+      ]
+    },
+    "author_id": "1243590342911410176",
+    "conversation_id": "2125583000826241317",
+    "created_at": "2026-11-25T13:30:53.000Z",
+    "display_text_range": [
+      0,
+      43
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-25T14:30:53.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125583000826241317"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 18,
+          "id": "1906987271188070400",
+          "start": 3,
+          "username": "lumba_lumba_41"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/MKVM6SzC3h",
+          "end": 43,
+          "expanded_url": "https://x.com/lumba_lumba_41/status/2125558077755912486/photo/1",
+          "media_key": "3_2125558072563339264",
+          "start": 20,
+          "url": "https://t.co/MKVM6SzC3h"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125583000826241317",
+    "lang": "zxx",
+    "media_metadata": [
+      {
+        "media_key": "3_2125558072563339264"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 18
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125558077755912486",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @lumba_lumba_41: https://t.co/MKVM6SzC3h"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2125558072563339264",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX9_ziiaEAAkw-x.jpg",
+        "width": 1498
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125558072563339264"
+          ],
+          "media_source_tweet_id": [
+            "2125558077755912486"
+          ]
+        },
+        "author_id": "1243590342911410176",
+        "conversation_id": "2125583000826241317",
+        "created_at": "2026-11-25T13:30:53.000Z",
+        "display_text_range": [
+          0,
+          43
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T14:30:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125583000826241317"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 18,
+              "id": "1906987271188070400",
+              "start": 3,
+              "username": "lumba_lumba_41"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/MKVM6SzC3h",
+              "end": 43,
+              "expanded_url": "https://x.com/lumba_lumba_41/status/2125558077755912486/photo/1",
+              "media_key": "3_2125558072563339264",
+              "start": 20,
+              "url": "https://t.co/MKVM6SzC3h"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125583000826241317",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2125558072563339264"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 18
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125558077755912486",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @lumba_lumba_41: https://t.co/MKVM6SzC3h"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125558072563339264"
+          ]
+        },
+        "author_id": "1906987271188070400",
+        "conversation_id": "2125558077755912486",
+        "created_at": "2026-11-25T11:51:51.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T12:51:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125558077755912486"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/MKVM6SzC3h",
+              "end": 23,
+              "expanded_url": "https://x.com/lumba_lumba_41/status/2125558077755912486/photo/1",
+              "media_key": "3_2125558072563339264",
+              "start": 0,
+              "url": "https://t.co/MKVM6SzC3h"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125558077755912486",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2125558072563339264"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 29,
+          "impression_count": 2649,
+          "like_count": 349,
+          "quote_count": 2,
+          "reply_count": 0,
+          "retweet_count": 18
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/MKVM6SzC3h"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-03-27T17:27:10.000Z",
+        "description": "世界还有很多值得我们逃避的东西",
+        "id": "1243590342911410176",
+        "is_identity_verified": false,
+        "location": "加利福尼亚",
+        "most_recent_tweet_id": "2125583000826241317",
+        "name": "饼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1243590342911410176/1762679177",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043756949473497088/uBMN18oS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1065,
+          "following_count": 1514,
+          "like_count": 78035,
+          "listed_count": 2,
+          "media_count": 136,
+          "tweet_count": 5574
+        },
+        "url": "",
+        "username": "bing2000100830",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-04-01T08:29:47.000Z",
+        "description": "",
+        "id": "1906987271188070400",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2125558077755912486",
+        "name": "さかなんちゅぺらもるく",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2123259493228457984/vmVS5f5J_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4169,
+          "following_count": 10,
+          "like_count": 2281,
+          "listed_count": 26,
+          "media_count": 433,
+          "tweet_count": 441
+        },
+        "url": "",
+        "username": "lumba_lumba_41",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

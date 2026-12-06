@@ -1,0 +1,283 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1243590342911410176",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "States, provinces, or prefectures, like California or Fukushima Prefecture",
+          "id": "159",
+          "name": "States"
+        },
+        "entity": {
+          "description": "Texas",
+          "id": "855432197297192961",
+          "name": "Texas"
+        }
+      }
+    ],
+    "conversation_id": "2117979955669962870",
+    "created_at": "2026-11-04T13:59:06.000Z",
+    "display_text_range": [
+      0,
+      57
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-04T14:59:06.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2117979955669962870"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 19,
+          "id": "1586546399952654338",
+          "start": 3,
+          "username": "superpiratenova"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117979955669962870",
+    "lang": "ko",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 142
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117876218381193601",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @superpiratenova: 지금까지 라틴주지사 흑인여성주지사 원주민주지사가 없었던게 말이안됨"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1243590342911410176",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "States, provinces, or prefectures, like California or Fukushima Prefecture",
+              "id": "159",
+              "name": "States"
+            },
+            "entity": {
+              "description": "Texas",
+              "id": "855432197297192961",
+              "name": "Texas"
+            }
+          }
+        ],
+        "conversation_id": "2117979955669962870",
+        "created_at": "2026-11-04T13:59:06.000Z",
+        "display_text_range": [
+          0,
+          57
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T14:59:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117979955669962870"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 19,
+              "id": "1586546399952654338",
+              "start": 3,
+              "username": "superpiratenova"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117979955669962870",
+        "lang": "ko",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 142
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117876218381193601",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @superpiratenova: 지금까지 라틴주지사 흑인여성주지사 원주민주지사가 없었던게 말이안됨"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1586546399952654338",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "States, provinces, or prefectures, like California or Fukushima Prefecture",
+              "id": "159",
+              "name": "States"
+            },
+            "entity": {
+              "description": "Texas",
+              "id": "855432197297192961",
+              "name": "Texas"
+            }
+          }
+        ],
+        "conversation_id": "2117876218381193601",
+        "created_at": "2026-11-04T07:06:53.000Z",
+        "display_text_range": [
+          0,
+          36
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T08:06:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117876218381193601"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/HanbokPantry/s…",
+              "end": 60,
+              "expanded_url": "https://twitter.com/HanbokPantry/status/2117858567952924756",
+              "start": 37,
+              "url": "https://t.co/TF8X2nLSqX"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117876218381193601",
+        "lang": "ko",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 7,
+          "impression_count": 12880,
+          "like_count": 446,
+          "quote_count": 2,
+          "reply_count": 0,
+          "retweet_count": 142
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117858567952924756",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "지금까지 라틴주지사 흑인여성주지사 원주민주지사가 없었던게 말이안됨 https://t.co/TF8X2nLSqX"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-03-27T17:27:10.000Z",
+        "description": "世界还有很多值得我们逃避的东西。",
+        "id": "1243590342911410176",
+        "is_identity_verified": false,
+        "location": "可以躲起来的软软的地方",
+        "most_recent_tweet_id": "2117979955669962870",
+        "name": "饼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1243590342911410176/1762679177",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043756949473497088/uBMN18oS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1015,
+          "following_count": 1445,
+          "like_count": 72737,
+          "listed_count": 0,
+          "media_count": 131,
+          "tweet_count": 5085
+        },
+        "url": "",
+        "username": "bing2000100830",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-10-30T02:32:15.000Z",
+        "description": "🏳️‍🌈🏳️‍⚧️ enby a-spec | Nova/Bernie | emo furry pirate | Kor/Eng | multifandom | mcr 11/7 | priv : @271NKYP4W (16+) | 18 | on sh recovery",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 109,
+                "start": 99,
+                "username": "271NKYP4W"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "superpiratenova.straw.page",
+                "end": 23,
+                "expanded_url": "https://superpiratenova.straw.page/",
+                "start": 0,
+                "url": "https://t.co/vAIKvj3Azc"
+              }
+            ]
+          }
+        },
+        "id": "1586546399952654338",
+        "is_identity_verified": false,
+        "location": "they/any/paw(no xe)",
+        "most_recent_tweet_id": "2117953616145420631",
+        "name": "jolly 노바🌈 ⟶#MCRKOREA",
+        "pinned_tweet_id": "2027048426282897687",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1586546399952654338/1739103321",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2004207111891570691/H9TPeSLI_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 537,
+          "following_count": 595,
+          "like_count": 375433,
+          "listed_count": 3,
+          "media_count": 1496,
+          "tweet_count": 21120
+        },
+        "url": "https://t.co/vAIKvj3Azc",
+        "username": "superpiratenova",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

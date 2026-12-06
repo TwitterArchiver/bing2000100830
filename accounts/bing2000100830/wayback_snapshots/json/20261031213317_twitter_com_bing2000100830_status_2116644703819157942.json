@@ -1,0 +1,313 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2116542389250596865"
+      ],
+      "media_source_tweet_id": [
+        "2116542450659708942"
+      ]
+    },
+    "author_id": "1243590342911410176",
+    "conversation_id": "2116644703819157942",
+    "created_at": "2026-10-31T21:33:17.000Z",
+    "display_text_range": [
+      0,
+      81
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-31T22:33:17.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2116644703819157942"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1875088110683566081",
+          "start": 3,
+          "username": "Kawaiiangel"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/2AJfomoeVH",
+          "end": 81,
+          "expanded_url": "https://x.com/Kawaiiangel/status/2116542450659708942/video/1",
+          "media_key": "13_2116542389250596865",
+          "start": 58,
+          "url": "https://t.co/2AJfomoeVH"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116644703819157942",
+    "lang": "en",
+    "media_metadata": [
+      {
+        "media_key": "13_2116542389250596865"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 68
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116542450659708942",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Kawaiiangel: P-chan's word of the day:\nDefenestration https://t.co/2AJfomoeVH"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 2050,
+        "height": 218,
+        "media_key": "13_2116542389250596865",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2116542389250596865/img/g77Qx7fJB8SSu3NF.jpg",
+        "public_metrics": {
+          "view_count": 1104
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2116542389250596865/vid/avc1/130x218/dBKwbBuuVD2BdHX9.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2116542389250596865/pl/9OgCkpNUMlV5MZV_.m3u8"
+          }
+        ],
+        "width": 130
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2116542389250596865"
+          ],
+          "media_source_tweet_id": [
+            "2116542450659708942"
+          ]
+        },
+        "author_id": "1243590342911410176",
+        "conversation_id": "2116644703819157942",
+        "created_at": "2026-10-31T21:33:17.000Z",
+        "display_text_range": [
+          0,
+          81
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-31T22:33:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116644703819157942"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1875088110683566081",
+              "start": 3,
+              "username": "Kawaiiangel"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/2AJfomoeVH",
+              "end": 81,
+              "expanded_url": "https://x.com/Kawaiiangel/status/2116542450659708942/video/1",
+              "media_key": "13_2116542389250596865",
+              "start": 58,
+              "url": "https://t.co/2AJfomoeVH"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116644703819157942",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "13_2116542389250596865"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 68
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116542450659708942",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Kawaiiangel: P-chan's word of the day:\nDefenestration https://t.co/2AJfomoeVH"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2116542389250596865"
+          ]
+        },
+        "author_id": "1875088110683566081",
+        "conversation_id": "2116542450659708942",
+        "created_at": "2026-10-31T14:46:58.000Z",
+        "display_text_range": [
+          0,
+          40
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-31T15:46:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116542450659708942"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/2AJfomoeVH",
+              "end": 64,
+              "expanded_url": "https://x.com/Kawaiiangel/status/2116542450659708942/video/1",
+              "media_key": "13_2116542389250596865",
+              "start": 41,
+              "url": "https://t.co/2AJfomoeVH"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116542450659708942",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "13_2116542389250596865"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 63,
+          "impression_count": 3744,
+          "like_count": 502,
+          "quote_count": 1,
+          "reply_count": 6,
+          "retweet_count": 68
+        },
+        "reply_settings": "everyone",
+        "text": "P-chan's word of the day:\nDefenestration https://t.co/2AJfomoeVH"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-03-27T17:27:10.000Z",
+        "description": "世界还有很多值得我们逃避的东西。",
+        "id": "1243590342911410176",
+        "is_identity_verified": false,
+        "location": "可以躲起来的软软的地方",
+        "most_recent_tweet_id": "2116644703819157942",
+        "name": "饼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1243590342911410176/1762679177",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043756949473497088/uBMN18oS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1016,
+          "following_count": 1444,
+          "like_count": 71886,
+          "listed_count": 0,
+          "media_count": 131,
+          "tweet_count": 4951
+        },
+        "url": "",
+        "username": "bing2000100830",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-01-03T07:54:10.000Z",
+        "description": "ピちゃんの最強の兵士 ✟\n生まれ変わった。天使として。 🧬( ⁎ᵕᴗᵕ⁎ )🧬\nこの世界のオタクを救うために。\n(EN/CN/JP/RU) — OK!\n#larptwt",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 84,
+                "start": 76,
+                "tag": "larptwt"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "kangel.net",
+                "end": 23,
+                "expanded_url": "https://kangel.net",
+                "start": 0,
+                "url": "https://t.co/OaXuAV4riM"
+              }
+            ]
+          }
+        },
+        "id": "1875088110683566081",
+        "is_identity_verified": false,
+        "location": "@LarpAngel (YT and Twitch)",
+        "most_recent_tweet_id": "2116600834775748821",
+        "name": "✟🎀OMGKawaiiAngel!!🎀✟",
+        "pinned_tweet_id": "2103329701024436704",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1875088110683566081/1792446221",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2083097522822926338/WDz9AvLo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7307,
+          "following_count": 205,
+          "like_count": 38064,
+          "listed_count": 3,
+          "media_count": 1795,
+          "tweet_count": 8582
+        },
+        "url": "https://t.co/OaXuAV4riM",
+        "username": "Kawaiiangel",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

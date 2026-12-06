@@ -1,0 +1,296 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2122136372714622976"
+      ],
+      "media_source_tweet_id": [
+        "2122136402955518459"
+      ]
+    },
+    "author_id": "1243590342911410176",
+    "conversation_id": "2122560759884615837",
+    "created_at": "2026-11-17T05:21:35.000Z",
+    "display_text_range": [
+      0,
+      40
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-17T06:21:35.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122560759884615837"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1743818594574553088",
+          "start": 3,
+          "username": "hotcoregirl"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/did9uCLri4",
+          "end": 40,
+          "expanded_url": "https://x.com/hotcoregirl/status/2122136402955518459/video/1",
+          "media_key": "13_2122136372714622976",
+          "start": 17,
+          "url": "https://t.co/did9uCLri4"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122560759884615837",
+    "lang": "zxx",
+    "media_metadata": [
+      {
+        "media_key": "13_2122136372714622976"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 11343
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122136402955518459",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @hotcoregirl: https://t.co/did9uCLri4"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 15905,
+        "height": 854,
+        "media_key": "13_2122136372714622976",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2122136372714622976/img/3-xHkphk2n037jxW.jpg",
+        "public_metrics": {
+          "view_count": 121455
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2122136372714622976/vid/avc1/320x568/FmWCsySHFeHSWzxp.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2122136372714622976/vid/avc1/480x854/qtYS-og8HUbjwJ-7.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2122136372714622976/pl/VTFr0KNM9Gw5cnv7.m3u8?v=cfc"
+          }
+        ],
+        "width": 480
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2122136372714622976"
+          ],
+          "media_source_tweet_id": [
+            "2122136402955518459"
+          ]
+        },
+        "author_id": "1243590342911410176",
+        "conversation_id": "2122560759884615837",
+        "created_at": "2026-11-17T05:21:35.000Z",
+        "display_text_range": [
+          0,
+          40
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T06:21:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122560759884615837"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1743818594574553088",
+              "start": 3,
+              "username": "hotcoregirl"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/did9uCLri4",
+              "end": 40,
+              "expanded_url": "https://x.com/hotcoregirl/status/2122136402955518459/video/1",
+              "media_key": "13_2122136372714622976",
+              "start": 17,
+              "url": "https://t.co/did9uCLri4"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122560759884615837",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "13_2122136372714622976"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 11343
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122136402955518459",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @hotcoregirl: https://t.co/did9uCLri4"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2122136372714622976"
+          ]
+        },
+        "author_id": "1743818594574553088",
+        "conversation_id": "2122136402955518459",
+        "created_at": "2026-11-16T01:15:20.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-16T02:15:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122136402955518459"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/did9uCLri4",
+              "end": 23,
+              "expanded_url": "https://x.com/hotcoregirl/status/2122136402955518459/video/1",
+              "media_key": "13_2122136372714622976",
+              "start": 0,
+              "url": "https://t.co/did9uCLri4"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122136402955518459",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "13_2122136372714622976"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1669,
+          "impression_count": 337179,
+          "like_count": 36589,
+          "quote_count": 337,
+          "reply_count": 111,
+          "retweet_count": 11343
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/did9uCLri4"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-03-27T17:27:10.000Z",
+        "description": "世界还有很多值得我们逃避的东西。",
+        "id": "1243590342911410176",
+        "is_identity_verified": false,
+        "location": "可以躲起来的软软的地方",
+        "most_recent_tweet_id": "2122560759884615837",
+        "name": "饼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1243590342911410176/1762679177",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043756949473497088/uBMN18oS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1042,
+          "following_count": 1479,
+          "like_count": 75309,
+          "listed_count": 1,
+          "media_count": 134,
+          "tweet_count": 5338
+        },
+        "url": "",
+        "username": "bing2000100830",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-01-07T02:16:20.000Z",
+        "description": "un quilombo hermoso",
+        "id": "1743818594574553088",
+        "is_identity_verified": false,
+        "location": "donde las gilas no llegan",
+        "most_recent_tweet_id": "2122523110544920705",
+        "name": "la jefa 📿",
+        "pinned_tweet_id": "1905848950134890560",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1743818594574553088/1788220806",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2110611057727225856/3DASax72_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4827,
+          "following_count": 206,
+          "like_count": 14032,
+          "listed_count": 3,
+          "media_count": 1366,
+          "tweet_count": 5247
+        },
+        "url": "",
+        "username": "hotcoregirl",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,219 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1243590342911410176",
+    "conversation_id": "2126028604824003047",
+    "created_at": "2026-11-26T19:14:25.000Z",
+    "display_text_range": [
+      16,
+      81
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-26T20:14:25.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126031843615232453"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1888833493",
+          "start": 0,
+          "username": "tanpenguin0615"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126031843615232453",
+    "in_reply_to_user_id": "1888833493",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126028604824003047",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@tanpenguin0615 初印象还以为是GPT或者类似的ai生成工具号！但现在的印象是超级厉害，语言组织和表达能力极强以及对朋友很好的人）不是很熟就评论致歉"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1243590342911410176",
+        "conversation_id": "2126028604824003047",
+        "created_at": "2026-11-26T19:14:25.000Z",
+        "display_text_range": [
+          16,
+          81
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T20:14:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126031843615232453"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1888833493",
+              "start": 0,
+              "username": "tanpenguin0615"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126031843615232453",
+        "in_reply_to_user_id": "1888833493",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126028604824003047",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@tanpenguin0615 初印象还以为是GPT或者类似的ai生成工具号！但现在的印象是超级厉害，语言组织和表达能力极强以及对朋友很好的人）不是很熟就评论致歉"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1888833493",
+        "conversation_id": "2126028604824003047",
+        "created_at": "2026-11-26T19:01:33.000Z",
+        "display_text_range": [
+          0,
+          25
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T20:01:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126028604824003047"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/maplesugar1980…",
+              "end": 49,
+              "expanded_url": "https://twitter.com/maplesugar1980/status/2125771386853724464",
+              "start": 26,
+              "url": "https://t.co/XumDX2YvKb"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126028604824003047",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 2,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125771386853724464",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "来推特上这么久了，大家对咱的初印象和现印象是什么呢 https://t.co/XumDX2YvKb"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-03-27T17:27:10.000Z",
+        "description": "世界还有很多值得我们逃避的东西",
+        "id": "1243590342911410176",
+        "is_identity_verified": false,
+        "location": "加利福尼亚",
+        "most_recent_tweet_id": "2126031843615232453",
+        "name": "饼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1243590342911410176/1762679177",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043756949473497088/uBMN18oS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1076,
+          "following_count": 1531,
+          "like_count": 78667,
+          "listed_count": 2,
+          "media_count": 136,
+          "tweet_count": 5629
+        },
+        "url": "",
+        "username": "bing2000100830",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2013-09-21T03:59:58.000Z",
+        "description": "交通旅行建筑音乐 理性有序适度节制",
+        "id": "1888833493",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2126028604824003047",
+        "name": "谭企鹅",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1888833493/1731667749",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1984896814840242176/Jc6PjnNS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 418,
+          "following_count": 534,
+          "like_count": 917,
+          "listed_count": 2,
+          "media_count": 1386,
+          "tweet_count": 3553
+        },
+        "url": "",
+        "username": "tanpenguin0615",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

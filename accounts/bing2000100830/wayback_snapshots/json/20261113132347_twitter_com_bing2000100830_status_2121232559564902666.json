@@ -1,0 +1,221 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1243590342911410176",
+    "conversation_id": "2121229128452248019",
+    "created_at": "2026-11-13T13:23:47.000Z",
+    "display_text_range": [
+      12,
+      13
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-13T14:23:47.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121232559564902666"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "2102282223831707648",
+          "start": 0,
+          "username": "Abeyukiic4"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121232559564902666",
+    "in_reply_to_user_id": "2102282223831707648",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121229128452248019",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Abeyukiic4 对"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1243590342911410176",
+        "conversation_id": "2121229128452248019",
+        "created_at": "2026-11-13T13:23:47.000Z",
+        "display_text_range": [
+          12,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T14:23:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121232559564902666"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2102282223831707648",
+              "start": 0,
+              "username": "Abeyukiic4"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121232559564902666",
+        "in_reply_to_user_id": "2102282223831707648",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121229128452248019",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Abeyukiic4 对"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2102282223831707648",
+        "conversation_id": "2121229128452248019",
+        "created_at": "2026-11-13T13:10:09.000Z",
+        "display_text_range": [
+          0,
+          32
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T14:10:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121229128452248019"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/nguyenle914078…",
+              "end": 56,
+              "expanded_url": "https://twitter.com/nguyenle914078/status/2121227768465940520",
+              "start": 33,
+              "url": "https://t.co/50QB1N0rAm"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121229128452248019",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 18,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121227768465940520",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我发现我每次发安倍相关总会有这种抖机灵的傻逼跳出来 我都懵逼死了 https://t.co/50QB1N0rAm"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-03-27T17:27:10.000Z",
+        "description": "世界还有很多值得我们逃避的东西。",
+        "id": "1243590342911410176",
+        "is_identity_verified": false,
+        "location": "可以躲起来的软软的地方",
+        "most_recent_tweet_id": "2121232559564902666",
+        "name": "饼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1243590342911410176/1762679177",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043756949473497088/uBMN18oS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1030,
+          "following_count": 1461,
+          "like_count": 74597,
+          "listed_count": 1,
+          "media_count": 132,
+          "tweet_count": 5254
+        },
+        "url": "",
+        "username": "bing2000100830",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-22T06:22:53.000Z",
+        "description": "=北文真 無言フォロー失礼します\nRoman Catholic✝️ | AbeShinzo fan ｜fem!versions & genderswaps politician RPF🎨\n关注本账号前请先阅读置顶",
+        "id": "2102282223831707648",
+        "is_identity_verified": false,
+        "location": "安倍晋三",
+        "most_recent_tweet_id": "2121230744635007006",
+        "name": "🇭🇰皇后大道东🇻🇦",
+        "pinned_tweet_id": "2117908127203090803",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2102282223831707648/1792740951",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102282711251759104/cYmiozMf_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 95,
+          "following_count": 227,
+          "like_count": 2161,
+          "listed_count": 0,
+          "media_count": 316,
+          "tweet_count": 1842
+        },
+        "url": "",
+        "username": "Abeyukiic4",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

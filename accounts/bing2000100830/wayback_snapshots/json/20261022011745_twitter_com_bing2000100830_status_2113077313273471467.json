@@ -1,0 +1,318 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2113026696114843648"
+      ],
+      "media_source_tweet_id": [
+        "2113026702263677045"
+      ]
+    },
+    "author_id": "1243590342911410176",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2113077313273471467",
+    "created_at": "2026-10-22T01:17:45.000Z",
+    "display_text_range": [
+      0,
+      133
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-22T02:17:45.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2113077313273471467"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 18,
+          "id": "2103725806421745664",
+          "start": 3,
+          "username": "Choomychanmn7g"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/IuOCqI7gP7",
+          "end": 133,
+          "expanded_url": "https://x.com/Choomychanmn7g/status/2113026702263677045/photo/1",
+          "media_key": "3_2113026696114843648",
+          "start": 110,
+          "url": "https://t.co/IuOCqI7gP7"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113077313273471467",
+    "lang": "es",
+    "media_metadata": [
+      {
+        "media_key": "3_2113026696114843648"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 6
+    },
+    "referenced_tweets": [
+      {
+        "id": "2113026702263677045",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Choomychanmn7g: Chicos lo tengo que confesar siempre me han gustado los aparatos reproductores masculinos https://t.co/IuOCqI7gP7"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 648,
+        "media_key": "3_2113026696114843648",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVL6lbbXsAAUyBn.jpg",
+        "width": 680
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2113026696114843648"
+          ],
+          "media_source_tweet_id": [
+            "2113026702263677045"
+          ]
+        },
+        "author_id": "1243590342911410176",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2113077313273471467",
+        "created_at": "2026-10-22T01:17:45.000Z",
+        "display_text_range": [
+          0,
+          133
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-22T02:17:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113077313273471467"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 18,
+              "id": "2103725806421745664",
+              "start": 3,
+              "username": "Choomychanmn7g"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/IuOCqI7gP7",
+              "end": 133,
+              "expanded_url": "https://x.com/Choomychanmn7g/status/2113026702263677045/photo/1",
+              "media_key": "3_2113026696114843648",
+              "start": 110,
+              "url": "https://t.co/IuOCqI7gP7"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113077313273471467",
+        "lang": "es",
+        "media_metadata": [
+          {
+            "media_key": "3_2113026696114843648"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 6
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113026702263677045",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Choomychanmn7g: Chicos lo tengo que confesar siempre me han gustado los aparatos reproductores masculinos https://t.co/IuOCqI7gP7"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2113026696114843648"
+          ]
+        },
+        "author_id": "2103725806421745664",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2113026702263677045",
+        "created_at": "2026-10-21T21:56:38.000Z",
+        "display_text_range": [
+          0,
+          89
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-21T22:56:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2113026702263677045"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/IuOCqI7gP7",
+              "end": 113,
+              "expanded_url": "https://x.com/Choomychanmn7g/status/2113026702263677045/photo/1",
+              "media_key": "3_2113026696114843648",
+              "start": 90,
+              "url": "https://t.co/IuOCqI7gP7"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113026702263677045",
+        "lang": "es",
+        "media_metadata": [
+          {
+            "media_key": "3_2113026696114843648"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 681,
+          "like_count": 51,
+          "quote_count": 1,
+          "reply_count": 10,
+          "retweet_count": 6
+        },
+        "reply_settings": "everyone",
+        "text": "Chicos lo tengo que confesar siempre me han gustado los aparatos reproductores masculinos https://t.co/IuOCqI7gP7"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-03-27T17:27:10.000Z",
+        "description": "世界还有很多值得我们逃避的东西。",
+        "id": "1243590342911410176",
+        "is_identity_verified": false,
+        "location": "可以躲起来的软软的地方",
+        "most_recent_tweet_id": "2113077313273471467",
+        "name": "饼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1243590342911410176/1762679177",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043756949473497088/uBMN18oS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1016,
+          "following_count": 1441,
+          "like_count": 70275,
+          "listed_count": 0,
+          "media_count": 130,
+          "tweet_count": 4792
+        },
+        "url": "",
+        "username": "bing2000100830",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-26T05:59:48.000Z",
+        "description": "She/Her MINOR\nDNI: Pdf, zoo, 25+ and nsfw\n#: vent/ sh\n Baby  Jirai kei",
+        "id": "2103725806421745664",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2113069953326657629",
+        "name": "˚₊‧꒰აAme-Chan໒꒱ ‧₊˚",
+        "pinned_tweet_id": "2105612710842916913",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2103725806421745664/1792381543",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103726366155788288/z-8tDkMc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 724,
+          "following_count": 281,
+          "like_count": 3424,
+          "listed_count": 2,
+          "media_count": 372,
+          "tweet_count": 1294
+        },
+        "url": "",
+        "username": "Choomychanmn7g",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

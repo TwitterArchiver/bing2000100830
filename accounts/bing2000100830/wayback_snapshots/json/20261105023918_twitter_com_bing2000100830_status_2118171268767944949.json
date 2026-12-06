@@ -1,0 +1,333 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1243590342911410176",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "States, provinces, or prefectures, like California or Fukushima Prefecture",
+          "id": "159",
+          "name": "States"
+        },
+        "entity": {
+          "description": "Texas",
+          "id": "855432197297192961",
+          "name": "Texas"
+        }
+      }
+    ],
+    "conversation_id": "2118171268767944949",
+    "created_at": "2026-11-05T02:39:18.000Z",
+    "display_text_range": [
+      0,
+      114
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-05T03:39:18.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2118171268767944949"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "99571421",
+          "start": 3,
+          "username": "Cristoforou"
+        }
+      ],
+      "urls": [
+        {
+          "description": "ニューヨーク･タイムズ紙ベストセラー小説を原作とする「赤と白とロイヤルブルー」の主人公は、アメリカ大統領の息子アレックスとイギリスのヘンリー王子。２人の長期にわたる確執は両国間に亀裂を生じさせかねない事態となり、表向きの和解を余儀なくされる。すると凍りついていた関係は解け始め、心の奥に秘めた思いに火をつけることになる。",
+          "display_url": "link.amazon/A0amGaIRZ",
+          "end": 114,
+          "expanded_url": "https://link.amazon/A0amGaIRZ",
+          "images": [
+            {
+              "height": 2560,
+              "url": "https://pbs.twimg.com/news_img/2117927172690370560/Us0P-crW?format=jpg&name=orig",
+              "width": 1920
+            },
+            {
+              "height": 150,
+              "url": "https://pbs.twimg.com/news_img/2117927172690370560/Us0P-crW?format=jpg&name=150x150",
+              "width": 150
+            }
+          ],
+          "start": 91,
+          "status": 200,
+          "title": "赤と白とロイヤルブルー",
+          "unwound_url": "https://www.amazon.co.jp/gp/video/detail/B0BYNG3N33?&linkCode=sl2&tag=lupsae-22&linkId=e35669841043559ee28ff370a21b91b9&ref_=as_li_ss_tl",
+          "url": "https://t.co/OKPOIQZpfv"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118171268767944949",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 533
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117927170874224744",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Cristoforou: テキサスが青くなったそうですが、『赤と白とロイヤルブルー』って大統領選でテキサスを青くする話だったの覚えてる人います？/『赤と白とロイヤルブルー』\nhttps://t.co/OKPOIQZpfv"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1243590342911410176",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "States, provinces, or prefectures, like California or Fukushima Prefecture",
+              "id": "159",
+              "name": "States"
+            },
+            "entity": {
+              "description": "Texas",
+              "id": "855432197297192961",
+              "name": "Texas"
+            }
+          }
+        ],
+        "conversation_id": "2118171268767944949",
+        "created_at": "2026-11-05T02:39:18.000Z",
+        "display_text_range": [
+          0,
+          114
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T03:39:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118171268767944949"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "99571421",
+              "start": 3,
+              "username": "Cristoforou"
+            }
+          ],
+          "urls": [
+            {
+              "description": "ニューヨーク･タイムズ紙ベストセラー小説を原作とする「赤と白とロイヤルブルー」の主人公は、アメリカ大統領の息子アレックスとイギリスのヘンリー王子。２人の長期にわたる確執は両国間に亀裂を生じさせかねない事態となり、表向きの和解を余儀なくされる。すると凍りついていた関係は解け始め、心の奥に秘めた思いに火をつけることになる。",
+              "display_url": "link.amazon/A0amGaIRZ",
+              "end": 114,
+              "expanded_url": "https://link.amazon/A0amGaIRZ",
+              "images": [
+                {
+                  "height": 2560,
+                  "url": "https://pbs.twimg.com/news_img/2117927172690370560/Us0P-crW?format=jpg&name=orig",
+                  "width": 1920
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2117927172690370560/Us0P-crW?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 91,
+              "status": 200,
+              "title": "赤と白とロイヤルブルー",
+              "unwound_url": "https://www.amazon.co.jp/gp/video/detail/B0BYNG3N33?&linkCode=sl2&tag=lupsae-22&linkId=e35669841043559ee28ff370a21b91b9&ref_=as_li_ss_tl",
+              "url": "https://t.co/OKPOIQZpfv"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118171268767944949",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 533
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117927170874224744",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Cristoforou: テキサスが青くなったそうですが、『赤と白とロイヤルブルー』って大統領選でテキサスを青くする話だったの覚えてる人います？/『赤と白とロイヤルブルー』\nhttps://t.co/OKPOIQZpfv"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "99571421",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "States, provinces, or prefectures, like California or Fukushima Prefecture",
+              "id": "159",
+              "name": "States"
+            },
+            "entity": {
+              "description": "Texas",
+              "id": "855432197297192961",
+              "name": "Texas"
+            }
+          }
+        ],
+        "conversation_id": "2117927170874224744",
+        "created_at": "2026-11-04T10:29:21.000Z",
+        "display_text_range": [
+          0,
+          97
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T11:29:21.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117927170874224744"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "description": "ニューヨーク･タイムズ紙ベストセラー小説を原作とする「赤と白とロイヤルブルー」の主人公は、アメリカ大統領の息子アレックスとイギリスのヘンリー王子。２人の長期にわたる確執は両国間に亀裂を生じさせかねない事態となり、表向きの和解を余儀なくされる。すると凍りついていた関係は解け始め、心の奥に秘めた思いに火をつけることになる。",
+              "display_url": "link.amazon/A0amGaIRZ",
+              "end": 97,
+              "expanded_url": "https://link.amazon/A0amGaIRZ",
+              "images": [
+                {
+                  "height": 2560,
+                  "url": "https://pbs.twimg.com/news_img/2117927172690370560/Us0P-crW?format=jpg&name=orig",
+                  "width": 1920
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2117927172690370560/Us0P-crW?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 74,
+              "status": 200,
+              "title": "赤と白とロイヤルブルー",
+              "unwound_url": "https://www.amazon.co.jp/gp/video/detail/B0BYNG3N33?&linkCode=sl2&tag=lupsae-22&linkId=e35669841043559ee28ff370a21b91b9&ref_=as_li_ss_tl",
+              "url": "https://t.co/OKPOIQZpfv"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117927170874224744",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 182,
+          "impression_count": 45225,
+          "like_count": 1575,
+          "quote_count": 32,
+          "reply_count": 1,
+          "retweet_count": 533
+        },
+        "reply_settings": "everyone",
+        "text": "テキサスが青くなったそうですが、『赤と白とロイヤルブルー』って大統領選でテキサスを青くする話だったの覚えてる人います？/『赤と白とロイヤルブルー』\nhttps://t.co/OKPOIQZpfv"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-03-27T17:27:10.000Z",
+        "description": "世界还有很多值得我们逃避的东西。",
+        "id": "1243590342911410176",
+        "is_identity_verified": false,
+        "location": "可以躲起来的软软的地方",
+        "most_recent_tweet_id": "2118171268767944949",
+        "name": "饼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1243590342911410176/1762679177",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043756949473497088/uBMN18oS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1016,
+          "following_count": 1447,
+          "like_count": 72939,
+          "listed_count": 0,
+          "media_count": 131,
+          "tweet_count": 5117
+        },
+        "url": "",
+        "username": "bing2000100830",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2009-12-26T20:42:58.000Z",
+        "description": "北村紗衣です。北海道生まれ、ロンドンでジェダイかつドクターとなって戻ってきました。『シェイクスピア劇を楽しんだ女性たち』『お砂糖とスパイスと爆発的な何か』『批評の教室』の著者です。皆様にフォースの守りを。๑(・_・)๑ Have PhD, will travel",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "d.hatena.ne.jp/saebou/",
+                "end": 23,
+                "expanded_url": "http://d.hatena.ne.jp/saebou/",
+                "start": 0,
+                "url": "https://t.co/37B3KYs4Zo"
+              }
+            ]
+          }
+        },
+        "id": "99571421",
+        "is_identity_verified": false,
+        "location": "天使も踏むを恐れるところ",
+        "most_recent_tweet_id": "2118161469561036886",
+        "name": "saebou",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/99571421/1394080939",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1346424755419709444/1w8RimlQ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 54676,
+          "following_count": 992,
+          "like_count": 419,
+          "listed_count": 1041,
+          "media_count": 7885,
+          "tweet_count": 343489
+        },
+        "url": "https://t.co/37B3KYs4Zo",
+        "username": "Cristoforou",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

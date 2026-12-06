@@ -1,0 +1,234 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1243590342911410176",
+    "conversation_id": "2114371460387238329",
+    "created_at": "2026-10-25T22:19:50.000Z",
+    "display_text_range": [
+      10,
+      12
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-25T23:19:50.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114482091987771799"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "2089870275496054784",
+          "start": 0,
+          "username": "Yygl7439"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114482091987771799",
+    "in_reply_to_user_id": "2089870275496054784",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114371460387238329",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Yygl7439 点😭"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2762,
+        "media_key": "3_2114371435565305856",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVfBnkQaUAAXPxD.jpg",
+        "width": 3680
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1243590342911410176",
+        "conversation_id": "2114371460387238329",
+        "created_at": "2026-10-25T22:19:50.000Z",
+        "display_text_range": [
+          10,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-25T23:19:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114482091987771799"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "2089870275496054784",
+              "start": 0,
+              "username": "Yygl7439"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114482091987771799",
+        "in_reply_to_user_id": "2089870275496054784",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114371460387238329",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Yygl7439 点😭"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2114371435565305856"
+          ]
+        },
+        "author_id": "2089870275496054784",
+        "conversation_id": "2114371460387238329",
+        "created_at": "2026-10-25T15:00:13.000Z",
+        "display_text_range": [
+          0,
+          2
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-25T16:00:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114371460387238329"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/CHKrpJfMMk",
+              "end": 26,
+              "expanded_url": "https://x.com/Yygl7439/status/2114371460387238329/photo/1",
+              "media_key": "3_2114371435565305856",
+              "start": 3,
+              "url": "https://t.co/CHKrpJfMMk"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114371460387238329",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2114371435565305856"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1253,
+          "like_count": 32,
+          "quote_count": 0,
+          "reply_count": 19,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "问号 https://t.co/CHKrpJfMMk"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-03-27T17:27:10.000Z",
+        "description": "世界还有很多值得我们逃避的东西。",
+        "id": "1243590342911410176",
+        "is_identity_verified": false,
+        "location": "可以躲起来的软软的地方",
+        "most_recent_tweet_id": "2114482091987771799",
+        "name": "饼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1243590342911410176/1762679177",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043756949473497088/uBMN18oS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1012,
+          "following_count": 1443,
+          "like_count": 70837,
+          "listed_count": 0,
+          "media_count": 130,
+          "tweet_count": 4857
+        },
+        "url": "",
+        "username": "bing2000100830",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-19T00:22:35.000Z",
+        "description": "会不会也有人琢磨着如何亲近我",
+        "id": "2089870275496054784",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2114384488461652052",
+        "name": "点",
+        "pinned_tweet_id": "2104960799215403403",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2089870275496054784/1789744288",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100965797321699328/bANtNdWR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 95,
+          "following_count": 104,
+          "like_count": 3327,
+          "listed_count": 0,
+          "media_count": 151,
+          "tweet_count": 884
+        },
+        "url": "",
+        "username": "Yygl7439",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

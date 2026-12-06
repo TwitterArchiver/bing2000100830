@@ -1,0 +1,276 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2119846476692045824"
+      ],
+      "media_source_tweet_id": [
+        "2119846497739268588"
+      ]
+    },
+    "author_id": "1243590342911410176",
+    "conversation_id": "2119947929708614050",
+    "created_at": "2026-11-10T00:19:07.000Z",
+    "display_text_range": [
+      0,
+      42
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-10T01:19:07.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119947929708614050"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "2040012390930972672",
+          "start": 3,
+          "username": "raincandyzu_u"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/NrrIKdrW49",
+          "end": 42,
+          "expanded_url": "https://x.com/raincandyzu_u/status/2119846497739268588/photo/1",
+          "media_key": "3_2119846476692045824",
+          "start": 19,
+          "url": "https://t.co/NrrIKdrW49"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119947929708614050",
+    "lang": "zxx",
+    "media_metadata": [
+      {
+        "media_key": "3_2119846476692045824"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 76
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119846497739268588",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "mentionedUsers",
+    "text": "RT @raincandyzu_u: https://t.co/NrrIKdrW49"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1165,
+        "media_key": "3_2119846476692045824",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWs1I52XwAAsPDb.jpg",
+        "width": 735
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2119846476692045824"
+          ],
+          "media_source_tweet_id": [
+            "2119846497739268588"
+          ]
+        },
+        "author_id": "1243590342911410176",
+        "conversation_id": "2119947929708614050",
+        "created_at": "2026-11-10T00:19:07.000Z",
+        "display_text_range": [
+          0,
+          42
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-10T01:19:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119947929708614050"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "2040012390930972672",
+              "start": 3,
+              "username": "raincandyzu_u"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/NrrIKdrW49",
+              "end": 42,
+              "expanded_url": "https://x.com/raincandyzu_u/status/2119846497739268588/photo/1",
+              "media_key": "3_2119846476692045824",
+              "start": 19,
+              "url": "https://t.co/NrrIKdrW49"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119947929708614050",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2119846476692045824"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 76
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119846497739268588",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "mentionedUsers",
+        "text": "RT @raincandyzu_u: https://t.co/NrrIKdrW49"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2119846476692045824"
+          ]
+        },
+        "author_id": "2040012390930972672",
+        "conversation_id": "2119846497739268588",
+        "created_at": "2026-11-09T17:36:04.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-09T18:36:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119846497739268588"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/NrrIKdrW49",
+              "end": 23,
+              "expanded_url": "https://x.com/raincandyzu_u/status/2119846497739268588/photo/1",
+              "media_key": "3_2119846476692045824",
+              "start": 0,
+              "url": "https://t.co/NrrIKdrW49"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119846497739268588",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2119846476692045824"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 26,
+          "impression_count": 1829,
+          "like_count": 339,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 76
+        },
+        "reply_settings": "mentionedUsers",
+        "text": "https://t.co/NrrIKdrW49"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-03-27T17:27:10.000Z",
+        "description": "世界还有很多值得我们逃避的东西。",
+        "id": "1243590342911410176",
+        "is_identity_verified": false,
+        "location": "可以躲起来的软软的地方",
+        "most_recent_tweet_id": "2119947929708614050",
+        "name": "饼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1243590342911410176/1762679177",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043756949473497088/uBMN18oS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1017,
+          "following_count": 1448,
+          "like_count": 73904,
+          "listed_count": 0,
+          "media_count": 132,
+          "tweet_count": 5191
+        },
+        "url": "",
+        "username": "bing2000100830",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-04-03T10:24:12.000Z",
+        "description": "your angel 𖹭",
+        "id": "2040012390930972672",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2119929324711383057",
+        "name": "☁️ ρυρ zᶻ",
+        "pinned_tweet_id": "2118450007175008532",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2040012390930972672/1784790789",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2094072924655267840/vaOo08sN_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2454,
+          "following_count": 285,
+          "like_count": 16250,
+          "listed_count": 8,
+          "media_count": 557,
+          "tweet_count": 10516
+        },
+        "url": "",
+        "username": "raincandyzu_u",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

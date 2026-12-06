@@ -1,0 +1,216 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1243590342911410176",
+    "conversation_id": "2119952932657627159",
+    "created_at": "2026-11-10T00:39:00.000Z",
+    "display_text_range": [
+      0,
+      70
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-10T01:39:00.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119952932657627159"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "1707547017994469376",
+          "start": 3,
+          "username": "issofoigeniau"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119952932657627159",
+    "lang": "pt",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 5168
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119755479073128654",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @issofoigeniau: nao é suicidio se você gritar Parkour antes de pula"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1243590342911410176",
+        "conversation_id": "2119952932657627159",
+        "created_at": "2026-11-10T00:39:00.000Z",
+        "display_text_range": [
+          0,
+          70
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-10T01:39:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119952932657627159"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "1707547017994469376",
+              "start": 3,
+              "username": "issofoigeniau"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119952932657627159",
+        "lang": "pt",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 5168
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119755479073128654",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @issofoigeniau: nao é suicidio se você gritar Parkour antes de pula"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1707547017994469376",
+        "conversation_id": "2119755479073128654",
+        "created_at": "2026-11-09T11:34:24.000Z",
+        "display_text_range": [
+          0,
+          51
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-09T12:34:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119755479073128654"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2119755479073128654",
+        "lang": "pt",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 854,
+          "impression_count": 429835,
+          "like_count": 36800,
+          "quote_count": 179,
+          "reply_count": 113,
+          "retweet_count": 5168
+        },
+        "reply_settings": "everyone",
+        "text": "nao é suicidio se você gritar Parkour antes de pula"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-03-27T17:27:10.000Z",
+        "description": "世界还有很多值得我们逃避的东西。",
+        "id": "1243590342911410176",
+        "is_identity_verified": false,
+        "location": "可以躲起来的软软的地方",
+        "most_recent_tweet_id": "2119952932657627159",
+        "name": "饼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1243590342911410176/1762679177",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043756949473497088/uBMN18oS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1017,
+          "following_count": 1449,
+          "like_count": 73942,
+          "listed_count": 0,
+          "media_count": 132,
+          "tweet_count": 5193
+        },
+        "url": "",
+        "username": "bing2000100830",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-09-29T00:05:20.000Z",
+        "description": "antiga grandes argumentaçoes Irrefutaveis | nao para de seguir porra é o msm adm",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "twitter.com",
+                "end": 23,
+                "expanded_url": "https://twitter.com",
+                "start": 0,
+                "url": "https://t.co/NvE39cqWRn"
+              }
+            ]
+          }
+        },
+        "id": "1707547017994469376",
+        "is_identity_verified": false,
+        "location": "parou de seguir = mae morre ",
+        "most_recent_tweet_id": "2119927110173118643",
+        "name": "Hyundai Azera 3.0 V6 2015",
+        "pinned_tweet_id": "2003564029068083443",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1707547017994469376/1794223814",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2119751416843554816/E4Wb4Qs5_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 64881,
+          "following_count": 28,
+          "like_count": 867,
+          "listed_count": 11,
+          "media_count": 325,
+          "tweet_count": 555
+        },
+        "url": "https://t.co/NvE39cqWRn",
+        "username": "issofoigeniau",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

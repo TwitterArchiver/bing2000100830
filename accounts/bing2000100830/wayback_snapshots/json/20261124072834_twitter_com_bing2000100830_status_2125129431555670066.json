@@ -1,0 +1,456 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_1895720112012791808"
+      ],
+      "media_source_tweet_id": [
+        "1895720181617606726"
+      ]
+    },
+    "author_id": "1243590342911410176",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+          "id": "1557696888568045569",
+          "name": "Food & Beverage Business"
+        }
+      }
+    ],
+    "conversation_id": "2125129431555670066",
+    "created_at": "2026-11-24T07:28:34.000Z",
+    "display_text_range": [
+      0,
+      92
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-24T08:28:34.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125129431555670066"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1878928637891887104",
+          "start": 3,
+          "username": "b4relyliving"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/pKJdedSTqa",
+          "end": 92,
+          "expanded_url": "https://x.com/b4rleyliving/status/1895720181617606726/video/1",
+          "media_key": "13_1895720112012791808",
+          "start": 69,
+          "url": "https://t.co/pKJdedSTqa"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125129431555670066",
+    "lang": "en",
+    "media_metadata": [
+      {
+        "media_key": "13_1895720112012791808"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 246
+    },
+    "referenced_tweets": [
+      {
+        "id": "1895720181617606726",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @b4relyliving: Ignore my annoying voice I was kinda scared lol !! https://t.co/pKJdedSTqa"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 5235,
+        "height": 1280,
+        "media_key": "13_1895720112012791808",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/1895720112012791808/img/vqCJPrbp0PWFOlmD.jpg",
+        "public_metrics": {
+          "view_count": 10983
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/1895720112012791808/vid/avc1/320x568/__FFgJfB3ayIz7cX.mp4?tag=14"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/1895720112012791808/vid/avc1/480x852/j9Nn4J78igU_ICfc.mp4?tag=14"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/1895720112012791808/vid/avc1/720x1280/3zYJFdScI9c1sNU7.mp4?tag=14"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/1895720112012791808/pl/Z7qOARlG83feBTOv.m3u8?tag=14"
+          }
+        ],
+        "width": 720
+      },
+      {
+        "duration_ms": 16976,
+        "height": 1280,
+        "media_key": "13_1895720111883137024",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/1895720111883137024/img/28uz-YHZUXdePh9b.jpg",
+        "public_metrics": {
+          "view_count": 4968
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/1895720111883137024/vid/avc1/320x568/sf4rzzbrgxRSn4HS.mp4?tag=14"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/1895720111883137024/vid/avc1/480x852/Z88eiGHcsCJz9eXC.mp4?tag=14"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/1895720111883137024/vid/avc1/720x1280/pJ9wxqr61A6X-XhB.mp4?tag=14"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/1895720111883137024/pl/STFT71xySsrnb1oq.m3u8?tag=14"
+          }
+        ],
+        "width": 720
+      },
+      {
+        "duration_ms": 7775,
+        "height": 1280,
+        "media_key": "13_1895720111887302658",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/1895720111887302658/img/mPSw_utWS3iCCVYo.jpg",
+        "public_metrics": {
+          "view_count": 4440
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/1895720111887302658/vid/avc1/320x568/czo1g4l5if-RSreL.mp4?tag=14"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/1895720111887302658/vid/avc1/480x852/4AMLjoWLwLAIw-8r.mp4?tag=14"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/1895720111887302658/vid/avc1/720x1280/NmJgGx2yZSvYC7IW.mp4?tag=14"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/1895720111887302658/pl/EpQEDMy-H7B41jlB.m3u8?tag=14"
+          }
+        ],
+        "width": 720
+      },
+      {
+        "height": 2048,
+        "media_key": "3_1895720112038006784",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Gk7zZd-W0AAfQF1.jpg",
+        "width": 1152
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_1895720112012791808"
+          ],
+          "media_source_tweet_id": [
+            "1895720181617606726"
+          ]
+        },
+        "author_id": "1243590342911410176",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2125129431555670066",
+        "created_at": "2026-11-24T07:28:34.000Z",
+        "display_text_range": [
+          0,
+          92
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T08:28:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125129431555670066"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1878928637891887104",
+              "start": 3,
+              "username": "b4relyliving"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/pKJdedSTqa",
+              "end": 92,
+              "expanded_url": "https://x.com/b4rleyliving/status/1895720181617606726/video/1",
+              "media_key": "13_1895720112012791808",
+              "start": 69,
+              "url": "https://t.co/pKJdedSTqa"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125129431555670066",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "13_1895720112012791808"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 246
+        },
+        "referenced_tweets": [
+          {
+            "id": "1895720181617606726",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @b4relyliving: Ignore my annoying voice I was kinda scared lol !! https://t.co/pKJdedSTqa"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_1895720112012791808",
+            "13_1895720111883137024",
+            "13_1895720111887302658",
+            "3_1895720112038006784"
+          ]
+        },
+        "author_id": "1878928637891887104",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "1895719749532975394",
+        "created_at": "2025-03-01T06:18:06.000Z",
+        "display_text_range": [
+          0,
+          50
+        ],
+        "edit_controls": {
+          "editable_until": "2025-03-01T07:18:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "1895720181617606726"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/pKJdedSTqa",
+              "end": 74,
+              "expanded_url": "https://x.com/b4rleyliving/status/1895720181617606726/video/1",
+              "media_key": "13_1895720112012791808",
+              "start": 51,
+              "url": "https://t.co/pKJdedSTqa"
+            },
+            {
+              "display_url": "pic.x.com/pKJdedSTqa",
+              "end": 74,
+              "expanded_url": "https://x.com/b4rleyliving/status/1895720181617606726/video/2",
+              "media_key": "13_1895720111883137024",
+              "start": 51,
+              "url": "https://t.co/pKJdedSTqa"
+            },
+            {
+              "display_url": "pic.x.com/pKJdedSTqa",
+              "end": 74,
+              "expanded_url": "https://x.com/b4rleyliving/status/1895720181617606726/video/3",
+              "media_key": "13_1895720111887302658",
+              "start": 51,
+              "url": "https://t.co/pKJdedSTqa"
+            },
+            {
+              "display_url": "pic.x.com/pKJdedSTqa",
+              "end": 74,
+              "expanded_url": "https://x.com/b4rleyliving/status/1895720181617606726/photo/4",
+              "media_key": "3_1895720112038006784",
+              "start": 51,
+              "url": "https://t.co/pKJdedSTqa"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1895720181617606726",
+        "in_reply_to_user_id": "1878928637891887104",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "13_1895720112012791808"
+          },
+          {
+            "media_key": "13_1895720111883137024"
+          },
+          {
+            "media_key": "13_1895720111887302658"
+          },
+          {
+            "media_key": "3_1895720112038006784"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 460,
+          "impression_count": 17140,
+          "like_count": 1123,
+          "quote_count": 6,
+          "reply_count": 28,
+          "retweet_count": 246
+        },
+        "referenced_tweets": [
+          {
+            "id": "1895719749532975394",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "Ignore my annoying voice I was kinda scared lol !! https://t.co/pKJdedSTqa"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-03-27T17:27:10.000Z",
+        "description": "世界还有很多值得我们逃避的东西",
+        "id": "1243590342911410176",
+        "is_identity_verified": false,
+        "location": "加利福尼亚",
+        "most_recent_tweet_id": "2125129431555670066",
+        "name": "饼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1243590342911410176/1762679177",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043756949473497088/uBMN18oS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1061,
+          "following_count": 1502,
+          "like_count": 77424,
+          "listed_count": 1,
+          "media_count": 136,
+          "tweet_count": 5527
+        },
+        "url": "",
+        "username": "bing2000100830",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-01-13T22:14:51.000Z",
+        "description": "“the silence depressed me. it wasn’t the silence of silence. it was my own silence.” she/her~bipolar and autistic~i love evan, ahs, stephen king, music & poetry",
+        "id": "1878928637891887104",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2048854841116799148",
+        "name": "🤍𝓂𝑜𝓇𝑔𝒶𝓃🤍",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1878928637891887104/1762385832",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1986212605422374913/ru34WJXc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1866,
+          "following_count": 263,
+          "like_count": 4297,
+          "listed_count": 2,
+          "media_count": 198,
+          "tweet_count": 1786
+        },
+        "url": "",
+        "username": "b4relyliving",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

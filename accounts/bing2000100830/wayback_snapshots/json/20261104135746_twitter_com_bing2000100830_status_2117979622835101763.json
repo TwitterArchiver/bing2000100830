@@ -1,0 +1,299 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2117853821913243648"
+      ],
+      "media_source_tweet_id": [
+        "2117853825960939930"
+      ]
+    },
+    "author_id": "1243590342911410176",
+    "conversation_id": "2117979622835101763",
+    "created_at": "2026-11-04T13:57:46.000Z",
+    "display_text_range": [
+      0,
+      60
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-04T14:57:46.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2117979622835101763"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "226479815",
+          "start": 3,
+          "username": "lestatsarmand"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/7VzIhTv5wp",
+          "end": 60,
+          "expanded_url": "https://x.com/lestatsarmand/status/2117853825960939930/photo/1",
+          "media_key": "3_2117853821913243648",
+          "start": 37,
+          "url": "https://t.co/7VzIhTv5wp"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117979622835101763",
+    "lang": "en",
+    "media_metadata": [
+      {
+        "media_key": "3_2117853821913243648"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 8131
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117853825960939930",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @lestatsarmand: GET READY AMERICA https://t.co/7VzIhTv5wp"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1120,
+        "media_key": "3_2117853821913243648",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWQg1IVXoAANnVf.jpg",
+        "width": 1118
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2117853821913243648"
+          ],
+          "media_source_tweet_id": [
+            "2117853825960939930"
+          ]
+        },
+        "author_id": "1243590342911410176",
+        "conversation_id": "2117979622835101763",
+        "created_at": "2026-11-04T13:57:46.000Z",
+        "display_text_range": [
+          0,
+          60
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T14:57:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117979622835101763"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "226479815",
+              "start": 3,
+              "username": "lestatsarmand"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/7VzIhTv5wp",
+              "end": 60,
+              "expanded_url": "https://x.com/lestatsarmand/status/2117853825960939930/photo/1",
+              "media_key": "3_2117853821913243648",
+              "start": 37,
+              "url": "https://t.co/7VzIhTv5wp"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117979622835101763",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2117853821913243648"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 8131
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117853825960939930",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @lestatsarmand: GET READY AMERICA https://t.co/7VzIhTv5wp"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2117853821913243648"
+          ]
+        },
+        "author_id": "226479815",
+        "conversation_id": "2117853825960939930",
+        "created_at": "2026-11-04T05:37:54.000Z",
+        "display_text_range": [
+          0,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T06:37:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117853825960939930"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/7VzIhTv5wp",
+              "end": 41,
+              "expanded_url": "https://x.com/lestatsarmand/status/2117853825960939930/photo/1",
+              "media_key": "3_2117853821913243648",
+              "start": 18,
+              "url": "https://t.co/7VzIhTv5wp"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117853825960939930",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2117853821913243648"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1834,
+          "impression_count": 311642,
+          "like_count": 47767,
+          "quote_count": 79,
+          "reply_count": 62,
+          "retweet_count": 8131
+        },
+        "reply_settings": "everyone",
+        "text": "GET READY AMERICA https://t.co/7VzIhTv5wp"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-03-27T17:27:10.000Z",
+        "description": "世界还有很多值得我们逃避的东西。",
+        "id": "1243590342911410176",
+        "is_identity_verified": false,
+        "location": "可以躲起来的软软的地方",
+        "most_recent_tweet_id": "2117979622835101763",
+        "name": "饼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1243590342911410176/1762679177",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043756949473497088/uBMN18oS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1015,
+          "following_count": 1445,
+          "like_count": 72734,
+          "listed_count": 0,
+          "media_count": 131,
+          "tweet_count": 5084
+        },
+        "url": "",
+        "username": "bing2000100830",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2010-12-14T07:37:15.000Z",
+        "description": "|| ʙᴏᴅʏ ɪɴ ᴀʙʏss ʜᴇᴀʀᴛ ᴀʟsᴏ ɪɴ ᴀʙʏss || free 🇵🇸 || 🔞ᴍᴜʟᴛɪꜰᴀɴᴅᴏᴍ || priv @remembermic",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 84,
+                "start": 72,
+                "username": "remembermic"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "lestatspissboy.straw.page",
+                "end": 23,
+                "expanded_url": "https://lestatspissboy.straw.page/",
+                "start": 0,
+                "url": "https://t.co/Wbx9q8fjpa"
+              }
+            ]
+          }
+        },
+        "id": "226479815",
+        "is_identity_verified": false,
+        "location": "32 • queer • he|they|mew • ✡︎",
+        "most_recent_tweet_id": "2117959712453062911",
+        "name": "𖤐 || мι¢ ||",
+        "pinned_tweet_id": "1608712221823229952",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/226479815/1771905064",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2068559795259379713/9BhhXKUc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1541,
+          "following_count": 3366,
+          "like_count": 139369,
+          "listed_count": 21,
+          "media_count": 2282,
+          "tweet_count": 41063
+        },
+        "url": "https://t.co/Wbx9q8fjpa",
+        "username": "lestatsarmand",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,276 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2118038017625513984"
+      ],
+      "media_source_tweet_id": [
+        "2118038026425122898"
+      ]
+    },
+    "author_id": "1243590342911410176",
+    "conversation_id": "2118100774651912563",
+    "created_at": "2026-11-04T21:59:11.000Z",
+    "display_text_range": [
+      0,
+      34
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-04T22:59:11.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2118100774651912563"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1313647919908745220",
+          "start": 3,
+          "username": "7i__g"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/A4bG9JH3AY",
+          "end": 34,
+          "expanded_url": "https://x.com/7i__g/status/2118038026425122898/photo/1",
+          "media_key": "3_2118038017625513984",
+          "start": 11,
+          "url": "https://t.co/A4bG9JH3AY"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118100774651912563",
+    "lang": "zxx",
+    "media_metadata": [
+      {
+        "media_key": "3_2118038017625513984"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 74
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118038026425122898",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @7i__g: https://t.co/A4bG9JH3AY"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1369,
+        "media_key": "3_2118038017625513984",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWTIWu1XYAAWzsf.jpg",
+        "width": 1097
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2118038017625513984"
+          ],
+          "media_source_tweet_id": [
+            "2118038026425122898"
+          ]
+        },
+        "author_id": "1243590342911410176",
+        "conversation_id": "2118100774651912563",
+        "created_at": "2026-11-04T21:59:11.000Z",
+        "display_text_range": [
+          0,
+          34
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T22:59:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118100774651912563"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1313647919908745220",
+              "start": 3,
+              "username": "7i__g"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/A4bG9JH3AY",
+              "end": 34,
+              "expanded_url": "https://x.com/7i__g/status/2118038026425122898/photo/1",
+              "media_key": "3_2118038017625513984",
+              "start": 11,
+              "url": "https://t.co/A4bG9JH3AY"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118100774651912563",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2118038017625513984"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 74
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118038026425122898",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @7i__g: https://t.co/A4bG9JH3AY"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2118038017625513984"
+          ]
+        },
+        "author_id": "1313647919908745220",
+        "conversation_id": "2118038026425122898",
+        "created_at": "2026-11-04T17:49:51.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T18:49:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118038026425122898"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/A4bG9JH3AY",
+              "end": 23,
+              "expanded_url": "https://x.com/7i__g/status/2118038026425122898/photo/1",
+              "media_key": "3_2118038017625513984",
+              "start": 0,
+              "url": "https://t.co/A4bG9JH3AY"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118038026425122898",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2118038017625513984"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 15,
+          "impression_count": 3864,
+          "like_count": 436,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 74
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/A4bG9JH3AY"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-03-27T17:27:10.000Z",
+        "description": "世界还有很多值得我们逃避的东西。",
+        "id": "1243590342911410176",
+        "is_identity_verified": false,
+        "location": "可以躲起来的软软的地方",
+        "most_recent_tweet_id": "2118100774651912563",
+        "name": "饼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1243590342911410176/1762679177",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043756949473497088/uBMN18oS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1013,
+          "following_count": 1449,
+          "like_count": 72858,
+          "listed_count": 0,
+          "media_count": 131,
+          "tweet_count": 5104
+        },
+        "url": "",
+        "username": "bing2000100830",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-10-07T01:11:08.000Z",
+        "description": "˚ʚ ❀ ♡ ❀ .",
+        "id": "1313647919908745220",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2118038026425122898",
+        "name": "ًً",
+        "pinned_tweet_id": "2081568902815875386",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1313647919908745220/1765188049",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1997969157204127744/A_-9ztr2_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 39338,
+          "following_count": 33,
+          "like_count": 352942,
+          "listed_count": 61,
+          "media_count": 2096,
+          "tweet_count": 5695
+        },
+        "url": "",
+        "username": "7i__g",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

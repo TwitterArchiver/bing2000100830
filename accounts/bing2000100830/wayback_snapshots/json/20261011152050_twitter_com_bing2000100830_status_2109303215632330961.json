@@ -1,0 +1,214 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1243590342911410176",
+    "conversation_id": "2109303215632330961",
+    "created_at": "2026-10-11T15:20:50.000Z",
+    "display_text_range": [
+      0,
+      57
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-11T16:20:50.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2109303215632330961"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2065776805630607360",
+          "start": 3,
+          "username": "shylyyyyou"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109303215632330961",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 25
+    },
+    "referenced_tweets": [
+      {
+        "id": "2108900481376657540",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @shylyyyyou: 我完全没有办法对一个心理低龄，一直要被照顾被哄的人产生好感，因为那是我要扮演的角色"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1243590342911410176",
+        "conversation_id": "2109303215632330961",
+        "created_at": "2026-10-11T15:20:50.000Z",
+        "display_text_range": [
+          0,
+          57
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-11T16:20:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109303215632330961"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2065776805630607360",
+              "start": 3,
+              "username": "shylyyyyou"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109303215632330961",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 25
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108900481376657540",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @shylyyyyou: 我完全没有办法对一个心理低龄，一直要被照顾被哄的人产生好感，因为那是我要扮演的角色"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2065776805630607360",
+        "conversation_id": "2108900481376657540",
+        "created_at": "2026-10-10T12:40:30.000Z",
+        "display_text_range": [
+          0,
+          41
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-10T13:40:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2108900481376657540"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2108900481376657540",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3,
+          "impression_count": 4027,
+          "like_count": 173,
+          "quote_count": 3,
+          "reply_count": 24,
+          "retweet_count": 25
+        },
+        "reply_settings": "everyone",
+        "text": "我完全没有办法对一个心理低龄，一直要被照顾被哄的人产生好感，因为那是我要扮演的角色"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-03-27T17:27:10.000Z",
+        "description": "世界还有很多值得我们逃避的东西。",
+        "id": "1243590342911410176",
+        "is_identity_verified": false,
+        "location": "可以躲起来的软软的地方",
+        "most_recent_tweet_id": "2109303215632330961",
+        "name": "饼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1243590342911410176/1762679177",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043756949473497088/uBMN18oS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1023,
+          "following_count": 1448,
+          "like_count": 69175,
+          "listed_count": 2,
+          "media_count": 130,
+          "tweet_count": 4660
+        },
+        "url": "",
+        "username": "bing2000100830",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-13T12:43:41.000Z",
+        "description": "挚爱 @C2421093947451\n傻逼别找我ㅇㅅㅇ",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 18,
+                "start": 3,
+                "username": "C2421093947451"
+              }
+            ]
+          }
+        },
+        "id": "2065776805630607360",
+        "is_identity_verified": false,
+        "location": "幸福",
+        "most_recent_tweet_id": "2109263648766242916",
+        "name": "08",
+        "pinned_tweet_id": "2107483205964316811",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2065776805630607360/1791728961",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109289249698992128/O3LJRzS4_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 62,
+          "following_count": 54,
+          "like_count": 246,
+          "listed_count": 0,
+          "media_count": 2,
+          "tweet_count": 135
+        },
+        "url": "",
+        "username": "shylyyyyou",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

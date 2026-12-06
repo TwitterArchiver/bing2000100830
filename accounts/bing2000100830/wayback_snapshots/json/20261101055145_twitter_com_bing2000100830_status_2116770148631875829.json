@@ -1,0 +1,214 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1243590342911410176",
+    "conversation_id": "2116770148631875829",
+    "created_at": "2026-11-01T05:51:45.000Z",
+    "display_text_range": [
+      0,
+      129
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-01T06:51:45.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2116770148631875829"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1701315811405676544",
+          "start": 3,
+          "username": "gozodochilde"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116770148631875829",
+    "lang": "pt",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1354
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116525906647007666",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @gozodochilde: Passar fumaça pra boca de outra pessoa é extremamente atraente mas vocês não estão preparados pra essa conversa"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1243590342911410176",
+        "conversation_id": "2116770148631875829",
+        "created_at": "2026-11-01T05:51:45.000Z",
+        "display_text_range": [
+          0,
+          129
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-01T06:51:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116770148631875829"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1701315811405676544",
+              "start": 3,
+              "username": "gozodochilde"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116770148631875829",
+        "lang": "pt",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1354
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116525906647007666",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @gozodochilde: Passar fumaça pra boca de outra pessoa é extremamente atraente mas vocês não estão preparados pra essa conversa"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1701315811405676544",
+        "conversation_id": "2116525906647007666",
+        "created_at": "2026-10-31T13:41:13.000Z",
+        "display_text_range": [
+          0,
+          111
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-31T14:41:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116525906647007666"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2116525906647007666",
+        "lang": "pt",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 116,
+          "impression_count": 26616,
+          "like_count": 3874,
+          "quote_count": 79,
+          "reply_count": 28,
+          "retweet_count": 1354
+        },
+        "reply_settings": "everyone",
+        "text": "Passar fumaça pra boca de outra pessoa é extremamente atraente mas vocês não estão preparados pra essa conversa"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-03-27T17:27:10.000Z",
+        "description": "世界还有很多值得我们逃避的东西。",
+        "id": "1243590342911410176",
+        "is_identity_verified": false,
+        "location": "可以躲起来的软软的地方",
+        "most_recent_tweet_id": "2116770148631875829",
+        "name": "饼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1243590342911410176/1762679177",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043756949473497088/uBMN18oS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1015,
+          "following_count": 1443,
+          "like_count": 71965,
+          "listed_count": 0,
+          "media_count": 131,
+          "tweet_count": 4958
+        },
+        "url": "",
+        "username": "bing2000100830",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-09-11T19:24:42.000Z",
+        "description": "♱ ⊹ ۪ ࣪ ꒰ No alarms and no surprises | ele/dele 𖤐 ࣪ ׅ\n#emotwt",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 61,
+                "start": 54,
+                "tag": "emotwt"
+              }
+            ]
+          }
+        },
+        "id": "1701315811405676544",
+        "is_identity_verified": false,
+        "location": ":3",
+        "most_recent_tweet_id": "2116757956629069885",
+        "name": "🐁 Ash 𖤐",
+        "pinned_tweet_id": "2091026923925200940",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1701315811405676544/1772094357",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114928533889785859/y78sDhYt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3487,
+          "following_count": 2019,
+          "like_count": 29445,
+          "listed_count": 34,
+          "media_count": 2191,
+          "tweet_count": 36677
+        },
+        "url": "",
+        "username": "gozodochilde",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

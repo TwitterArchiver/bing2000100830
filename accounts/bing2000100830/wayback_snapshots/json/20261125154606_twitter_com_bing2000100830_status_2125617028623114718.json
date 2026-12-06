@@ -1,0 +1,473 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2041500165350281216"
+      ],
+      "media_source_tweet_id": [
+        "2041500260607086660"
+      ]
+    },
+    "author_id": "1243590342911410176",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+          "id": "1557696888568045569",
+          "name": "Food & Beverage Business"
+        }
+      }
+    ],
+    "conversation_id": "2125617028623114718",
+    "created_at": "2026-11-25T15:46:06.000Z",
+    "display_text_range": [
+      0,
+      95
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-25T16:46:06.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125617028623114718"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1683049829100920833",
+          "start": 3,
+          "username": "feernbjf"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/QlUPvqpDoF",
+          "end": 95,
+          "expanded_url": "https://x.com/caiogt__/status/2041500260607086660/video/1",
+          "media_key": "13_2041500165350281216",
+          "start": 72,
+          "url": "https://t.co/QlUPvqpDoF"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125617028623114718",
+    "lang": "pt",
+    "media_metadata": [
+      {
+        "media_key": "13_2041500165350281216"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 834
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125275975416156401",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @feernbjf: os role que eu fico com raiva q minha mae me proíbe de ir\nhttps://t.co/QlUPvqpDoF"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 21941,
+        "height": 720,
+        "media_key": "13_2041500165350281216",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2041500165350281216/img/OgZb1oAribXm7KMm.jpg",
+        "public_metrics": {
+          "view_count": 2890437
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2041500165350281216/vid/avc1/360x270/tFxwm-WUkr5sQFMA.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2041500165350281216/vid/avc1/480x360/YTd6RLWBklr940WM.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2041500165350281216/vid/avc1/960x720/p14xYbV8BU8i2p2N.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2041500165350281216/pl/RG8GsyXYUyzrFeN4.m3u8"
+          }
+        ],
+        "width": 960
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2041500165350281216"
+          ],
+          "media_source_tweet_id": [
+            "2041500260607086660"
+          ]
+        },
+        "author_id": "1243590342911410176",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2125617028623114718",
+        "created_at": "2026-11-25T15:46:06.000Z",
+        "display_text_range": [
+          0,
+          95
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T16:46:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125617028623114718"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1683049829100920833",
+              "start": 3,
+              "username": "feernbjf"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/QlUPvqpDoF",
+              "end": 95,
+              "expanded_url": "https://x.com/caiogt__/status/2041500260607086660/video/1",
+              "media_key": "13_2041500165350281216",
+              "start": 72,
+              "url": "https://t.co/QlUPvqpDoF"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125617028623114718",
+        "lang": "pt",
+        "media_metadata": [
+          {
+            "media_key": "13_2041500165350281216"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 834
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125275975416156401",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @feernbjf: os role que eu fico com raiva q minha mae me proíbe de ir\nhttps://t.co/QlUPvqpDoF"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2041500165350281216"
+          ],
+          "media_source_tweet_id": [
+            "2041500260607086660"
+          ]
+        },
+        "author_id": "1683049829100920833",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2125275975416156401",
+        "created_at": "2026-11-24T17:10:52.000Z",
+        "display_text_range": [
+          0,
+          81
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T18:10:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125275975416156401"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/QlUPvqpDoF",
+              "end": 81,
+              "expanded_url": "https://x.com/caiogt__/status/2041500260607086660/video/1",
+              "media_key": "13_2041500165350281216",
+              "start": 58,
+              "url": "https://t.co/QlUPvqpDoF"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125275975416156401",
+        "lang": "pt",
+        "media_metadata": [
+          {
+            "media_key": "13_2041500165350281216"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 149,
+          "impression_count": 43768,
+          "like_count": 2978,
+          "quote_count": 14,
+          "reply_count": 7,
+          "retweet_count": 834
+        },
+        "reply_settings": "everyone",
+        "text": "os role que eu fico com raiva q minha mae me proíbe de ir\nhttps://t.co/QlUPvqpDoF"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2041500165350281216"
+          ]
+        },
+        "author_id": "1349512252626358273",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "id": "733774105166548992",
+              "name": "Neymar "
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to sports nutrition, athletic apparel, sports apps, fitness venues",
+              "id": "1557697289971322880",
+              "name": "Sports & Fitness Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "An athlete in the world, like Serena Williams or Lionel Messi",
+              "id": "60",
+              "name": "Athlete"
+            },
+            "entity": {
+              "id": "733774105166548992",
+              "name": "Neymar "
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "733756536430809088",
+              "name": "Soccer"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "733774105166548992",
+              "name": "Neymar "
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Sports",
+              "id": "847900493514891265",
+              "name": "Sports"
+            }
+          }
+        ],
+        "conversation_id": "2041500260607086660",
+        "created_at": "2026-04-07T12:56:06.000Z",
+        "display_text_range": [
+          0,
+          69
+        ],
+        "edit_controls": {
+          "editable_until": "2026-04-07T13:56:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2041500260607086660"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/gZAy2Oze97",
+              "end": 93,
+              "expanded_url": "https://x.com/caiogt__/status/2041500260607086660/video/1",
+              "media_key": "13_2041500165350281216",
+              "start": 70,
+              "url": "https://t.co/gZAy2Oze97"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2041500260607086660",
+        "lang": "pt",
+        "media_metadata": [
+          {
+            "media_key": "13_2041500165350281216"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1305,
+          "impression_count": 4400783,
+          "like_count": 12248,
+          "quote_count": 127,
+          "reply_count": 128,
+          "retweet_count": 1836
+        },
+        "reply_settings": "everyone",
+        "text": "“o neymar só pensa em festa”\nnós se fosse reserva do xv de piracicaba https://t.co/gZAy2Oze97"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-03-27T17:27:10.000Z",
+        "description": "世界还有很多值得我们逃避的东西",
+        "id": "1243590342911410176",
+        "is_identity_verified": false,
+        "location": "加利福尼亚",
+        "most_recent_tweet_id": "2125617028623114718",
+        "name": "饼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1243590342911410176/1762679177",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043756949473497088/uBMN18oS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1066,
+          "following_count": 1516,
+          "like_count": 78132,
+          "listed_count": 2,
+          "media_count": 136,
+          "tweet_count": 5582
+        },
+        "url": "",
+        "username": "bing2000100830",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-07-23T09:42:30.000Z",
+        "description": "mds essa fernanda eh toda linda ne",
+        "id": "1683049829100920833",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2125605348497088848",
+        "name": "mafe",
+        "pinned_tweet_id": "2123977156132733335",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1683049829100920833/1795514750",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2125604811366121472/C94eNCXZ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 68,
+          "following_count": 38,
+          "like_count": 2338,
+          "listed_count": 0,
+          "media_count": 108,
+          "tweet_count": 901
+        },
+        "url": "",
+        "username": "feernbjf",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

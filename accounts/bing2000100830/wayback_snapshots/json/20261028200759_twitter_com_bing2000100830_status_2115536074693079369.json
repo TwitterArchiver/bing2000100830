@@ -1,0 +1,290 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2115431976056578048"
+      ],
+      "media_source_tweet_id": [
+        "2115431989721583769"
+      ]
+    },
+    "author_id": "1243590342911410176",
+    "conversation_id": "2115536074693079369",
+    "created_at": "2026-10-28T20:07:59.000Z",
+    "display_text_range": [
+      0,
+      46
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-28T21:07:59.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2115536074693079369"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "1275039704631541760",
+          "start": 3,
+          "username": "wakusei_telex"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/xeq4pPEEkh",
+          "end": 46,
+          "expanded_url": "https://x.com/wakusei_telex/status/2115431989721583769/photo/1",
+          "media_key": "3_2115431976056578048",
+          "start": 23,
+          "url": "https://t.co/xeq4pPEEkh"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115536074693079369",
+    "lang": "und",
+    "media_metadata": [
+      {
+        "media_key": "3_2115431976056578048"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 58
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115431989721583769",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @wakusei_telex: ame https://t.co/xeq4pPEEkh"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2800,
+        "media_key": "3_2115431976056578048",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVuGLJda4AAT9RY.jpg",
+        "width": 1600
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2115431976056578048"
+          ],
+          "media_source_tweet_id": [
+            "2115431989721583769"
+          ]
+        },
+        "author_id": "1243590342911410176",
+        "conversation_id": "2115536074693079369",
+        "created_at": "2026-10-28T20:07:59.000Z",
+        "display_text_range": [
+          0,
+          46
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-28T21:07:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115536074693079369"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "1275039704631541760",
+              "start": 3,
+              "username": "wakusei_telex"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/xeq4pPEEkh",
+              "end": 46,
+              "expanded_url": "https://x.com/wakusei_telex/status/2115431989721583769/photo/1",
+              "media_key": "3_2115431976056578048",
+              "start": 23,
+              "url": "https://t.co/xeq4pPEEkh"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115536074693079369",
+        "lang": "und",
+        "media_metadata": [
+          {
+            "media_key": "3_2115431976056578048"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 58
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115431989721583769",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @wakusei_telex: ame https://t.co/xeq4pPEEkh"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2115431976056578048"
+          ]
+        },
+        "author_id": "1275039704631541760",
+        "conversation_id": "2115431989721583769",
+        "created_at": "2026-10-28T13:14:23.000Z",
+        "display_text_range": [
+          0,
+          3
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-28T14:14:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115431989721583769"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/xeq4pPEEkh",
+              "end": 27,
+              "expanded_url": "https://x.com/wakusei_telex/status/2115431989721583769/photo/1",
+              "media_key": "3_2115431976056578048",
+              "start": 4,
+              "url": "https://t.co/xeq4pPEEkh"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115431989721583769",
+        "lang": "und",
+        "media_metadata": [
+          {
+            "media_key": "3_2115431976056578048"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 36,
+          "impression_count": 2311,
+          "like_count": 400,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 58
+        },
+        "reply_settings": "everyone",
+        "text": "ame https://t.co/xeq4pPEEkh"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-03-27T17:27:10.000Z",
+        "description": "世界还有很多值得我们逃避的东西。",
+        "id": "1243590342911410176",
+        "is_identity_verified": false,
+        "location": "可以躲起来的软软的地方",
+        "most_recent_tweet_id": "2115536074693079369",
+        "name": "饼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1243590342911410176/1762679177",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043756949473497088/uBMN18oS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1019,
+          "following_count": 1447,
+          "like_count": 71333,
+          "listed_count": 0,
+          "media_count": 131,
+          "tweet_count": 4908
+        },
+        "url": "",
+        "username": "bing2000100830",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-06-22T12:15:43.000Z",
+        "description": "個人アカウント。音楽 / アニメ / 映画 / 生活 / 絵etc",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "vgen.co/__nin_gen",
+                "end": 23,
+                "expanded_url": "https://vgen.co/__nin_gen",
+                "start": 0,
+                "url": "https://t.co/GIFopuSXxX"
+              }
+            ]
+          }
+        },
+        "id": "1275039704631541760",
+        "is_identity_verified": false,
+        "location": "海外在住者",
+        "most_recent_tweet_id": "2115432139001106446",
+        "name": "ひでみんet moi",
+        "pinned_tweet_id": "2112899786080936044",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1275039704631541760/1786971916",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2089333991833001986/Ec-UIf6h_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3224,
+          "following_count": 475,
+          "like_count": 170810,
+          "listed_count": 24,
+          "media_count": 715,
+          "tweet_count": 7252
+        },
+        "url": "https://t.co/GIFopuSXxX",
+        "username": "wakusei_telex",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

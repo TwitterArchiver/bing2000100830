@@ -1,0 +1,352 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2125817814468472832"
+      ],
+      "media_source_tweet_id": [
+        "2125992980389437518"
+      ]
+    },
+    "author_id": "1243590342911410176",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+          "id": "1557696888568045569",
+          "name": "Food & Beverage Business"
+        }
+      }
+    ],
+    "conversation_id": "2126167699495792833",
+    "created_at": "2026-11-27T04:14:16.000Z",
+    "display_text_range": [
+      0,
+      134
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-27T05:14:16.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126167699495792833"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "753424463560052736",
+          "start": 3,
+          "username": "AcervoCharts"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/X6ZpbrjidI",
+          "end": 134,
+          "expanded_url": "https://x.com/AcervoCharts/status/2125992980389437518/photo/1",
+          "media_key": "3_2125817814468472832",
+          "start": 111,
+          "url": "https://t.co/X6ZpbrjidI"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126167699495792833",
+    "lang": "pt",
+    "media_metadata": [
+      {
+        "media_key": "3_2125817814468472832"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 2287
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125992980389437518",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @AcervoCharts: A batata foi eleita o ‘Melhor Vegetal de Todos os Tempos’ em votação acirrada contra o alho. https://t.co/X6ZpbrjidI"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1200,
+        "media_key": "3_2125817814468472832",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYBsCgiXMAAlB36.jpg",
+        "width": 1200
+      },
+      {
+        "height": 411,
+        "media_key": "3_2125817802833424384",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYBsB1MWcAAQfwL.jpg",
+        "width": 411
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125817814468472832"
+          ],
+          "media_source_tweet_id": [
+            "2125992980389437518"
+          ]
+        },
+        "author_id": "1243590342911410176",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2126167699495792833",
+        "created_at": "2026-11-27T04:14:16.000Z",
+        "display_text_range": [
+          0,
+          134
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T05:14:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126167699495792833"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "753424463560052736",
+              "start": 3,
+              "username": "AcervoCharts"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/X6ZpbrjidI",
+              "end": 134,
+              "expanded_url": "https://x.com/AcervoCharts/status/2125992980389437518/photo/1",
+              "media_key": "3_2125817814468472832",
+              "start": 111,
+              "url": "https://t.co/X6ZpbrjidI"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126167699495792833",
+        "lang": "pt",
+        "media_metadata": [
+          {
+            "media_key": "3_2125817814468472832"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 2287
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125992980389437518",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @AcervoCharts: A batata foi eleita o ‘Melhor Vegetal de Todos os Tempos’ em votação acirrada contra o alho. https://t.co/X6ZpbrjidI"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125817814468472832",
+            "3_2125817802833424384"
+          ]
+        },
+        "author_id": "753424463560052736",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2125992980389437518",
+        "created_at": "2026-11-26T16:40:00.000Z",
+        "display_text_range": [
+          0,
+          92
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T17:40:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125992980389437518"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/X6ZpbrjidI",
+              "end": 116,
+              "expanded_url": "https://x.com/AcervoCharts/status/2125992980389437518/photo/1",
+              "media_key": "3_2125817814468472832",
+              "start": 93,
+              "url": "https://t.co/X6ZpbrjidI"
+            },
+            {
+              "display_url": "pic.x.com/X6ZpbrjidI",
+              "end": 116,
+              "expanded_url": "https://x.com/AcervoCharts/status/2125992980389437518/photo/2",
+              "media_key": "3_2125817802833424384",
+              "start": 93,
+              "url": "https://t.co/X6ZpbrjidI"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125992980389437518",
+        "lang": "pt",
+        "media_metadata": [
+          {
+            "media_key": "3_2125817814468472832"
+          },
+          {
+            "media_key": "3_2125817802833424384"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 606,
+          "impression_count": 298402,
+          "like_count": 29721,
+          "quote_count": 497,
+          "reply_count": 154,
+          "retweet_count": 2287
+        },
+        "reply_settings": "everyone",
+        "text": "A batata foi eleita o ‘Melhor Vegetal de Todos os Tempos’ em votação acirrada contra o alho. https://t.co/X6ZpbrjidI"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-03-27T17:27:10.000Z",
+        "description": "世界还有很多值得我们逃避的东西",
+        "id": "1243590342911410176",
+        "is_identity_verified": false,
+        "location": "Northeast Asisa",
+        "most_recent_tweet_id": "2126167699495792833",
+        "name": "饼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1243590342911410176/1762679177",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043756949473497088/uBMN18oS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1080,
+          "following_count": 1533,
+          "like_count": 78885,
+          "listed_count": 2,
+          "media_count": 138,
+          "tweet_count": 5652
+        },
+        "url": "",
+        "username": "bing2000100830",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2016-07-14T03:02:45.000Z",
+        "description": "Curiosidades, entretenimento e cultura pop.\n✉️ publi@portalacervo.com.br",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "portalacervo.com.br",
+                "end": 23,
+                "expanded_url": "http://portalacervo.com.br",
+                "start": 0,
+                "url": "https://t.co/BICfVvadSo"
+              }
+            ]
+          }
+        },
+        "id": "753424463560052736",
+        "is_identity_verified": false,
+        "location": "Brasil",
+        "most_recent_tweet_id": "2126043316060041248",
+        "name": "ACERVO",
+        "pinned_tweet_id": "2124971249172439120",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/753424463560052736/1741140075",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1897105347287908352/g-209otg_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 302950,
+          "following_count": 7482,
+          "like_count": 26946,
+          "listed_count": 368,
+          "media_count": 15238,
+          "tweet_count": 16182
+        },
+        "url": "https://t.co/BICfVvadSo",
+        "username": "AcervoCharts",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

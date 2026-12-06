@@ -1,0 +1,365 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2122195988697808896"
+      ],
+      "media_source_tweet_id": [
+        "2122196223549468834"
+      ]
+    },
+    "author_id": "1243590342911410176",
+    "conversation_id": "2125532011007713368",
+    "created_at": "2026-11-25T10:08:16.000Z",
+    "display_text_range": [
+      0,
+      51
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-25T11:08:16.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125532011007713368"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2107100439997247488",
+          "start": 3,
+          "username": "Frankfapd"
+        },
+        {
+          "end": 22,
+          "id": "2092201306949918720",
+          "start": 15,
+          "username": "hq00rl"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/DG5ely6KCW",
+          "end": 51,
+          "expanded_url": "https://x.com/Frankfapd/status/2122196223549468834/video/1",
+          "media_key": "13_2122195988697808896",
+          "start": 28,
+          "url": "https://t.co/DG5ely6KCW"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125532011007713368",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "13_2122195988697808896"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 2
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122196223549468834",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Frankfapd: @hq00rl 参考视频 https://t.co/DG5ely6KCW"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 31532,
+        "height": 714,
+        "media_key": "13_2122195988697808896",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2122195988697808896/img/RBIZx9DcIfXx2RUM.jpg",
+        "public_metrics": {
+          "view_count": 325
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2122195988697808896/vid/avc1/484x270/Sw-vHWgx0aJyPO88.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2122195988697808896/vid/avc1/644x360/-mq0p2jgnPad_UZH.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2122195988697808896/vid/avc1/1280x714/KgfPtvrFWcIn1OO5.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2122195988697808896/pl/sb4rhWslBQ9apitI.m3u8"
+          }
+        ],
+        "width": 1280
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2122195988697808896"
+          ],
+          "media_source_tweet_id": [
+            "2122196223549468834"
+          ]
+        },
+        "author_id": "1243590342911410176",
+        "conversation_id": "2125532011007713368",
+        "created_at": "2026-11-25T10:08:16.000Z",
+        "display_text_range": [
+          0,
+          51
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T11:08:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125532011007713368"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2107100439997247488",
+              "start": 3,
+              "username": "Frankfapd"
+            },
+            {
+              "end": 22,
+              "id": "2092201306949918720",
+              "start": 15,
+              "username": "hq00rl"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/DG5ely6KCW",
+              "end": 51,
+              "expanded_url": "https://x.com/Frankfapd/status/2122196223549468834/video/1",
+              "media_key": "13_2122195988697808896",
+              "start": 28,
+              "url": "https://t.co/DG5ely6KCW"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125532011007713368",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2122195988697808896"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 2
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122196223549468834",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Frankfapd: @hq00rl 参考视频 https://t.co/DG5ely6KCW"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2122195988697808896"
+          ]
+        },
+        "author_id": "2107100439997247488",
+        "conversation_id": "2121843464132538764",
+        "created_at": "2026-11-16T05:13:02.000Z",
+        "display_text_range": [
+          8,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-16T06:13:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122196223549468834"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "2092201306949918720",
+              "start": 0,
+              "username": "hq00rl"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/DG5ely6KCW",
+              "end": 36,
+              "expanded_url": "https://x.com/Frankfapd/status/2122196223549468834/video/1",
+              "media_key": "13_2122195988697808896",
+              "start": 13,
+              "url": "https://t.co/DG5ely6KCW"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122196223549468834",
+        "in_reply_to_user_id": "2092201306949918720",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2122195988697808896"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 535,
+          "like_count": 9,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 2
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121843464132538764",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@hq00rl 参考视频 https://t.co/DG5ely6KCW"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-03-27T17:27:10.000Z",
+        "description": "世界还有很多值得我们逃避的东西",
+        "id": "1243590342911410176",
+        "is_identity_verified": false,
+        "location": "加利福尼亚",
+        "most_recent_tweet_id": "2125532011007713368",
+        "name": "饼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1243590342911410176/1762679177",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043756949473497088/uBMN18oS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1064,
+          "following_count": 1511,
+          "like_count": 77938,
+          "listed_count": 2,
+          "media_count": 136,
+          "tweet_count": 5564
+        },
+        "url": "",
+        "username": "bing2000100830",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-05T13:30:33.000Z",
+        "description": "Gathering constellations in the dark.\nThoughts,  and the cold between stars.",
+        "id": "2107100439997247488",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2124727557471842398",
+        "name": "StarAtlas",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2107100439997247488/1794151220",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2119449951130333184/y0CKhhv8_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4,
+          "following_count": 27,
+          "like_count": 42,
+          "listed_count": 0,
+          "media_count": 16,
+          "tweet_count": 91
+        },
+        "url": "",
+        "username": "Frankfapd",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-25T10:44:28.000Z",
+        "description": "live, even with nothing\nface the pain, even fragile\nstayawake, even numb.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/hq00rl/bit",
+                "end": 23,
+                "expanded_url": "https://ngl.link/hq00rl/bit",
+                "start": 0,
+                "url": "https://t.co/oxtNBAlEf1"
+              }
+            ]
+          }
+        },
+        "id": "2092201306949918720",
+        "is_identity_verified": false,
+        "location": "light",
+        "most_recent_tweet_id": "2125518270182920306",
+        "name": "jnovo🇺🇸",
+        "pinned_tweet_id": "2122206085289591075",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2092201306949918720/1795254112",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2122622158136594433/SaFHNEK9_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 450,
+          "following_count": 75,
+          "like_count": 2665,
+          "listed_count": 2,
+          "media_count": 178,
+          "tweet_count": 663
+        },
+        "url": "https://t.co/oxtNBAlEf1",
+        "username": "hq00rl",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

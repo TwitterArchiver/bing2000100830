@@ -1,0 +1,237 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1243590342911410176",
+    "conversation_id": "2126549139605655818",
+    "created_at": "2026-11-28T05:37:54.000Z",
+    "display_text_range": [
+      15,
+      16
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-28T06:37:54.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126551136304079237"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2031216746502533120",
+          "start": 0,
+          "username": "Oyama_Journal"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126551136304079237",
+    "in_reply_to_user_id": "2031216746502533120",
+    "lang": "qme",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126549139605655818",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Oyama_Journal 🐔"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1243590342911410176",
+        "conversation_id": "2126549139605655818",
+        "created_at": "2026-11-28T05:37:54.000Z",
+        "display_text_range": [
+          15,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T06:37:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126551136304079237"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2031216746502533120",
+              "start": 0,
+              "username": "Oyama_Journal"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126551136304079237",
+        "in_reply_to_user_id": "2031216746502533120",
+        "lang": "qme",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126549139605655818",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Oyama_Journal 🐔"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2031216746502533120",
+        "conversation_id": "2126549139605655818",
+        "created_at": "2026-11-28T05:29:58.000Z",
+        "display_text_range": [
+          0,
+          11
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T06:29:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126549139605655818"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2126549139605655818",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 44,
+          "like_count": 3,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "找到了个无痛的方法离开"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-03-27T17:27:10.000Z",
+        "description": "世界还有很多值得我们逃避的东西",
+        "id": "1243590342911410176",
+        "is_identity_verified": false,
+        "location": "Northeast Asisa",
+        "most_recent_tweet_id": "2126551136304079237",
+        "name": "饼",
+        "pinned_tweet_id": "2126034069511442610",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1243590342911410176/1762679177",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043756949473497088/uBMN18oS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1099,
+          "following_count": 1554,
+          "like_count": 79793,
+          "listed_count": 2,
+          "media_count": 138,
+          "tweet_count": 5729
+        },
+        "url": "",
+        "username": "bing2000100830",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-03-10T03:53:28.000Z",
+        "description": "📚 以禁毒、法律教育及损害减少（harm reduction）为目的，通过非世俗及去道德的理念，追求真实的知识与反馈。\nTelegram交流群\nhttps://t.co/TqCYNUO62Q\nDiscord交流群\nhttps://t.co/EDqcpGOHZK",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "t.me/Oyama_Journal",
+                "end": 95,
+                "expanded_url": "https://t.me/Oyama_Journal",
+                "start": 72,
+                "url": "https://t.co/TqCYNUO62Q"
+              },
+              {
+                "display_url": "discord.gg/XmNt8AXCEb",
+                "end": 130,
+                "expanded_url": "https://discord.gg/XmNt8AXCEb",
+                "start": 107,
+                "url": "https://t.co/EDqcpGOHZK"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "journal.mahiro.uk",
+                "end": 23,
+                "expanded_url": "https://journal.mahiro.uk",
+                "start": 0,
+                "url": "https://t.co/dCeYt5qh4w"
+              }
+            ]
+          }
+        },
+        "id": "2031216746502533120",
+        "is_identity_verified": false,
+        "location": "在你心中",
+        "most_recent_tweet_id": "2126549139605655818",
+        "name": "+.Oyama Journal.+",
+        "pinned_tweet_id": "2126488290450972784",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2031216746502533120/1795835309",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2126249330084573184/aD1rgt9z_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4847,
+          "following_count": 7167,
+          "like_count": 1349,
+          "listed_count": 7,
+          "media_count": 46,
+          "tweet_count": 1378
+        },
+        "url": "https://t.co/dCeYt5qh4w",
+        "username": "Oyama_Journal",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

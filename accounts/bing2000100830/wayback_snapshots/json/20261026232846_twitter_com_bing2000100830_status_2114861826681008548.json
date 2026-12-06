@@ -1,0 +1,254 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1243590342911410176",
+    "conversation_id": "2114861826681008548",
+    "created_at": "2026-10-26T23:28:46.000Z",
+    "display_text_range": [
+      0,
+      57
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-27T00:28:46.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114861826681008548"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1979444474565791752",
+          "start": 3,
+          "username": "01mklq"
+        },
+        {
+          "end": 21,
+          "id": "2104054938066411520",
+          "start": 12,
+          "username": "zfsan_19"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114861826681008548",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 2
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114299413153927656",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @01mklq: @zfsan_19 自分も通話中しこってんの見ててって言われて無言で通話切ったことあります"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1243590342911410176",
+        "conversation_id": "2114861826681008548",
+        "created_at": "2026-10-26T23:28:46.000Z",
+        "display_text_range": [
+          0,
+          57
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-27T00:28:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114861826681008548"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1979444474565791752",
+              "start": 3,
+              "username": "01mklq"
+            },
+            {
+              "end": 21,
+              "id": "2104054938066411520",
+              "start": 12,
+              "username": "zfsan_19"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114861826681008548",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 2
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114299413153927656",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @01mklq: @zfsan_19 自分も通話中しこってんの見ててって言われて無言で通話切ったことあります"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1979444474565791752",
+        "conversation_id": "2114025568304087135",
+        "created_at": "2026-10-25T10:13:56.000Z",
+        "display_text_range": [
+          10,
+          45
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-25T11:13:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114299413153927656"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "2104054938066411520",
+              "start": 0,
+              "username": "zfsan_19"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114299413153927656",
+        "in_reply_to_user_id": "2104054938066411520",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 6,
+          "impression_count": 186426,
+          "like_count": 846,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 2
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114025568304087135",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@zfsan_19 自分も通話中しこってんの見ててって言われて無言で通話切ったことあります"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-03-27T17:27:10.000Z",
+        "description": "世界还有很多值得我们逃避的东西。",
+        "id": "1243590342911410176",
+        "is_identity_verified": false,
+        "location": "可以躲起来的软软的地方",
+        "most_recent_tweet_id": "2114861826681008548",
+        "name": "饼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1243590342911410176/1762679177",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043756949473497088/uBMN18oS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1014,
+          "following_count": 1448,
+          "like_count": 71051,
+          "listed_count": 0,
+          "media_count": 131,
+          "tweet_count": 4880
+        },
+        "url": "",
+        "username": "bing2000100830",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-10-18T07:08:49.000Z",
+        "description": "",
+        "id": "1979444474565791752",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2114732868446638481",
+        "name": "プロにな",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1979444474565791752/1792333169",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114299559027642368/YYz1P9bP_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 0,
+          "following_count": 36,
+          "like_count": 3836,
+          "listed_count": 0,
+          "media_count": 2,
+          "tweet_count": 24
+        },
+        "url": "",
+        "username": "01mklq",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-27T03:47:31.000Z",
+        "description": "13'┊︎愚痴┊︎顔面コンプ┊︎雑多\n\nDM返とリプ返遅いですすみません( .ˬ.)\"",
+        "id": "2104054938066411520",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2114657611677303087",
+        "name": "おっ⁉️",
+        "pinned_tweet_id": "2104156729760215240",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2104055697675862016/lT8MPVkm_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 137,
+          "following_count": 27,
+          "like_count": 142,
+          "listed_count": 0,
+          "media_count": 2,
+          "tweet_count": 68
+        },
+        "url": "",
+        "username": "zfsan_19",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

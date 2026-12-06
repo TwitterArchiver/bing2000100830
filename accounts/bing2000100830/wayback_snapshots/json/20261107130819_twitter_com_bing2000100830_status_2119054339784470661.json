@@ -1,0 +1,202 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1243590342911410176",
+    "conversation_id": "2119054339784470661",
+    "created_at": "2026-11-07T13:08:19.000Z",
+    "display_text_range": [
+      0,
+      71
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-07T14:08:19.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119054339784470661"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1667227713424306176",
+          "start": 3,
+          "username": "rewiing"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119054339784470661",
+    "lang": "es",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 4881
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118734565821002132",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @rewiing: diganme q no soy la unika k le da miedo verse fea cogiendo"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1243590342911410176",
+        "conversation_id": "2119054339784470661",
+        "created_at": "2026-11-07T13:08:19.000Z",
+        "display_text_range": [
+          0,
+          71
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-07T14:08:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119054339784470661"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1667227713424306176",
+              "start": 3,
+              "username": "rewiing"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119054339784470661",
+        "lang": "es",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 4881
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118734565821002132",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @rewiing: diganme q no soy la unika k le da miedo verse fea cogiendo"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1667227713424306176",
+        "conversation_id": "2118734565821002132",
+        "created_at": "2026-11-06T15:57:39.000Z",
+        "display_text_range": [
+          0,
+          58
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-06T16:57:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118734565821002132"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2118734565821002132",
+        "lang": "es",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1164,
+          "impression_count": 545347,
+          "like_count": 43447,
+          "quote_count": 140,
+          "reply_count": 148,
+          "retweet_count": 4881
+        },
+        "reply_settings": "everyone",
+        "text": "diganme q no soy la unika k le da miedo verse fea cogiendo"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-03-27T17:27:10.000Z",
+        "description": "世界还有很多值得我们逃避的东西。",
+        "id": "1243590342911410176",
+        "is_identity_verified": false,
+        "location": "可以躲起来的软软的地方",
+        "most_recent_tweet_id": "2119054339784470661",
+        "name": "饼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1243590342911410176/1762679177",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043756949473497088/uBMN18oS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1019,
+          "following_count": 1453,
+          "like_count": 73459,
+          "listed_count": 0,
+          "media_count": 131,
+          "tweet_count": 5154
+        },
+        "url": "",
+        "username": "bing2000100830",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-06-09T17:50:47.000Z",
+        "description": "make of it what u will",
+        "id": "1667227713424306176",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2118884604556038422",
+        "name": "lov",
+        "pinned_tweet_id": "2114933989115081044",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1667227713424306176/1788050202",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114933768087638016/LB0IFdAp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 406,
+          "following_count": 246,
+          "like_count": 5628,
+          "listed_count": 0,
+          "media_count": 94,
+          "tweet_count": 7595
+        },
+        "url": "",
+        "username": "rewiing",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

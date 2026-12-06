@@ -1,0 +1,273 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1243590342911410176",
+    "conversation_id": "2116451587355025453",
+    "created_at": "2026-10-31T08:45:54.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-31T09:45:54.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2116451587355025453"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1135384518",
+          "start": 3,
+          "username": "ponyoogirl"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116451587355025453",
+    "lang": "es",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 2345
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116188387032080423",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @ponyoogirl: primer viernes sin ao3 y me es inevitable no pensar en todas las veces que dije “mejor leo al rato” y cerraba ao3 para hace…"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 13767,
+        "height": 720,
+        "media_key": "13_2108603950525980673",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2108603950525980673/img/UKmvMK-6e9dcS16g.jpg",
+        "public_metrics": {
+          "view_count": 10266731
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 288000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2108603950525980673/vid/avc1/480x270/-BNg7qZGCZ4pyeIF.mp4?tag=14"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2108603950525980673/vid/avc1/640x360/8Y_-ff0cYAS_nnlN.mp4?tag=14"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2108603950525980673/vid/avc1/1280x720/lEiEgITaWQX83uWs.mp4?tag=14"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2108603950525980673/pl/ocxYds_Zjr1cxiqT.m3u8?tag=14&v=f9a"
+          }
+        ],
+        "width": 1280
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1243590342911410176",
+        "conversation_id": "2116451587355025453",
+        "created_at": "2026-10-31T08:45:54.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-31T09:45:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116451587355025453"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1135384518",
+              "start": 3,
+              "username": "ponyoogirl"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116451587355025453",
+        "lang": "es",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 2345
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116188387032080423",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @ponyoogirl: primer viernes sin ao3 y me es inevitable no pensar en todas las veces que dije “mejor leo al rato” y cerraba ao3 para hace…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2108603950525980673"
+          ],
+          "media_source_tweet_id": [
+            "2110365003564150864"
+          ]
+        },
+        "author_id": "1135384518",
+        "conversation_id": "2116188387032080423",
+        "created_at": "2026-10-30T15:20:03.000Z",
+        "display_text_range": [
+          0,
+          174
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-30T16:20:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116188387032080423"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/pTxH2P0O2p",
+              "end": 174,
+              "expanded_url": "https://x.com/mikasagrada/status/2110365003564150864/video/1",
+              "media_key": "13_2108603950525980673",
+              "start": 151,
+              "url": "https://t.co/pTxH2P0O2p"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116188387032080423",
+        "lang": "es",
+        "media_metadata": [
+          {
+            "media_key": "13_2108603950525980673"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 183,
+          "impression_count": 36009,
+          "like_count": 10459,
+          "quote_count": 43,
+          "reply_count": 15,
+          "retweet_count": 2345
+        },
+        "reply_settings": "everyone",
+        "text": "primer viernes sin ao3 y me es inevitable no pensar en todas las veces que dije “mejor leo al rato” y cerraba ao3 para hacer otra cosa. debí leer más  https://t.co/pTxH2P0O2p"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-03-27T17:27:10.000Z",
+        "description": "世界还有很多值得我们逃避的东西。",
+        "id": "1243590342911410176",
+        "is_identity_verified": false,
+        "location": "可以躲起来的软软的地方",
+        "most_recent_tweet_id": "2116451587355025453",
+        "name": "饼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1243590342911410176/1762679177",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043756949473497088/uBMN18oS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1017,
+          "following_count": 1446,
+          "like_count": 71834,
+          "listed_count": 0,
+          "media_count": 131,
+          "tweet_count": 4942
+        },
+        "url": "",
+        "username": "bing2000100830",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2013-01-30T22:42:09.000Z",
+        "description": "cool como chow yun-fat con lentes oscuros y fumando",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "wybismydestiny.com",
+                "end": 23,
+                "expanded_url": "http://wybismydestiny.com",
+                "start": 0,
+                "url": "https://t.co/uRduWinNAw"
+              }
+            ]
+          }
+        },
+        "id": "1135384518",
+        "is_identity_verified": false,
+        "location": " mx / she/her",
+        "most_recent_tweet_id": "2116407695217463331",
+        "name": "riv",
+        "pinned_tweet_id": "2046751745758339114",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1135384518/1780779099",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2063359140798279680/6dWtAYIK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 24848,
+          "following_count": 6873,
+          "like_count": 366817,
+          "listed_count": 122,
+          "media_count": 29550,
+          "tweet_count": 139554
+        },
+        "url": "https://t.co/uRduWinNAw",
+        "username": "ponyoogirl",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

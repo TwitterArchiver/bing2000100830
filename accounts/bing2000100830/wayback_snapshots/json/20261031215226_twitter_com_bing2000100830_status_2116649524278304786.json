@@ -1,0 +1,416 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2084793650966315008"
+      ],
+      "media_source_tweet_id": [
+        "2084793680255180990"
+      ]
+    },
+    "author_id": "1243590342911410176",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+          "id": "1557696888568045569",
+          "name": "Food & Beverage Business"
+        }
+      }
+    ],
+    "conversation_id": "2116649524278304786",
+    "created_at": "2026-10-31T21:52:26.000Z",
+    "display_text_range": [
+      0,
+      122
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-31T22:52:26.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2116649524278304786"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 19,
+          "id": "2105848489913565184",
+          "start": 3,
+          "username": "sereiabemsagazz"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/C9ZUzv4FLm",
+          "end": 122,
+          "expanded_url": "https://x.com/aerichora/status/2084793680255180990/video/1",
+          "media_key": "13_2084793650966315008",
+          "start": 99,
+          "url": "https://t.co/C9ZUzv4FLm"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116649524278304786",
+    "lang": "pt",
+    "media_metadata": [
+      {
+        "media_key": "13_2084793650966315008"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 3093
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116289681490919911",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @sereiabemsagazz: oque eu queria que minha mãe tivesse feito quando descobriu que tava grávida  https://t.co/C9ZUzv4FLm"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 20805,
+        "height": 640,
+        "media_key": "13_2084793650966315008",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2084793650966315008/img/Pw0AR4Gg9YCrEDCr.jpg",
+        "public_metrics": {
+          "view_count": 10154234
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 432000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2084793650966315008/vid/avc1/320x320/1pZYVe2N0U2P0rVF.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2084793650966315008/vid/avc1/540x540/mv7cAT9x5CGQo-NK.mp4"
+          },
+          {
+            "bit_rate": 1280000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2084793650966315008/vid/avc1/640x640/jSUrP3LNKHDeP4Ys.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2084793650966315008/pl/d9MGR4PnKqL1iD44.m3u8?v=cfc"
+          }
+        ],
+        "width": 640
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2084793650966315008"
+          ],
+          "media_source_tweet_id": [
+            "2084793680255180990"
+          ]
+        },
+        "author_id": "1243590342911410176",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2116649524278304786",
+        "created_at": "2026-10-31T21:52:26.000Z",
+        "display_text_range": [
+          0,
+          122
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-31T22:52:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116649524278304786"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 19,
+              "id": "2105848489913565184",
+              "start": 3,
+              "username": "sereiabemsagazz"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/C9ZUzv4FLm",
+              "end": 122,
+              "expanded_url": "https://x.com/aerichora/status/2084793680255180990/video/1",
+              "media_key": "13_2084793650966315008",
+              "start": 99,
+              "url": "https://t.co/C9ZUzv4FLm"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116649524278304786",
+        "lang": "pt",
+        "media_metadata": [
+          {
+            "media_key": "13_2084793650966315008"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 3093
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116289681490919911",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @sereiabemsagazz: oque eu queria que minha mãe tivesse feito quando descobriu que tava grávida  https://t.co/C9ZUzv4FLm"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2084793650966315008"
+          ],
+          "media_source_tweet_id": [
+            "2084793680255180990"
+          ]
+        },
+        "author_id": "2105848489913565184",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2116289681490919911",
+        "created_at": "2026-10-30T22:02:33.000Z",
+        "display_text_range": [
+          0,
+          101
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-30T23:02:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116289681490919911"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/C9ZUzv4FLm",
+              "end": 101,
+              "expanded_url": "https://x.com/aerichora/status/2084793680255180990/video/1",
+              "media_key": "13_2084793650966315008",
+              "start": 78,
+              "url": "https://t.co/C9ZUzv4FLm"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116289681490919911",
+        "lang": "pt",
+        "media_metadata": [
+          {
+            "media_key": "13_2084793650966315008"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 282,
+          "impression_count": 70380,
+          "like_count": 8734,
+          "quote_count": 60,
+          "reply_count": 20,
+          "retweet_count": 3093
+        },
+        "reply_settings": "everyone",
+        "text": "oque eu queria que minha mãe tivesse feito quando descobriu que tava grávida  https://t.co/C9ZUzv4FLm"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2084793650966315008"
+          ]
+        },
+        "author_id": "1856839970041790464",
+        "conversation_id": "2084793680255180990",
+        "created_at": "2026-08-05T00:08:41.000Z",
+        "display_text_range": [
+          0,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-08-05T01:08:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2084793680255180990"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/ltjOthBDw5",
+              "end": 51,
+              "expanded_url": "https://x.com/aerichora/status/2084793680255180990/video/1",
+              "media_key": "13_2084793650966315008",
+              "start": 28,
+              "url": "https://t.co/ltjOthBDw5"
+            },
+            {
+              "display_url": "x.com/gatoswatonsito…",
+              "end": 75,
+              "expanded_url": "https://twitter.com/gatoswatonsitos/status/2084792384370680094",
+              "start": 52,
+              "url": "https://t.co/p7Dgfqz49T"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2084793680255180990",
+        "lang": "pt",
+        "media_metadata": [
+          {
+            "media_key": "13_2084793650966315008"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1794,
+          "impression_count": 7793603,
+          "like_count": 937,
+          "quote_count": 61,
+          "reply_count": 27,
+          "retweet_count": 176
+        },
+        "referenced_tweets": [
+          {
+            "id": "2084792384370680094",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "gostaria de fazer um aborto https://t.co/ltjOthBDw5 https://t.co/p7Dgfqz49T"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-03-27T17:27:10.000Z",
+        "description": "世界还有很多值得我们逃避的东西。",
+        "id": "1243590342911410176",
+        "is_identity_verified": false,
+        "location": "可以躲起来的软软的地方",
+        "most_recent_tweet_id": "2116649524278304786",
+        "name": "饼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1243590342911410176/1762679177",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043756949473497088/uBMN18oS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1016,
+          "following_count": 1444,
+          "like_count": 71900,
+          "listed_count": 0,
+          "media_count": 131,
+          "tweet_count": 4954
+        },
+        "url": "",
+        "username": "bing2000100830",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-02T02:34:01.000Z",
+        "description": "𝐞𝐬𝐪𝐮𝐞𝐫𝐝𝐢𝐬𝐭𝐚 𝐪𝐮𝐞 𝐚𝐦𝐚 𝐦𝐮𝐥𝐡𝐞𝐫𝐞𝐬\n\n\"𝘱𝘢𝘻 𝘦𝘯𝘵𝘳𝘦 𝘯𝘰𝘴 𝘨𝘶𝘦𝘳𝘳𝘢 𝘢𝘰 𝘴𝘪𝘴𝘵𝘦𝘮𝘢\"",
+        "id": "2105848489913565184",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2116644915857805700",
+        "name": "vitória ☭",
+        "pinned_tweet_id": "2116289681490919911",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2105848489913565184/1793237331",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115616083583320064/mEyIat85_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 153,
+          "following_count": 190,
+          "like_count": 179,
+          "listed_count": 0,
+          "media_count": 84,
+          "tweet_count": 208
+        },
+        "url": "",
+        "username": "sereiabemsagazz",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,203 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1243590342911410176",
+    "conversation_id": "2121196496385352052",
+    "created_at": "2026-11-13T11:00:29.000Z",
+    "display_text_range": [
+      0,
+      59
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-13T12:00:29.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121196496385352052"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2092909082604654592",
+          "start": 3,
+          "username": "asiravfct"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121196496385352052",
+    "lang": "ru",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1851
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120972262505316806",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @asiravfct: экономлю на важных вещах чтоб покупать хуйню"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1243590342911410176",
+        "conversation_id": "2121196496385352052",
+        "created_at": "2026-11-13T11:00:29.000Z",
+        "display_text_range": [
+          0,
+          59
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T12:00:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121196496385352052"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2092909082604654592",
+              "start": 3,
+              "username": "asiravfct"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121196496385352052",
+        "lang": "ru",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1851
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120972262505316806",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @asiravfct: экономлю на важных вещах чтоб покупать хуйню"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2092909082604654592",
+        "conversation_id": "2120972262505316806",
+        "created_at": "2026-11-12T20:09:27.000Z",
+        "display_text_range": [
+          0,
+          44
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-12T21:09:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120972262505316806"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2120972262505316806",
+        "lang": "ru",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 242,
+          "impression_count": 233028,
+          "like_count": 7398,
+          "quote_count": 92,
+          "reply_count": 9,
+          "retweet_count": 1851
+        },
+        "reply_settings": "everyone",
+        "text": "экономлю на важных вещах чтоб покупать хуйню"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-03-27T17:27:10.000Z",
+        "description": "世界还有很多值得我们逃避的东西。",
+        "id": "1243590342911410176",
+        "is_identity_verified": false,
+        "location": "可以躲起来的软软的地方",
+        "most_recent_tweet_id": "2121196496385352052",
+        "name": "饼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1243590342911410176/1762679177",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043756949473497088/uBMN18oS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1029,
+          "following_count": 1457,
+          "like_count": 74538,
+          "listed_count": 1,
+          "media_count": 132,
+          "tweet_count": 5252
+        },
+        "url": "",
+        "username": "bing2000100830",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-27T09:37:17.000Z",
+        "description": "буэээ бе бее",
+        "id": "2092909082604654592",
+        "is_identity_verified": false,
+        "location": "не скажу",
+        "most_recent_tweet_id": "2121185638582014017",
+        "name": "asiraꮺ",
+        "pinned_tweet_id": "2119706433985884559",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2092909082604654592/1787824904",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116983753314570240/7iy3JJVu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 85,
+          "following_count": 14,
+          "like_count": 565,
+          "listed_count": 0,
+          "media_count": 60,
+          "tweet_count": 346
+        },
+        "url": "",
+        "username": "asiravfct",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

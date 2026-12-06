@@ -1,0 +1,202 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1243590342911410176",
+    "conversation_id": "2101947380698362211",
+    "created_at": "2026-09-21T08:11:22.000Z",
+    "display_text_range": [
+      0,
+      42
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-21T09:11:22.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2101947380698362211"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1812413537945538560",
+          "start": 3,
+          "username": "rinvoid13"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2101947380698362211",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 42
+    },
+    "referenced_tweets": [
+      {
+        "id": "2101703840378867950",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @rinvoid13: リスカを始めた小学生の時はどこでリスカを知ったんだろう"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1243590342911410176",
+        "conversation_id": "2101947380698362211",
+        "created_at": "2026-09-21T08:11:22.000Z",
+        "display_text_range": [
+          0,
+          42
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-21T09:11:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2101947380698362211"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1812413537945538560",
+              "start": 3,
+              "username": "rinvoid13"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2101947380698362211",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 42
+        },
+        "referenced_tweets": [
+          {
+            "id": "2101703840378867950",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @rinvoid13: リスカを始めた小学生の時はどこでリスカを知ったんだろう"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1812413537945538560",
+        "conversation_id": "2101703840378867950",
+        "created_at": "2026-09-20T16:03:37.000Z",
+        "display_text_range": [
+          0,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-20T17:03:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2101703840378867950"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2101703840378867950",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 51,
+          "impression_count": 36754,
+          "like_count": 1478,
+          "quote_count": 56,
+          "reply_count": 21,
+          "retweet_count": 42
+        },
+        "reply_settings": "everyone",
+        "text": "リスカを始めた小学生の時はどこでリスカを知ったんだろう"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-03-27T17:27:10.000Z",
+        "description": "世界还有很多值得我们逃避的东西。",
+        "id": "1243590342911410176",
+        "is_identity_verified": false,
+        "location": "可以躲起来的软软的地方",
+        "most_recent_tweet_id": "2101947380698362211",
+        "name": "饼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1243590342911410176/1762679177",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043756949473497088/uBMN18oS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1018,
+          "following_count": 1451,
+          "like_count": 65776,
+          "listed_count": 2,
+          "media_count": 121,
+          "tweet_count": 4136
+        },
+        "url": "",
+        "username": "bing2000100830",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-07-14T09:07:29.000Z",
+        "description": "'10┊︎精神疾患┊︎闘病垢\n全日制┊︎登校制限 週3登校",
+        "id": "1812413537945538560",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2101942816704454762",
+        "name": "希月凛音",
+        "pinned_tweet_id": "2095138943335629162",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1812413537945538560/1788350831",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2095119329847300098/3z1cjrHx_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 90,
+          "following_count": 77,
+          "like_count": 873,
+          "listed_count": 0,
+          "media_count": 9,
+          "tweet_count": 154
+        },
+        "url": "",
+        "username": "rinvoid13",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

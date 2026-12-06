@@ -1,0 +1,290 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2114004334975549440"
+      ],
+      "media_source_tweet_id": [
+        "2114004341707473094"
+      ]
+    },
+    "author_id": "1243590342911410176",
+    "conversation_id": "2114009115840463203",
+    "created_at": "2026-10-24T15:00:24.000Z",
+    "display_text_range": [
+      0,
+      48
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-24T16:00:24.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114009115840463203"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1827203342436855812",
+          "start": 3,
+          "username": "nanaj00_"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/y7QCJbouYO",
+          "end": 48,
+          "expanded_url": "https://x.com/nanaj00_/status/2114004341707473094/photo/1",
+          "media_key": "3_2114004334975549440",
+          "start": 25,
+          "url": "https://t.co/y7QCJbouYO"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114009115840463203",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2114004334975549440"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 19
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114004341707473094",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @nanaj00_: 邪魔されるあめちゃん https://t.co/y7QCJbouYO"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2815,
+        "media_key": "3_2114004334975549440",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVZzvf_agAA7og0.jpg",
+        "width": 2038
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2114004334975549440"
+          ],
+          "media_source_tweet_id": [
+            "2114004341707473094"
+          ]
+        },
+        "author_id": "1243590342911410176",
+        "conversation_id": "2114009115840463203",
+        "created_at": "2026-10-24T15:00:24.000Z",
+        "display_text_range": [
+          0,
+          48
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-24T16:00:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114009115840463203"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1827203342436855812",
+              "start": 3,
+              "username": "nanaj00_"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/y7QCJbouYO",
+              "end": 48,
+              "expanded_url": "https://x.com/nanaj00_/status/2114004341707473094/photo/1",
+              "media_key": "3_2114004334975549440",
+              "start": 25,
+              "url": "https://t.co/y7QCJbouYO"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114009115840463203",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2114004334975549440"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 19
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114004341707473094",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @nanaj00_: 邪魔されるあめちゃん https://t.co/y7QCJbouYO"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2114004334975549440"
+          ]
+        },
+        "author_id": "1827203342436855812",
+        "conversation_id": "2114004341707473094",
+        "created_at": "2026-10-24T14:41:26.000Z",
+        "display_text_range": [
+          0,
+          10
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-24T15:41:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114004341707473094"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/y7QCJbouYO",
+              "end": 34,
+              "expanded_url": "https://x.com/nanaj00_/status/2114004341707473094/photo/1",
+              "media_key": "3_2114004334975549440",
+              "start": 11,
+              "url": "https://t.co/y7QCJbouYO"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114004341707473094",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2114004334975549440"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 5,
+          "impression_count": 773,
+          "like_count": 152,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 19
+        },
+        "reply_settings": "everyone",
+        "text": "邪魔されるあめちゃん https://t.co/y7QCJbouYO"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-03-27T17:27:10.000Z",
+        "description": "世界还有很多值得我们逃避的东西。",
+        "id": "1243590342911410176",
+        "is_identity_verified": false,
+        "location": "可以躲起来的软软的地方",
+        "most_recent_tweet_id": "2114009115840463203",
+        "name": "饼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1243590342911410176/1762679177",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043756949473497088/uBMN18oS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1011,
+          "following_count": 1441,
+          "like_count": 70576,
+          "listed_count": 0,
+          "media_count": 130,
+          "tweet_count": 4821
+        },
+        "url": "",
+        "username": "bing2000100830",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-08-24T04:36:54.000Z",
+        "description": "✧illustration\n✦NEEDY GIRL OVERDOSE\n多忙中の為11月まで低浮上",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "skeb.jp/@nanaj00_",
+                "end": 23,
+                "expanded_url": "https://skeb.jp/@nanaj00_",
+                "start": 0,
+                "url": "https://t.co/g21b8umN9E"
+              }
+            ]
+          }
+        },
+        "id": "1827203342436855812",
+        "is_identity_verified": false,
+        "location": "トレス・無断転載・参考×",
+        "most_recent_tweet_id": "2114004491905434029",
+        "name": "七時",
+        "pinned_tweet_id": "2105916301067919467",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1827203342436855812/1787386281",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2072676097825947648/HfYZCcL__normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 12763,
+          "following_count": 35,
+          "like_count": 35405,
+          "listed_count": 30,
+          "media_count": 42,
+          "tweet_count": 957
+        },
+        "url": "https://t.co/g21b8umN9E",
+        "username": "nanaj00_",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,553 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1243590342911410176",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Real world events. ",
+          "id": "29",
+          "name": "Events [Entity Service]"
+        },
+        "entity": {
+          "id": "1296394094009151488",
+          "name": "Halloween"
+        }
+      },
+      {
+        "domain": {
+          "description": "Real world events. ",
+          "id": "29",
+          "name": "Events [Entity Service]"
+        },
+        "entity": {
+          "description": "This entity includes all conversations for Halloween for all years",
+          "id": "1301463450099482625",
+          "name": "Halloween "
+        }
+      },
+      {
+        "domain": {
+          "description": "Holidays like Christmas or Halloween",
+          "id": "119",
+          "name": "Holiday"
+        },
+        "entity": {
+          "id": "1296394094009151488",
+          "name": "Halloween"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1291095284756357120",
+          "name": "Cultural events"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1296394094009151488",
+          "name": "Halloween"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1436053202835689485",
+          "name": "Events"
+        }
+      }
+    ],
+    "conversation_id": "2125300211107131494",
+    "created_at": "2026-11-24T18:47:11.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-24T19:47:11.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125300211107131494"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 121,
+          "start": 109,
+          "tag": "aigenerated"
+        },
+        {
+          "end": 132,
+          "start": 122,
+          "tag": "sfxmakeup"
+        },
+        {
+          "end": 137,
+          "start": 133,
+          "tag": "sfw"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 17,
+          "id": "1957846885861060608",
+          "start": 3,
+          "username": "amylovesdazai"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125300211107131494",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 13
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125274978857959643",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @amylovesdazai: update i made it bigger plus im kidba drunk btw its halloween makeup fake fake fake fqke  #aigenerated #sfxmakeup #sfw #…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2125274968149921792",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX5-UsabEAAvLzZ.jpg",
+        "width": 1536
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1243590342911410176",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "id": "1296394094009151488",
+              "name": "Halloween"
+            }
+          },
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "description": "This entity includes all conversations for Halloween for all years",
+              "id": "1301463450099482625",
+              "name": "Halloween "
+            }
+          },
+          {
+            "domain": {
+              "description": "Holidays like Christmas or Halloween",
+              "id": "119",
+              "name": "Holiday"
+            },
+            "entity": {
+              "id": "1296394094009151488",
+              "name": "Halloween"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1291095284756357120",
+              "name": "Cultural events"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1296394094009151488",
+              "name": "Halloween"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1436053202835689485",
+              "name": "Events"
+            }
+          }
+        ],
+        "conversation_id": "2125300211107131494",
+        "created_at": "2026-11-24T18:47:11.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T19:47:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125300211107131494"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 121,
+              "start": 109,
+              "tag": "aigenerated"
+            },
+            {
+              "end": 132,
+              "start": 122,
+              "tag": "sfxmakeup"
+            },
+            {
+              "end": 137,
+              "start": 133,
+              "tag": "sfw"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 17,
+              "id": "1957846885861060608",
+              "start": 3,
+              "username": "amylovesdazai"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125300211107131494",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 13
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125274978857959643",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @amylovesdazai: update i made it bigger plus im kidba drunk btw its halloween makeup fake fake fake fqke  #aigenerated #sfxmakeup #sfw #…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125274968149921792"
+          ]
+        },
+        "author_id": "1957846885861060608",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "id": "1296394094009151488",
+              "name": "Halloween"
+            }
+          },
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "description": "This entity includes all conversations for Halloween for all years",
+              "id": "1301463450099482625",
+              "name": "Halloween "
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Holidays like Christmas or Halloween",
+              "id": "119",
+              "name": "Holiday"
+            },
+            "entity": {
+              "id": "1296394094009151488",
+              "name": "Halloween"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1291095284756357120",
+              "name": "Cultural events"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1296394094009151488",
+              "name": "Halloween"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1436053202835689485",
+              "name": "Events"
+            }
+          }
+        ],
+        "conversation_id": "2125274978857959643",
+        "created_at": "2026-11-24T17:06:55.000Z",
+        "display_text_range": [
+          0,
+          193
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T18:06:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125274978857959643"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 102,
+              "start": 90,
+              "tag": "aigenerated"
+            },
+            {
+              "end": 113,
+              "start": 103,
+              "tag": "sfxmakeup"
+            },
+            {
+              "end": 118,
+              "start": 114,
+              "tag": "sfw"
+            },
+            {
+              "end": 125,
+              "start": 119,
+              "tag": "shtwt"
+            },
+            {
+              "end": 134,
+              "start": 126,
+              "tag": "shedtwt"
+            },
+            {
+              "end": 143,
+              "start": 135,
+              "tag": "goretwt"
+            },
+            {
+              "end": 154,
+              "start": 144,
+              "tag": "makeuptwt"
+            },
+            {
+              "end": 158,
+              "start": 155,
+              "tag": "ai"
+            },
+            {
+              "end": 169,
+              "start": 159,
+              "tag": "ouchietwt"
+            },
+            {
+              "end": 186,
+              "start": 170,
+              "tag": "Halloweenmakeup"
+            },
+            {
+              "end": 193,
+              "start": 188,
+              "tag": "fake"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/GI8fcMse9Z",
+              "end": 217,
+              "expanded_url": "https://x.com/amylovesdazai/status/2125274978857959643/photo/1",
+              "media_key": "3_2125274968149921792",
+              "start": 194,
+              "url": "https://t.co/GI8fcMse9Z"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125274978857959643",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2125274968149921792"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 5,
+          "impression_count": 272,
+          "like_count": 50,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 13
+        },
+        "reply_settings": "everyone",
+        "text": "update i made it bigger plus im kidba drunk btw its halloween makeup fake fake fake fqke  #aigenerated #sfxmakeup #sfw #shtwt #shedtwt #goretwt #makeuptwt #ai #ouchietwt #Halloweenmakeup  #fake https://t.co/GI8fcMse9Z"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-03-27T17:27:10.000Z",
+        "description": "世界还有很多值得我们逃避的东西",
+        "id": "1243590342911410176",
+        "is_identity_verified": false,
+        "location": "加利福尼亚",
+        "most_recent_tweet_id": "2125300211107131494",
+        "name": "饼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1243590342911410176/1762679177",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043756949473497088/uBMN18oS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1063,
+          "following_count": 1508,
+          "like_count": 77678,
+          "listed_count": 2,
+          "media_count": 136,
+          "tweet_count": 5542
+        },
+        "url": "",
+        "username": "bing2000100830",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-08-19T16:47:42.000Z",
+        "description": "gw:30kg cw:48kg height:163cm #shedtwt#shtwt#edtwt",
+        "id": "1957846885861060608",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2125274978857959643",
+        "name": "anaxa of shedtwt",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1957846885861060608/1795540169",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2120670117000564736/5R_WWZAq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 33,
+          "following_count": 139,
+          "like_count": 4110,
+          "listed_count": 1,
+          "media_count": 2,
+          "tweet_count": 1739
+        },
+        "url": "",
+        "username": "amylovesdazai",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

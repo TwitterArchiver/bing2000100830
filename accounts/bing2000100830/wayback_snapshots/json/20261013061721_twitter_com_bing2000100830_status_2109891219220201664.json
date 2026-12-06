@@ -1,0 +1,307 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "7_1806705486474936321"
+      ],
+      "media_source_tweet_id": [
+        "1806705517592490280"
+      ]
+    },
+    "author_id": "1243590342911410176",
+    "conversation_id": "2109891219220201664",
+    "created_at": "2026-10-13T06:17:21.000Z",
+    "display_text_range": [
+      0,
+      37
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-13T07:17:21.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2109891219220201664"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1791680100343119873",
+          "start": 3,
+          "username": "huntkcal"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/m1CRyUI1us",
+          "end": 37,
+          "expanded_url": "https://x.com/huntkcal/status/1806705517592490280/video/1",
+          "media_key": "7_1806705486474936321",
+          "start": 14,
+          "url": "https://t.co/m1CRyUI1us"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109891219220201664",
+    "lang": "zxx",
+    "media_metadata": [
+      {
+        "media_key": "7_1806705486474936321"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 441
+    },
+    "referenced_tweets": [
+      {
+        "id": "1806705517592490280",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @huntkcal: https://t.co/m1CRyUI1us"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 6896,
+        "height": 480,
+        "media_key": "7_1806705486474936321",
+        "preview_image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1806705486474936321/pu/img/v0ahFt-wQ_6LYn_L.jpg",
+        "public_metrics": {
+          "view_count": 8609
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1806705486474936321/pu/vid/avc1/320x456/ZY9ojYPdSxGHYOhv.mp4?tag=12"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1806705486474936321/pu/vid/avc1/336x480/NbxxZxeV6nuAaDrK.mp4?tag=12"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/ext_tw_video/1806705486474936321/pu/pl/SJt8ZPX6dzWB57RN.m3u8?tag=12"
+          }
+        ],
+        "width": 336
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "7_1806705486474936321"
+          ],
+          "media_source_tweet_id": [
+            "1806705517592490280"
+          ]
+        },
+        "author_id": "1243590342911410176",
+        "conversation_id": "2109891219220201664",
+        "created_at": "2026-10-13T06:17:21.000Z",
+        "display_text_range": [
+          0,
+          37
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-13T07:17:21.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109891219220201664"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1791680100343119873",
+              "start": 3,
+              "username": "huntkcal"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/m1CRyUI1us",
+              "end": 37,
+              "expanded_url": "https://x.com/huntkcal/status/1806705517592490280/video/1",
+              "media_key": "7_1806705486474936321",
+              "start": 14,
+              "url": "https://t.co/m1CRyUI1us"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109891219220201664",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "7_1806705486474936321"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 441
+        },
+        "referenced_tweets": [
+          {
+            "id": "1806705517592490280",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @huntkcal: https://t.co/m1CRyUI1us"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "7_1806705486474936321"
+          ]
+        },
+        "author_id": "1791680100343119873",
+        "conversation_id": "1806705517592490280",
+        "created_at": "2024-06-28T15:05:37.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2024-06-28T16:05:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "1806705517592490280"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/m1CRyUI1us",
+              "end": 23,
+              "expanded_url": "https://x.com/huntkcal/status/1806705517592490280/video/1",
+              "media_key": "7_1806705486474936321",
+              "start": 0,
+              "url": "https://t.co/m1CRyUI1us"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1806705517592490280",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "7_1806705486474936321"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": true,
+        "public_metrics": {
+          "bookmark_count": 336,
+          "impression_count": 18922,
+          "like_count": 1890,
+          "quote_count": 4,
+          "reply_count": 11,
+          "retweet_count": 441
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/m1CRyUI1us"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-03-27T17:27:10.000Z",
+        "description": "世界还有很多值得我们逃避的东西。",
+        "id": "1243590342911410176",
+        "is_identity_verified": false,
+        "location": "可以躲起来的软软的地方",
+        "most_recent_tweet_id": "2109891219220201664",
+        "name": "饼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1243590342911410176/1762679177",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043756949473497088/uBMN18oS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1027,
+          "following_count": 1449,
+          "like_count": 69467,
+          "listed_count": 2,
+          "media_count": 130,
+          "tweet_count": 4691
+        },
+        "url": "",
+        "username": "bing2000100830",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-05-18T04:00:21.000Z",
+        "description": "@huntkcal is temporarily unavailable because it violates the X Hateful Profile policy.",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "Hateful Profile",
+                "end": 78,
+                "expanded_url": "https://help.x.com/en/rules-and-policies/hateful-conduct-policy",
+                "start": 63,
+                "url": "https://help.x.com/en/rules-and-policies/hateful-conduct-policy"
+              }
+            ]
+          }
+        },
+        "id": "1791680100343119873",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2048230650004607321",
+        "name": "",
+        "pinned_tweet_id": "1880413366797406682",
+        "profile_banner_url": "",
+        "profile_image_url": "",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2445,
+          "following_count": 467,
+          "like_count": 602,
+          "listed_count": 6,
+          "media_count": 62,
+          "tweet_count": 863
+        },
+        "username": "huntkcal",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

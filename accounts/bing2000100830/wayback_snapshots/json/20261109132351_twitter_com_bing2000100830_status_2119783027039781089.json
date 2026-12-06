@@ -1,0 +1,214 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1243590342911410176",
+    "conversation_id": "2119783027039781089",
+    "created_at": "2026-11-09T13:23:51.000Z",
+    "display_text_range": [
+      0,
+      56
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-09T14:23:51.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119783027039781089"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1912573016380436483",
+          "start": 3,
+          "username": "ymeatuna"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119783027039781089",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 50
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119711761708601776",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @ymeatuna: 您好，查询到没有人爱您，活着也是受罪，请明天早上8:00到派出所接受枪毙，谢谢配合！"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1243590342911410176",
+        "conversation_id": "2119783027039781089",
+        "created_at": "2026-11-09T13:23:51.000Z",
+        "display_text_range": [
+          0,
+          56
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-09T14:23:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119783027039781089"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1912573016380436483",
+              "start": 3,
+              "username": "ymeatuna"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119783027039781089",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 50
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119711761708601776",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @ymeatuna: 您好，查询到没有人爱您，活着也是受罪，请明天早上8:00到派出所接受枪毙，谢谢配合！"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1912573016380436483",
+        "conversation_id": "2119711761708601776",
+        "created_at": "2026-11-09T08:40:40.000Z",
+        "display_text_range": [
+          0,
+          42
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-09T09:40:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119711761708601776"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2119711761708601776",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 10,
+          "impression_count": 10300,
+          "like_count": 403,
+          "quote_count": 8,
+          "reply_count": 37,
+          "retweet_count": 50
+        },
+        "reply_settings": "everyone",
+        "text": "您好，查询到没有人爱您，活着也是受罪，请明天早上8:00到派出所接受枪毙，谢谢配合！"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-03-27T17:27:10.000Z",
+        "description": "世界还有很多值得我们逃避的东西。",
+        "id": "1243590342911410176",
+        "is_identity_verified": false,
+        "location": "可以躲起来的软软的地方",
+        "most_recent_tweet_id": "2119783027039781089",
+        "name": "饼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1243590342911410176/1762679177",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043756949473497088/uBMN18oS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1016,
+          "following_count": 1449,
+          "like_count": 73877,
+          "listed_count": 0,
+          "media_count": 131,
+          "tweet_count": 5184
+        },
+        "url": "",
+        "username": "bing2000100830",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-04-16T18:25:25.000Z",
+        "description": "剑法一流，天下无双\n@Ju1eppp",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 18,
+                "start": 10,
+                "username": "Ju1eppp"
+              }
+            ]
+          }
+        },
+        "id": "1912573016380436483",
+        "is_identity_verified": false,
+        "location": "万达广场",
+        "most_recent_tweet_id": "2119743107776618920",
+        "name": "水腥味",
+        "pinned_tweet_id": "2028873446277427365",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1912573016380436483/1772932673",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2023754795828293632/lLkkKNvL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3694,
+          "following_count": 115,
+          "like_count": 1586,
+          "listed_count": 9,
+          "media_count": 646,
+          "tweet_count": 4833
+        },
+        "url": "",
+        "username": "ymeatuna",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,317 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "16_2125856031519461377"
+      ],
+      "media_source_tweet_id": [
+        "2125856284633412063"
+      ]
+    },
+    "author_id": "1243590342911410176",
+    "conversation_id": "2125980089720684891",
+    "created_at": "2026-11-26T15:48:46.000Z",
+    "display_text_range": [
+      0,
+      49
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-26T16:48:46.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125980089720684891"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 25,
+          "start": 15,
+          "tag": "NEEDY_pic"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1708718303391207424",
+          "start": 3,
+          "username": "FFakeSora"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/cJdEnpchNY",
+          "end": 49,
+          "expanded_url": "https://x.com/FFakeSora/status/2125856284633412063/photo/1",
+          "media_key": "16_2125856031519461377",
+          "start": 26,
+          "url": "https://t.co/cJdEnpchNY"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125980089720684891",
+    "lang": "qme",
+    "media_metadata": [
+      {
+        "media_key": "16_2125856031519461377"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 40
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125856284633412063",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @FFakeSora: #NEEDY_pic https://t.co/cJdEnpchNY"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 834,
+        "media_key": "16_2125856031519461377",
+        "preview_image_url": "https://pbs.twimg.com/tweet_video_thumb/HYCOzCJW0AEX0ZF.jpg",
+        "public_metrics": {},
+        "type": "animated_gif",
+        "variants": [
+          {
+            "bit_rate": 0,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/tweet_video/HYCOzCJW0AEX0ZF.mp4"
+          }
+        ],
+        "width": 576
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "16_2125856031519461377"
+          ],
+          "media_source_tweet_id": [
+            "2125856284633412063"
+          ]
+        },
+        "author_id": "1243590342911410176",
+        "conversation_id": "2125980089720684891",
+        "created_at": "2026-11-26T15:48:46.000Z",
+        "display_text_range": [
+          0,
+          49
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T16:48:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125980089720684891"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 25,
+              "start": 15,
+              "tag": "NEEDY_pic"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1708718303391207424",
+              "start": 3,
+              "username": "FFakeSora"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/cJdEnpchNY",
+              "end": 49,
+              "expanded_url": "https://x.com/FFakeSora/status/2125856284633412063/photo/1",
+              "media_key": "16_2125856031519461377",
+              "start": 26,
+              "url": "https://t.co/cJdEnpchNY"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125980089720684891",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "16_2125856031519461377"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 40
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125856284633412063",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @FFakeSora: #NEEDY_pic https://t.co/cJdEnpchNY"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "16_2125856031519461377"
+          ]
+        },
+        "author_id": "1708718303391207424",
+        "conversation_id": "2125856284633412063",
+        "created_at": "2026-11-26T07:36:49.000Z",
+        "display_text_range": [
+          0,
+          10
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T08:36:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125856284633412063"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 10,
+              "start": 0,
+              "tag": "NEEDY_pic"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/cJdEnpchNY",
+              "end": 34,
+              "expanded_url": "https://x.com/FFakeSora/status/2125856284633412063/photo/1",
+              "media_key": "16_2125856031519461377",
+              "start": 11,
+              "url": "https://t.co/cJdEnpchNY"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125856284633412063",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "16_2125856031519461377"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 27,
+          "impression_count": 1373,
+          "like_count": 180,
+          "quote_count": 1,
+          "reply_count": 1,
+          "retweet_count": 40
+        },
+        "reply_settings": "everyone",
+        "text": "#NEEDY_pic https://t.co/cJdEnpchNY"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-03-27T17:27:10.000Z",
+        "description": "世界还有很多值得我们逃避的东西",
+        "id": "1243590342911410176",
+        "is_identity_verified": false,
+        "location": "加利福尼亚",
+        "most_recent_tweet_id": "2125980089720684891",
+        "name": "饼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1243590342911410176/1762679177",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043756949473497088/uBMN18oS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1073,
+          "following_count": 1524,
+          "like_count": 78511,
+          "listed_count": 2,
+          "media_count": 136,
+          "tweet_count": 5601
+        },
+        "url": "",
+        "username": "bing2000100830",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-10-02T05:40:14.000Z",
+        "description": "大丈夫ですか",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "vgen.co/FakeSora",
+                "end": 23,
+                "expanded_url": "https://vgen.co/FakeSora",
+                "start": 0,
+                "url": "https://t.co/FTBqgQDdKj"
+              }
+            ]
+          }
+        },
+        "id": "1708718303391207424",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2125866923921449089",
+        "name": "フェイク空🎀FakeSora",
+        "pinned_tweet_id": "2100502178087546963",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1708718303391207424/1793993215",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2070279851710287872/8L3dCzSo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 534,
+          "following_count": 58,
+          "like_count": 6467,
+          "listed_count": 0,
+          "media_count": 24,
+          "tweet_count": 112
+        },
+        "url": "https://t.co/FTBqgQDdKj",
+        "username": "FFakeSora",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

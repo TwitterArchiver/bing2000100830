@@ -1,0 +1,636 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2117824744024367104",
+        "3_2117824744024416256",
+        "3_2117824744057933825",
+        "3_2117824744015986688"
+      ],
+      "media_source_tweet_id": [
+        "2117824749137240212",
+        "2117824749137240212",
+        "2117824749137240212",
+        "2117824749137240212"
+      ]
+    },
+    "author_id": "1243590342911410176",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks",
+          "id": "67",
+          "name": "Interests and Hobbies"
+        },
+        "entity": {
+          "description": "Drawing and sketching",
+          "id": "847869251595542528",
+          "name": "Drawing & illustration"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Drawing and sketching",
+          "id": "847869251595542528",
+          "name": "Drawing & illustration"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Visual Arts",
+          "id": "1046577790353428480",
+          "name": "Visual arts"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1265660441822281728",
+          "name": "Art"
+        }
+      }
+    ],
+    "conversation_id": "2117896365254877185",
+    "created_at": "2026-11-04T08:26:56.000Z",
+    "display_text_range": [
+      0,
+      97
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-04T09:26:56.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2117896365254877185"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 39,
+          "start": 34,
+          "tag": "イラスト"
+        },
+        {
+          "end": 50,
+          "start": 40,
+          "tag": "NEEDY_pic"
+        },
+        {
+          "end": 73,
+          "start": 53,
+          "tag": "NEEDY_GIRL_OVERDOSE"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1518919142132547584",
+          "start": 3,
+          "username": "otukun_yami"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/Zyy5MrV0jX",
+          "end": 97,
+          "expanded_url": "https://x.com/otukun_yami/status/2117824749137240212/photo/1",
+          "media_key": "3_2117824744024367104",
+          "start": 74,
+          "url": "https://t.co/Zyy5MrV0jX"
+        },
+        {
+          "display_url": "pic.x.com/Zyy5MrV0jX",
+          "end": 97,
+          "expanded_url": "https://x.com/otukun_yami/status/2117824749137240212/photo/1",
+          "media_key": "3_2117824744024416256",
+          "start": 74,
+          "url": "https://t.co/Zyy5MrV0jX"
+        },
+        {
+          "display_url": "pic.x.com/Zyy5MrV0jX",
+          "end": 97,
+          "expanded_url": "https://x.com/otukun_yami/status/2117824749137240212/photo/1",
+          "media_key": "3_2117824744057933825",
+          "start": 74,
+          "url": "https://t.co/Zyy5MrV0jX"
+        },
+        {
+          "display_url": "pic.x.com/Zyy5MrV0jX",
+          "end": 97,
+          "expanded_url": "https://x.com/otukun_yami/status/2117824749137240212/photo/1",
+          "media_key": "3_2117824744015986688",
+          "start": 74,
+          "url": "https://t.co/Zyy5MrV0jX"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117896365254877185",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2117824744024367104"
+      },
+      {
+        "media_key": "3_2117824744024416256"
+      },
+      {
+        "media_key": "3_2117824744057933825"
+      },
+      {
+        "media_key": "3_2117824744015986688"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 239
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117824749137240212",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @otukun_yami: いい推し(1104)の日なので\n #イラスト\n#NEEDY_pic \n #NEEDY_GIRL_OVERDOSE https://t.co/Zyy5MrV0jX"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1522,
+        "media_key": "3_2117824744024367104",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWQGYkwa4AAqp2S.jpg",
+        "width": 1076
+      },
+      {
+        "height": 1522,
+        "media_key": "3_2117824744024416256",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWQGYkwboAAsvMj.jpg",
+        "width": 1076
+      },
+      {
+        "height": 1522,
+        "media_key": "3_2117824744057933825",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWQGYk4bEAE1UuU.jpg",
+        "width": 1076
+      },
+      {
+        "height": 1522,
+        "media_key": "3_2117824744015986688",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWQGYkubAAAHHZe.jpg",
+        "width": 1076
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2117824744024367104",
+            "3_2117824744024416256",
+            "3_2117824744057933825",
+            "3_2117824744015986688"
+          ],
+          "media_source_tweet_id": [
+            "2117824749137240212",
+            "2117824749137240212",
+            "2117824749137240212",
+            "2117824749137240212"
+          ]
+        },
+        "author_id": "1243590342911410176",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks",
+              "id": "67",
+              "name": "Interests and Hobbies"
+            },
+            "entity": {
+              "description": "Drawing and sketching",
+              "id": "847869251595542528",
+              "name": "Drawing & illustration"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Drawing and sketching",
+              "id": "847869251595542528",
+              "name": "Drawing & illustration"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Visual Arts",
+              "id": "1046577790353428480",
+              "name": "Visual arts"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1265660441822281728",
+              "name": "Art"
+            }
+          }
+        ],
+        "conversation_id": "2117896365254877185",
+        "created_at": "2026-11-04T08:26:56.000Z",
+        "display_text_range": [
+          0,
+          97
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T09:26:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117896365254877185"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 39,
+              "start": 34,
+              "tag": "イラスト"
+            },
+            {
+              "end": 50,
+              "start": 40,
+              "tag": "NEEDY_pic"
+            },
+            {
+              "end": 73,
+              "start": 53,
+              "tag": "NEEDY_GIRL_OVERDOSE"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1518919142132547584",
+              "start": 3,
+              "username": "otukun_yami"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/Zyy5MrV0jX",
+              "end": 97,
+              "expanded_url": "https://x.com/otukun_yami/status/2117824749137240212/photo/1",
+              "media_key": "3_2117824744024367104",
+              "start": 74,
+              "url": "https://t.co/Zyy5MrV0jX"
+            },
+            {
+              "display_url": "pic.x.com/Zyy5MrV0jX",
+              "end": 97,
+              "expanded_url": "https://x.com/otukun_yami/status/2117824749137240212/photo/1",
+              "media_key": "3_2117824744024416256",
+              "start": 74,
+              "url": "https://t.co/Zyy5MrV0jX"
+            },
+            {
+              "display_url": "pic.x.com/Zyy5MrV0jX",
+              "end": 97,
+              "expanded_url": "https://x.com/otukun_yami/status/2117824749137240212/photo/1",
+              "media_key": "3_2117824744057933825",
+              "start": 74,
+              "url": "https://t.co/Zyy5MrV0jX"
+            },
+            {
+              "display_url": "pic.x.com/Zyy5MrV0jX",
+              "end": 97,
+              "expanded_url": "https://x.com/otukun_yami/status/2117824749137240212/photo/1",
+              "media_key": "3_2117824744015986688",
+              "start": 74,
+              "url": "https://t.co/Zyy5MrV0jX"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117896365254877185",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2117824744024367104"
+          },
+          {
+            "media_key": "3_2117824744024416256"
+          },
+          {
+            "media_key": "3_2117824744057933825"
+          },
+          {
+            "media_key": "3_2117824744015986688"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 239
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117824749137240212",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @otukun_yami: いい推し(1104)の日なので\n #イラスト\n#NEEDY_pic \n #NEEDY_GIRL_OVERDOSE https://t.co/Zyy5MrV0jX"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2117824744024367104",
+            "3_2117824744024416256",
+            "3_2117824744057933825",
+            "3_2117824744015986688"
+          ]
+        },
+        "author_id": "1518919142132547584",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks",
+              "id": "67",
+              "name": "Interests and Hobbies"
+            },
+            "entity": {
+              "description": "Drawing and sketching",
+              "id": "847869251595542528",
+              "name": "Drawing & illustration"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Drawing and sketching",
+              "id": "847869251595542528",
+              "name": "Drawing & illustration"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Visual Arts",
+              "id": "1046577790353428480",
+              "name": "Visual arts"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1265660441822281728",
+              "name": "Art"
+            }
+          }
+        ],
+        "conversation_id": "2117824749137240212",
+        "created_at": "2026-11-04T03:42:22.000Z",
+        "display_text_range": [
+          0,
+          56
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T04:42:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117824749137240212"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 22,
+              "start": 17,
+              "tag": "イラスト"
+            },
+            {
+              "end": 33,
+              "start": 23,
+              "tag": "NEEDY_pic"
+            },
+            {
+              "end": 56,
+              "start": 36,
+              "tag": "NEEDY_GIRL_OVERDOSE"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/Zyy5MrV0jX",
+              "end": 80,
+              "expanded_url": "https://x.com/otukun_yami/status/2117824749137240212/photo/1",
+              "media_key": "3_2117824744024367104",
+              "start": 57,
+              "url": "https://t.co/Zyy5MrV0jX"
+            },
+            {
+              "display_url": "pic.x.com/Zyy5MrV0jX",
+              "end": 80,
+              "expanded_url": "https://x.com/otukun_yami/status/2117824749137240212/photo/1",
+              "media_key": "3_2117824744024416256",
+              "start": 57,
+              "url": "https://t.co/Zyy5MrV0jX"
+            },
+            {
+              "display_url": "pic.x.com/Zyy5MrV0jX",
+              "end": 80,
+              "expanded_url": "https://x.com/otukun_yami/status/2117824749137240212/photo/1",
+              "media_key": "3_2117824744057933825",
+              "start": 57,
+              "url": "https://t.co/Zyy5MrV0jX"
+            },
+            {
+              "display_url": "pic.x.com/Zyy5MrV0jX",
+              "end": 80,
+              "expanded_url": "https://x.com/otukun_yami/status/2117824749137240212/photo/1",
+              "media_key": "3_2117824744015986688",
+              "start": 57,
+              "url": "https://t.co/Zyy5MrV0jX"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117824749137240212",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2117824744024367104"
+          },
+          {
+            "media_key": "3_2117824744024416256"
+          },
+          {
+            "media_key": "3_2117824744057933825"
+          },
+          {
+            "media_key": "3_2117824744015986688"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 204,
+          "impression_count": 10346,
+          "like_count": 1712,
+          "quote_count": 0,
+          "reply_count": 4,
+          "retweet_count": 239
+        },
+        "reply_settings": "everyone",
+        "text": "いい推し(1104)の日なので\n #イラスト\n#NEEDY_pic \n #NEEDY_GIRL_OVERDOSE https://t.co/Zyy5MrV0jX"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-03-27T17:27:10.000Z",
+        "description": "世界还有很多值得我们逃避的东西。",
+        "id": "1243590342911410176",
+        "is_identity_verified": false,
+        "location": "可以躲起来的软软的地方",
+        "most_recent_tweet_id": "2117896365254877185",
+        "name": "饼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1243590342911410176/1762679177",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043756949473497088/uBMN18oS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1016,
+          "following_count": 1446,
+          "like_count": 72570,
+          "listed_count": 0,
+          "media_count": 131,
+          "tweet_count": 5062
+        },
+        "url": "",
+        "username": "bing2000100830",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-04-26T11:47:30.000Z",
+        "description": "不定期投稿/ご要件等はDMまでお願いします。/pixiv(🔞要素あり) https://t.co/LRDjReLPbk自我や没絵、その他を載せるアカウント⤵︎⤵︎",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "pixiv.net/users/89094318",
+                "end": 59,
+                "expanded_url": "https://www.pixiv.net/users/89094318",
+                "start": 36,
+                "url": "https://t.co/LRDjReLPbk"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "x.com/otuknu_yami?s=…",
+                "end": 23,
+                "expanded_url": "https://x.com/otuknu_yami?s=21",
+                "start": 0,
+                "url": "https://t.co/MlICHu6Xds"
+              }
+            ]
+          }
+        },
+        "id": "1518919142132547584",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2117824749137240212",
+        "name": "残高29円",
+        "pinned_tweet_id": "2097565518547075412",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1518919142132547584/1784580381",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2080954958816673792/wChtGbHn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2301,
+          "following_count": 41,
+          "like_count": 3349,
+          "listed_count": 6,
+          "media_count": 28,
+          "tweet_count": 454
+        },
+        "url": "https://t.co/MlICHu6Xds",
+        "username": "otukun_yami",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,280 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2104348710188773376"
+      ],
+      "media_source_tweet_id": [
+        "2121048650814251097"
+      ]
+    },
+    "author_id": "1243590342911410176",
+    "conversation_id": "2121057880195715426",
+    "created_at": "2026-11-13T01:49:40.000Z",
+    "display_text_range": [
+      0,
+      38
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-13T02:49:40.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121057880195715426"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1723177835102363648",
+          "start": 3,
+          "username": "ame_daily"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/4eI0FO0cPU",
+          "end": 38,
+          "expanded_url": "https://x.com/ame_daily/status/2121048650814251097/photo/1",
+          "media_key": "3_2104348710188773376",
+          "start": 15,
+          "url": "https://t.co/4eI0FO0cPU"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121057880195715426",
+    "lang": "zxx",
+    "media_metadata": [
+      {
+        "media_key": "3_2104348710188773376"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 17
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121048650814251097",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @ame_daily: https://t.co/4eI0FO0cPU"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 736,
+        "media_key": "3_2104348710188773376",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTQmAKpacAAc3vE.jpg",
+        "width": 736
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2104348710188773376"
+          ],
+          "media_source_tweet_id": [
+            "2121048650814251097"
+          ]
+        },
+        "author_id": "1243590342911410176",
+        "conversation_id": "2121057880195715426",
+        "created_at": "2026-11-13T01:49:40.000Z",
+        "display_text_range": [
+          0,
+          38
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T02:49:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121057880195715426"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1723177835102363648",
+              "start": 3,
+              "username": "ame_daily"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/4eI0FO0cPU",
+              "end": 38,
+              "expanded_url": "https://x.com/ame_daily/status/2121048650814251097/photo/1",
+              "media_key": "3_2104348710188773376",
+              "start": 15,
+              "url": "https://t.co/4eI0FO0cPU"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121057880195715426",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2104348710188773376"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 17
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121048650814251097",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @ame_daily: https://t.co/4eI0FO0cPU"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2104348710188773376"
+          ]
+        },
+        "author_id": "1723177835102363648",
+        "conversation_id": "2121048650814251097",
+        "created_at": "2026-11-13T01:13:00.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T02:13:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121048650814251097"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/4eI0FO0cPU",
+              "end": 23,
+              "expanded_url": "https://x.com/ame_daily/status/2121048650814251097/photo/1",
+              "media_key": "3_2104348710188773376",
+              "start": 0,
+              "url": "https://t.co/4eI0FO0cPU"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121048650814251097",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2104348710188773376"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 5,
+          "impression_count": 547,
+          "like_count": 100,
+          "quote_count": 2,
+          "reply_count": 0,
+          "retweet_count": 17
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/4eI0FO0cPU"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-03-27T17:27:10.000Z",
+        "description": "世界还有很多值得我们逃避的东西。",
+        "id": "1243590342911410176",
+        "is_identity_verified": false,
+        "location": "可以躲起来的软软的地方",
+        "most_recent_tweet_id": "2121057880195715426",
+        "name": "饼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1243590342911410176/1762679177",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043756949473497088/uBMN18oS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1029,
+          "following_count": 1456,
+          "like_count": 74447,
+          "listed_count": 1,
+          "media_count": 132,
+          "tweet_count": 5241
+        },
+        "url": "",
+        "username": "bing2000100830",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2023-11-11T03:16:50.000Z",
+        "description": "˚₊‧꒰ა ♱ ໒꒱ ‧₊˚ spoilers + tws !    中/eng/少し日",
+        "id": "1723177835102363648",
+        "is_identity_verified": false,
+        "location": "scheduled daily posts",
+        "most_recent_tweet_id": "2121048650814251097",
+        "name": "daily ame🥀(and some kangel)",
+        "pinned_tweet_id": "1907438645663187283",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1723177835102363648/1726500891",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1852758439208042496/p0V3Enyf_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 10074,
+          "following_count": 10,
+          "like_count": 1023,
+          "listed_count": 7,
+          "media_count": 926,
+          "tweet_count": 1549
+        },
+        "url": "",
+        "username": "ame_daily",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,314 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2028057095258755072"
+      ],
+      "media_source_tweet_id": [
+        "2028057104238698735"
+      ]
+    },
+    "author_id": "1243590342911410176",
+    "conversation_id": "2128180729033240833",
+    "created_at": "2026-12-02T17:33:20.000Z",
+    "display_text_range": [
+      0,
+      65
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-02T18:33:20.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2128180729033240833"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1510030638610493442",
+          "start": 3,
+          "username": "jinbaRTA2"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/C4oLGJpaHo",
+          "end": 65,
+          "expanded_url": "https://x.com/jinbaRTA2/status/2028057104238698735/photo/1",
+          "media_key": "3_2028057095258755072",
+          "start": 42,
+          "url": "https://t.co/C4oLGJpaHo"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128180729033240833",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2028057095258755072"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1671
+    },
+    "referenced_tweets": [
+      {
+        "id": "2028057104238698735",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @jinbaRTA2: NEEDY GIRL OVERDOSE  あめちゃん https://t.co/C4oLGJpaHo"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2028057095258755072",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HCUbLtsb0AAlUP3.jpg",
+        "width": 1444
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2028057095258755072"
+          ],
+          "media_source_tweet_id": [
+            "2028057104238698735"
+          ]
+        },
+        "author_id": "1243590342911410176",
+        "conversation_id": "2128180729033240833",
+        "created_at": "2026-12-02T17:33:20.000Z",
+        "display_text_range": [
+          0,
+          65
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-02T18:33:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128180729033240833"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1510030638610493442",
+              "start": 3,
+              "username": "jinbaRTA2"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/C4oLGJpaHo",
+              "end": 65,
+              "expanded_url": "https://x.com/jinbaRTA2/status/2028057104238698735/photo/1",
+              "media_key": "3_2028057095258755072",
+              "start": 42,
+              "url": "https://t.co/C4oLGJpaHo"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128180729033240833",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2028057095258755072"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1671
+        },
+        "referenced_tweets": [
+          {
+            "id": "2028057104238698735",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @jinbaRTA2: NEEDY GIRL OVERDOSE  あめちゃん https://t.co/C4oLGJpaHo"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2028057095258755072"
+          ]
+        },
+        "author_id": "1510030638610493442",
+        "conversation_id": "2028057104238698735",
+        "created_at": "2026-03-01T10:37:47.000Z",
+        "display_text_range": [
+          0,
+          26
+        ],
+        "edit_controls": {
+          "editable_until": "2026-03-01T11:37:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2028057104238698735"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/C4oLGJpaHo",
+              "end": 50,
+              "expanded_url": "https://x.com/jinbaRTA2/status/2028057104238698735/photo/1",
+              "media_key": "3_2028057095258755072",
+              "start": 27,
+              "url": "https://t.co/C4oLGJpaHo"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2028057104238698735",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2028057095258755072"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": true,
+        "public_metrics": {
+          "bookmark_count": 1322,
+          "impression_count": 145823,
+          "like_count": 13677,
+          "quote_count": 19,
+          "reply_count": 11,
+          "retweet_count": 1671
+        },
+        "reply_settings": "everyone",
+        "text": "NEEDY GIRL OVERDOSE  あめちゃん https://t.co/C4oLGJpaHo"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-03-27T17:27:10.000Z",
+        "description": "世界还有很多值得我们逃避的东西",
+        "id": "1243590342911410176",
+        "is_identity_verified": false,
+        "location": "Northeast Asisa",
+        "most_recent_tweet_id": "2128180729033240833",
+        "name": "饼",
+        "pinned_tweet_id": "2126034069511442610",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1243590342911410176/1762679177",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043756949473497088/uBMN18oS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1118,
+          "following_count": 1565,
+          "like_count": 81147,
+          "listed_count": 2,
+          "media_count": 139,
+          "tweet_count": 5805
+        },
+        "url": "",
+        "username": "bing2000100830",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-04-01T23:05:48.000Z",
+        "description": "@jinba123456の分身。アイコン→ @faoru_ofuton。ショタお嬢様です。お絵描きはカルマ。AI❌自作発言❌\nスケブ始めました👉 https://t.co/h2mqeE86h2 / お仕事依頼先👉tetuo8988@gmail.com",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 12,
+                "start": 0,
+                "username": "jinba123456"
+              },
+              {
+                "end": 35,
+                "start": 22,
+                "username": "faoru_ofuton"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "skeb.jp/@jinbaRTA2",
+                "end": 96,
+                "expanded_url": "https://skeb.jp/@jinbaRTA2",
+                "start": 73,
+                "url": "https://t.co/h2mqeE86h2"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "pixiv.net/users/92380601",
+                "end": 23,
+                "expanded_url": "https://www.pixiv.net/users/92380601",
+                "start": 0,
+                "url": "https://t.co/sOEN2Bi07L"
+              }
+            ]
+          }
+        },
+        "id": "1510030638610493442",
+        "is_identity_verified": false,
+        "location": "闇空間",
+        "most_recent_tweet_id": "2128157314234700213",
+        "name": "じんばちゃん",
+        "pinned_tweet_id": "2052946911687213137",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1510030638610493442/1733503888",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2010254495398461440/XHR9Z2q7_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 23754,
+          "following_count": 382,
+          "like_count": 57658,
+          "listed_count": 71,
+          "media_count": 1042,
+          "tweet_count": 21072
+        },
+        "url": "https://t.co/sOEN2Bi07L",
+        "username": "jinbaRTA2",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

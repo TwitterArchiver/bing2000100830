@@ -1,0 +1,276 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2107247376687562752"
+      ],
+      "media_source_tweet_id": [
+        "2107247385466589615"
+      ]
+    },
+    "author_id": "1243590342911410176",
+    "conversation_id": "2107362072098918648",
+    "created_at": "2026-10-06T06:47:25.000Z",
+    "display_text_range": [
+      0,
+      81
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-06T07:47:25.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2107362072098918648"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1528205825013161984",
+          "start": 3,
+          "username": "llnsrg4"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/cusLSix8F9",
+          "end": 81,
+          "expanded_url": "https://x.com/llnsrg4/status/2107247385466589615/photo/1",
+          "media_key": "3_2107247376687562752",
+          "start": 58,
+          "url": "https://t.co/cusLSix8F9"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2107362072098918648",
+    "lang": "es",
+    "media_metadata": [
+      {
+        "media_key": "3_2107247376687562752"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 5109
+    },
+    "referenced_tweets": [
+      {
+        "id": "2107247385466589615",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @llnsrg4: “Nunca me escribiste” \n\nte dediqué 365 tuits https://t.co/cusLSix8F9"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 654,
+        "media_key": "3_2107247376687562752",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HT5yUw1WAAAUniU.jpg",
+        "width": 1070
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2107247376687562752"
+          ],
+          "media_source_tweet_id": [
+            "2107247385466589615"
+          ]
+        },
+        "author_id": "1243590342911410176",
+        "conversation_id": "2107362072098918648",
+        "created_at": "2026-10-06T06:47:25.000Z",
+        "display_text_range": [
+          0,
+          81
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-06T07:47:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107362072098918648"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1528205825013161984",
+              "start": 3,
+              "username": "llnsrg4"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/cusLSix8F9",
+              "end": 81,
+              "expanded_url": "https://x.com/llnsrg4/status/2107247385466589615/photo/1",
+              "media_key": "3_2107247376687562752",
+              "start": 58,
+              "url": "https://t.co/cusLSix8F9"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107362072098918648",
+        "lang": "es",
+        "media_metadata": [
+          {
+            "media_key": "3_2107247376687562752"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 5109
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107247385466589615",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @llnsrg4: “Nunca me escribiste” \n\nte dediqué 365 tuits https://t.co/cusLSix8F9"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2107247376687562752"
+          ]
+        },
+        "author_id": "1528205825013161984",
+        "conversation_id": "2107247385466589615",
+        "created_at": "2026-10-05T23:11:42.000Z",
+        "display_text_range": [
+          0,
+          44
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-06T00:11:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2107247385466589615"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/cusLSix8F9",
+              "end": 68,
+              "expanded_url": "https://x.com/llnsrg4/status/2107247385466589615/photo/1",
+              "media_key": "3_2107247376687562752",
+              "start": 45,
+              "url": "https://t.co/cusLSix8F9"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107247385466589615",
+        "lang": "es",
+        "media_metadata": [
+          {
+            "media_key": "3_2107247376687562752"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 601,
+          "impression_count": 157340,
+          "like_count": 17297,
+          "quote_count": 309,
+          "reply_count": 32,
+          "retweet_count": 5109
+        },
+        "reply_settings": "everyone",
+        "text": "“Nunca me escribiste” \n\nte dediqué 365 tuits https://t.co/cusLSix8F9"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-03-27T17:27:10.000Z",
+        "description": "世界还有很多值得我们逃避的东西。",
+        "id": "1243590342911410176",
+        "is_identity_verified": false,
+        "location": "可以躲起来的软软的地方",
+        "most_recent_tweet_id": "2107362072098918648",
+        "name": "饼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1243590342911410176/1762679177",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043756949473497088/uBMN18oS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1021,
+          "following_count": 1445,
+          "like_count": 68444,
+          "listed_count": 2,
+          "media_count": 127,
+          "tweet_count": 4554
+        },
+        "url": "",
+        "username": "bing2000100830",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-05-22T02:49:44.000Z",
+        "description": "Estoi en crisis esto debe saberlo tuiter",
+        "id": "1528205825013161984",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2107348449754759423",
+        "name": "Lua 🦉",
+        "pinned_tweet_id": "2107247385466589615",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1528205825013161984/1789422582",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2031500003127037952/l-O6nSNv_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 37,
+          "following_count": 34,
+          "like_count": 1338,
+          "listed_count": 0,
+          "media_count": 28,
+          "tweet_count": 612
+        },
+        "url": "",
+        "username": "llnsrg4",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

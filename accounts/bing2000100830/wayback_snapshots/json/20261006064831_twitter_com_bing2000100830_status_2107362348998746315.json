@@ -1,0 +1,309 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2107096141498294273"
+      ],
+      "media_source_tweet_id": [
+        "2107096147533934787"
+      ]
+    },
+    "author_id": "1243590342911410176",
+    "conversation_id": "2107362348998746315",
+    "created_at": "2026-10-06T06:48:31.000Z",
+    "display_text_range": [
+      0,
+      52
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-06T07:48:31.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2107362348998746315"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 28,
+          "start": 18,
+          "tag": "NEEDY_pic"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1766080351590576128",
+          "start": 3,
+          "username": "terablysorry"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/LJpERG7APS",
+          "end": 52,
+          "expanded_url": "https://x.com/terablysorry/status/2107096147533934787/photo/1",
+          "media_key": "3_2107096141498294273",
+          "start": 29,
+          "url": "https://t.co/LJpERG7APS"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2107362348998746315",
+    "lang": "qme",
+    "media_metadata": [
+      {
+        "media_key": "3_2107096141498294273"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 15
+    },
+    "referenced_tweets": [
+      {
+        "id": "2107096147533934787",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @terablysorry: #NEEDY_pic https://t.co/LJpERG7APS"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 4000,
+        "media_key": "3_2107096141498294273",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HT3oxt2aIAE7sqb.jpg",
+        "width": 3000
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2107096141498294273"
+          ],
+          "media_source_tweet_id": [
+            "2107096147533934787"
+          ]
+        },
+        "author_id": "1243590342911410176",
+        "conversation_id": "2107362348998746315",
+        "created_at": "2026-10-06T06:48:31.000Z",
+        "display_text_range": [
+          0,
+          52
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-06T07:48:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107362348998746315"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 28,
+              "start": 18,
+              "tag": "NEEDY_pic"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1766080351590576128",
+              "start": 3,
+              "username": "terablysorry"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/LJpERG7APS",
+              "end": 52,
+              "expanded_url": "https://x.com/terablysorry/status/2107096147533934787/photo/1",
+              "media_key": "3_2107096141498294273",
+              "start": 29,
+              "url": "https://t.co/LJpERG7APS"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107362348998746315",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2107096141498294273"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 15
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107096147533934787",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @terablysorry: #NEEDY_pic https://t.co/LJpERG7APS"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2107096141498294273"
+          ]
+        },
+        "author_id": "1766080351590576128",
+        "conversation_id": "2107096147533934787",
+        "created_at": "2026-10-05T13:10:44.000Z",
+        "display_text_range": [
+          0,
+          10
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-05T14:10:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107096147533934787"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 10,
+              "start": 0,
+              "tag": "NEEDY_pic"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/LJpERG7APS",
+              "end": 34,
+              "expanded_url": "https://x.com/terablysorry/status/2107096147533934787/photo/1",
+              "media_key": "3_2107096141498294273",
+              "start": 11,
+              "url": "https://t.co/LJpERG7APS"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107096147533934787",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2107096141498294273"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 7,
+          "impression_count": 887,
+          "like_count": 116,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 15
+        },
+        "reply_settings": "everyone",
+        "text": "#NEEDY_pic https://t.co/LJpERG7APS"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-03-27T17:27:10.000Z",
+        "description": "世界还有很多值得我们逃避的东西。",
+        "id": "1243590342911410176",
+        "is_identity_verified": false,
+        "location": "可以躲起来的软软的地方",
+        "most_recent_tweet_id": "2107362348998746315",
+        "name": "饼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1243590342911410176/1762679177",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043756949473497088/uBMN18oS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1021,
+          "following_count": 1445,
+          "like_count": 68448,
+          "listed_count": 2,
+          "media_count": 127,
+          "tweet_count": 4556
+        },
+        "url": "",
+        "username": "bing2000100830",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-03-08T12:35:49.000Z",
+        "description": "my social security is 666",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "vgen.co/terablysorry",
+                "end": 23,
+                "expanded_url": "http://vgen.co/terablysorry",
+                "start": 0,
+                "url": "https://t.co/CzUh8ZG9KT"
+              }
+            ]
+          }
+        },
+        "id": "1766080351590576128",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2107096310679793906",
+        "name": "Tera",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1766080351590576128/1782105207",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2028454929988501505/MnX40LT8_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 356,
+          "following_count": 16,
+          "like_count": 10090,
+          "listed_count": 1,
+          "media_count": 11,
+          "tweet_count": 30
+        },
+        "url": "https://t.co/CzUh8ZG9KT",
+        "username": "terablysorry",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

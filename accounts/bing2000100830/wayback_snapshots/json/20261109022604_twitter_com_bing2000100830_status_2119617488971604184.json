@@ -1,0 +1,309 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2119604149645893633"
+      ],
+      "media_source_tweet_id": [
+        "2119604156491039151"
+      ]
+    },
+    "author_id": "1243590342911410176",
+    "conversation_id": "2119617488971604184",
+    "created_at": "2026-11-09T02:26:04.000Z",
+    "display_text_range": [
+      0,
+      98
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-09T03:26:04.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119617488971604184"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1172740166546599937",
+          "start": 3,
+          "username": "ameisoffline"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/C2trNY8RgX",
+          "end": 98,
+          "expanded_url": "https://x.com/ameisoffline/status/2119604156491039151/photo/1",
+          "media_key": "3_2119604149645893633",
+          "start": 75,
+          "url": "https://t.co/C2trNY8RgX"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119617488971604184",
+    "lang": "en",
+    "media_metadata": [
+      {
+        "media_key": "3_2119604149645893633"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 8
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119604156491039151",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @ameisoffline: i wish i could turn my brain off without having to sleep https://t.co/C2trNY8RgX"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1500,
+        "media_key": "3_2119604149645893633",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWpYvnQWYAEw5IW.jpg",
+        "width": 1199
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2119604149645893633"
+          ],
+          "media_source_tweet_id": [
+            "2119604156491039151"
+          ]
+        },
+        "author_id": "1243590342911410176",
+        "conversation_id": "2119617488971604184",
+        "created_at": "2026-11-09T02:26:04.000Z",
+        "display_text_range": [
+          0,
+          98
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-09T03:26:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119617488971604184"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1172740166546599937",
+              "start": 3,
+              "username": "ameisoffline"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/C2trNY8RgX",
+              "end": 98,
+              "expanded_url": "https://x.com/ameisoffline/status/2119604156491039151/photo/1",
+              "media_key": "3_2119604149645893633",
+              "start": 75,
+              "url": "https://t.co/C2trNY8RgX"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119617488971604184",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2119604149645893633"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 8
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119604156491039151",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @ameisoffline: i wish i could turn my brain off without having to sleep https://t.co/C2trNY8RgX"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2119604149645893633"
+          ]
+        },
+        "author_id": "1172740166546599937",
+        "conversation_id": "2119604156491039151",
+        "created_at": "2026-11-09T01:33:05.000Z",
+        "display_text_range": [
+          0,
+          56
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-09T02:33:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119604156491039151"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/C2trNY8RgX",
+              "end": 80,
+              "expanded_url": "https://x.com/ameisoffline/status/2119604156491039151/photo/1",
+              "media_key": "3_2119604149645893633",
+              "start": 57,
+              "url": "https://t.co/C2trNY8RgX"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119604156491039151",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2119604149645893633"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 332,
+          "like_count": 36,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 8
+        },
+        "reply_settings": "everyone",
+        "text": "i wish i could turn my brain off without having to sleep https://t.co/C2trNY8RgX"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-03-27T17:27:10.000Z",
+        "description": "世界还有很多值得我们逃避的东西。",
+        "id": "1243590342911410176",
+        "is_identity_verified": false,
+        "location": "可以躲起来的软软的地方",
+        "most_recent_tweet_id": "2119617488971604184",
+        "name": "饼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1243590342911410176/1762679177",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043756949473497088/uBMN18oS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1017,
+          "following_count": 1449,
+          "like_count": 73699,
+          "listed_count": 0,
+          "media_count": 131,
+          "tweet_count": 5166
+        },
+        "url": "",
+        "username": "bing2000100830",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2019-09-14T05:13:47.000Z",
+        "description": "if u have nothing nice to say say it anyway\nf23\nsw: 125lb cw: 115lbs cgw: 100lbs ugw: 80lbs\nheight: 5’0\n#shedtwt #edrtwt #NEEDY_GIRL_OVERDOSE",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 112,
+                "start": 104,
+                "tag": "shedtwt"
+              },
+              {
+                "end": 120,
+                "start": 113,
+                "tag": "edrtwt"
+              },
+              {
+                "end": 141,
+                "start": 121,
+                "tag": "NEEDY_GIRL_OVERDOSE"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ameisoffline.straw.page",
+                "end": 23,
+                "expanded_url": "https://ameisoffline.straw.page",
+                "start": 0,
+                "url": "https://t.co/PI33o3hzfj"
+              }
+            ]
+          }
+        },
+        "id": "1172740166546599937",
+        "is_identity_verified": false,
+        "location": "under psychiatric watch",
+        "most_recent_tweet_id": "2119608121551438033",
+        "name": "ame🪽",
+        "pinned_tweet_id": "2107653274845217017",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1172740166546599937/1791416595",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2107023207844794369/GzCyOAMx_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1395,
+          "following_count": 877,
+          "like_count": 6795,
+          "listed_count": 8,
+          "media_count": 242,
+          "tweet_count": 2108
+        },
+        "url": "https://t.co/PI33o3hzfj",
+        "username": "ameisoffline",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

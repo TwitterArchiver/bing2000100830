@@ -1,0 +1,230 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1243590342911410176",
+    "conversation_id": "2109162580191437220",
+    "created_at": "2026-10-11T06:02:00.000Z",
+    "display_text_range": [
+      0,
+      106
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-11T07:02:00.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2109162580191437220"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1948416331550007296",
+          "start": 3,
+          "username": "FloxyDaily"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109162580191437220",
+    "lang": "es",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 112
+    },
+    "referenced_tweets": [
+      {
+        "id": "2108975879892222105",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @FloxyDaily: Hoy es el Día Mundial de la Salud Mental. Recuerden no suicidarse, porque se pueden morir."
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1243590342911410176",
+        "conversation_id": "2109162580191437220",
+        "created_at": "2026-10-11T06:02:00.000Z",
+        "display_text_range": [
+          0,
+          106
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-11T07:02:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109162580191437220"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1948416331550007296",
+              "start": 3,
+              "username": "FloxyDaily"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109162580191437220",
+        "lang": "es",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 112
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108975879892222105",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @FloxyDaily: Hoy es el Día Mundial de la Salud Mental. Recuerden no suicidarse, porque se pueden morir."
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1948416331550007296",
+        "conversation_id": "2108975879892222105",
+        "created_at": "2026-10-10T17:40:07.000Z",
+        "display_text_range": [
+          0,
+          90
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-10T18:40:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2108975879892222105"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2108975879892222105",
+        "lang": "es",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 17,
+          "impression_count": 6185,
+          "like_count": 619,
+          "quote_count": 3,
+          "reply_count": 5,
+          "retweet_count": 112
+        },
+        "reply_settings": "everyone",
+        "text": "Hoy es el Día Mundial de la Salud Mental. Recuerden no suicidarse, porque se pueden morir."
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-03-27T17:27:10.000Z",
+        "description": "世界还有很多值得我们逃避的东西。",
+        "id": "1243590342911410176",
+        "is_identity_verified": false,
+        "location": "可以躲起来的软软的地方",
+        "most_recent_tweet_id": "2109162580191437220",
+        "name": "饼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1243590342911410176/1762679177",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043756949473497088/uBMN18oS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1024,
+          "following_count": 1450,
+          "like_count": 69104,
+          "listed_count": 2,
+          "media_count": 130,
+          "tweet_count": 4649
+        },
+        "url": "",
+        "username": "bing2000100830",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-07-24T16:14:05.000Z",
+        "description": "La sinceridad es un defecto, no una cualidad.\n\n🎴 Cuenta Alt (only mutuals) ➜ @FloxyMirror\n🎴 Alter ego (salseo) ➜ @IamFlooxy",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 89,
+                "start": 77,
+                "username": "FloxyMirror"
+              },
+              {
+                "end": 123,
+                "start": 113,
+                "username": "IamFlooxy"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/floxydaily",
+                "end": 23,
+                "expanded_url": "https://ngl.link/floxydaily",
+                "start": 0,
+                "url": "https://t.co/hh72iuhO12"
+              }
+            ]
+          }
+        },
+        "id": "1948416331550007296",
+        "is_identity_verified": false,
+        "location": "No idea, I have bird blindness",
+        "most_recent_tweet_id": "2109155532426584523",
+        "name": "𝗙 𝗟 𝗢 𝗫 𝗬 👻 🎃",
+        "pinned_tweet_id": "2107604686110904500",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1948416331550007296/1790893610",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105779215853379584/qhOKNT-Y_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4386,
+          "following_count": 311,
+          "like_count": 12200,
+          "listed_count": 0,
+          "media_count": 1135,
+          "tweet_count": 4789
+        },
+        "url": "https://t.co/hh72iuhO12",
+        "username": "FloxyDaily",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

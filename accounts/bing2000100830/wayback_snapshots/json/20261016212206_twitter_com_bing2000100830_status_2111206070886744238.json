@@ -1,0 +1,364 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "7_1592146649198915585"
+      ],
+      "media_source_tweet_id": [
+        "1592146704328929281"
+      ]
+    },
+    "author_id": "1243590342911410176",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+          "id": "1557696888568045569",
+          "name": "Food & Beverage Business"
+        }
+      }
+    ],
+    "conversation_id": "2111206070886744238",
+    "created_at": "2026-10-16T21:22:06.000Z",
+    "display_text_range": [
+      0,
+      56
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-16T22:22:06.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111206070886744238"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 26,
+          "start": 22,
+          "tag": "リスカ"
+        },
+        {
+          "end": 32,
+          "start": 28,
+          "tag": "アムカ"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1591073708147240960",
+          "start": 3,
+          "username": "fu____2466"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/3Hp5dpotyL",
+          "end": 56,
+          "expanded_url": "https://x.com/momo_343_/status/1592146704328929281/video/1",
+          "media_key": "7_1592146649198915585",
+          "start": 33,
+          "url": "https://t.co/3Hp5dpotyL"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111206070886744238",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "7_1592146649198915585"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 393
+    },
+    "referenced_tweets": [
+      {
+        "id": "1592146704328929281",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "following",
+    "text": "RT @fu____2466: 今日の。\n #リスカ  #アムカ https://t.co/3Hp5dpotyL"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 20198,
+        "height": 720,
+        "media_key": "7_1592146649198915585",
+        "preview_image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1592146649198915585/pu/img/f76QBjfNXKOv-HFW.jpg",
+        "public_metrics": {
+          "view_count": 35214
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 432000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1592146649198915585/pu/vid/320x320/2_dqLtnHGmBbdpRP.mp4?tag=12"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1592146649198915585/pu/vid/540x540/YAuNdkqCNIqdmqZ3.mp4?tag=12"
+          },
+          {
+            "bit_rate": 1280000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1592146649198915585/pu/vid/720x720/4XHsOV9eLgCZZNgb.mp4?tag=12"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/ext_tw_video/1592146649198915585/pu/pl/c0iMdjB60gHkun7x.m3u8?tag=12"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "7_1592146649198915585"
+          ],
+          "media_source_tweet_id": [
+            "1592146704328929281"
+          ]
+        },
+        "author_id": "1243590342911410176",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2111206070886744238",
+        "created_at": "2026-10-16T21:22:06.000Z",
+        "display_text_range": [
+          0,
+          56
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-16T22:22:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111206070886744238"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 26,
+              "start": 22,
+              "tag": "リスカ"
+            },
+            {
+              "end": 32,
+              "start": 28,
+              "tag": "アムカ"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1591073708147240960",
+              "start": 3,
+              "username": "fu____2466"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/3Hp5dpotyL",
+              "end": 56,
+              "expanded_url": "https://x.com/momo_343_/status/1592146704328929281/video/1",
+              "media_key": "7_1592146649198915585",
+              "start": 33,
+              "url": "https://t.co/3Hp5dpotyL"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111206070886744238",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "7_1592146649198915585"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 393
+        },
+        "referenced_tweets": [
+          {
+            "id": "1592146704328929281",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "following",
+        "text": "RT @fu____2466: 今日の。\n #リスカ  #アムカ https://t.co/3Hp5dpotyL"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "7_1592146649198915585"
+          ]
+        },
+        "author_id": "1591073708147240960",
+        "conversation_id": "1592146704328929281",
+        "created_at": "2022-11-14T13:25:29.000Z",
+        "display_text_range": [
+          0,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2022-11-14T13:55:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "1592146704328929281"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 10,
+              "start": 6,
+              "tag": "リスカ"
+            },
+            {
+              "end": 16,
+              "start": 12,
+              "tag": "アムカ"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/3Hp5dpotyL",
+              "end": 40,
+              "expanded_url": "https://x.com/momo_343_/status/1592146704328929281/video/1",
+              "media_key": "7_1592146649198915585",
+              "start": 17,
+              "url": "https://t.co/3Hp5dpotyL"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1592146704328929281",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "7_1592146649198915585"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": true,
+        "public_metrics": {
+          "bookmark_count": 468,
+          "impression_count": 0,
+          "like_count": 2207,
+          "quote_count": 10,
+          "reply_count": 4,
+          "retweet_count": 393
+        },
+        "reply_settings": "following",
+        "text": "今日の。\n #リスカ  #アムカ https://t.co/3Hp5dpotyL"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-03-27T17:27:10.000Z",
+        "description": "世界还有很多值得我们逃避的东西。",
+        "id": "1243590342911410176",
+        "is_identity_verified": false,
+        "location": "可以躲起来的软软的地方",
+        "most_recent_tweet_id": "2111206070886744238",
+        "name": "饼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1243590342911410176/1762679177",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043756949473497088/uBMN18oS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1020,
+          "following_count": 1448,
+          "like_count": 69916,
+          "listed_count": 2,
+          "media_count": 130,
+          "tweet_count": 4756
+        },
+        "url": "",
+        "username": "bing2000100830",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-11-11T14:21:58.000Z",
+        "description": "💟病み垢です。✝️病んだら浮上します。 リスカ ‖ 死にたがり ‖ 不良品",
+        "id": "1591073708147240960",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2103815439528960069",
+        "name": "こ。🎀🗡💕",
+        "pinned_tweet_id": "1733495826788630562",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1591073708147240960/1668176967",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1591079569640996864/x20UpVF6_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2029,
+          "following_count": 20,
+          "like_count": 380,
+          "listed_count": 6,
+          "media_count": 107,
+          "tweet_count": 388
+        },
+        "url": "",
+        "username": "fu____2466",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

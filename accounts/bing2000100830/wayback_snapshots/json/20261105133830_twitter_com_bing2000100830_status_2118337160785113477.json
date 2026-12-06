@@ -1,0 +1,293 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2118336374185291778"
+      ],
+      "media_source_tweet_id": [
+        "2118336381894406609"
+      ]
+    },
+    "author_id": "1243590342911410176",
+    "conversation_id": "2118337160785113477",
+    "created_at": "2026-11-05T13:38:30.000Z",
+    "display_text_range": [
+      0,
+      42
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-05T14:38:30.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2118337160785113477"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "2088116033290907649",
+          "start": 3,
+          "username": "kohoshi_tsumu"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/2XKrNMHVce",
+          "end": 42,
+          "expanded_url": "https://x.com/kohoshi_tsumu/status/2118336381894406609/photo/1",
+          "media_key": "3_2118336374185291778",
+          "start": 19,
+          "url": "https://t.co/2XKrNMHVce"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118337160785113477",
+    "lang": "zxx",
+    "media_metadata": [
+      {
+        "media_key": "3_2118336374185291778"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118336381894406609",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @kohoshi_tsumu: https://t.co/2XKrNMHVce"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 680,
+        "media_key": "3_2118336374185291778",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWXXtXoacAIzfRP.jpg",
+        "width": 511
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2118336374185291778"
+          ],
+          "media_source_tweet_id": [
+            "2118336381894406609"
+          ]
+        },
+        "author_id": "1243590342911410176",
+        "conversation_id": "2118337160785113477",
+        "created_at": "2026-11-05T13:38:30.000Z",
+        "display_text_range": [
+          0,
+          42
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T14:38:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118337160785113477"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "2088116033290907649",
+              "start": 3,
+              "username": "kohoshi_tsumu"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/2XKrNMHVce",
+              "end": 42,
+              "expanded_url": "https://x.com/kohoshi_tsumu/status/2118336381894406609/photo/1",
+              "media_key": "3_2118336374185291778",
+              "start": 19,
+              "url": "https://t.co/2XKrNMHVce"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118337160785113477",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2118336374185291778"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118336381894406609",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @kohoshi_tsumu: https://t.co/2XKrNMHVce"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2118336374185291778"
+          ]
+        },
+        "author_id": "2088116033290907649",
+        "conversation_id": "2118336381894406609",
+        "created_at": "2026-11-05T13:35:24.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T14:35:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118336381894406609"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/2XKrNMHVce",
+              "end": 23,
+              "expanded_url": "https://x.com/kohoshi_tsumu/status/2118336381894406609/photo/1",
+              "media_key": "3_2118336374185291778",
+              "start": 0,
+              "url": "https://t.co/2XKrNMHVce"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118336381894406609",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2118336374185291778"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 6,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/2XKrNMHVce"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-03-27T17:27:10.000Z",
+        "description": "世界还有很多值得我们逃避的东西。",
+        "id": "1243590342911410176",
+        "is_identity_verified": false,
+        "location": "可以躲起来的软软的地方",
+        "most_recent_tweet_id": "2118337160785113477",
+        "name": "饼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1243590342911410176/1762679177",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043756949473497088/uBMN18oS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1015,
+          "following_count": 1449,
+          "like_count": 73079,
+          "listed_count": 0,
+          "media_count": 131,
+          "tweet_count": 5128
+        },
+        "url": "",
+        "username": "bing2000100830",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2026-08-14T04:12:07.000Z",
+        "description": "⟣｜女｜生產日期:𝟚𝟘𝟙𝟙/𝟘𝟜/𝟚𝟘｜貓🐈｜🚫🏫不登校🎒🚫｜❤️💻𝙄𝙉𝙏𝙀𝙍𝙉𝙀𝙏重度依賴💻❤️｜社恐｜自閉｜抑鬱｜焦慮｜雙相｜人生目標達成度:-𝟒𝟎𝟒%/𝟏𝟎𝟎%｜𝗛𝗣:-𝟒𝟎𝟒/𝟎｜陪小星紡玩回𝚏𝚘｜⟢\n⟣ 𝟒𝟎𝟒 此玩家帳號不存在⟢",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/kohoshitsumu",
+                "end": 23,
+                "expanded_url": "http://ngl.link/kohoshitsumu",
+                "start": 0,
+                "url": "https://t.co/qohlHsxzbi"
+              }
+            ]
+          }
+        },
+        "id": "2088116033290907649",
+        "is_identity_verified": false,
+        "location": "永恆的夢里",
+        "most_recent_tweet_id": "2118336381894406609",
+        "name": "小星紡ーこほしつむ",
+        "pinned_tweet_id": "2114013499164856413",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2088116033290907649/1786681194",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106409714087346176/3VxDAqzN_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 262,
+          "following_count": 251,
+          "like_count": 12600,
+          "listed_count": 0,
+          "media_count": 888,
+          "tweet_count": 2033
+        },
+        "url": "https://t.co/qohlHsxzbi",
+        "username": "kohoshi_tsumu",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

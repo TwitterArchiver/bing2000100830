@@ -1,0 +1,202 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1243590342911410176",
+    "conversation_id": "2123326789124813111",
+    "created_at": "2026-11-19T08:05:30.000Z",
+    "display_text_range": [
+      0,
+      35
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-19T09:05:30.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123326789124813111"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "2018592562999926784",
+          "start": 3,
+          "username": "hamychopath"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123326789124813111",
+    "lang": "ko",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 11228
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123274806208696580",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "following",
+    "text": "RT @hamychopath: 그래ai가대체할수없는것바로자살이야"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1243590342911410176",
+        "conversation_id": "2123326789124813111",
+        "created_at": "2026-11-19T08:05:30.000Z",
+        "display_text_range": [
+          0,
+          35
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T09:05:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123326789124813111"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2018592562999926784",
+              "start": 3,
+              "username": "hamychopath"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123326789124813111",
+        "lang": "ko",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 11228
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123274806208696580",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "following",
+        "text": "RT @hamychopath: 그래ai가대체할수없는것바로자살이야"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2018592562999926784",
+        "conversation_id": "2123274806208696580",
+        "created_at": "2026-11-19T04:38:56.000Z",
+        "display_text_range": [
+          0,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T05:38:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123274806208696580"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2123274806208696580",
+        "lang": "ko",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 533,
+          "impression_count": 369864,
+          "like_count": 15203,
+          "quote_count": 496,
+          "reply_count": 1,
+          "retweet_count": 11228
+        },
+        "reply_settings": "following",
+        "text": "그래ai가대체할수없는것바로자살이야"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-03-27T17:27:10.000Z",
+        "description": "世界还有很多值得我们逃避的东西。",
+        "id": "1243590342911410176",
+        "is_identity_verified": false,
+        "location": "可以躲起来的软软的地方",
+        "most_recent_tweet_id": "2123326789124813111",
+        "name": "饼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1243590342911410176/1762679177",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043756949473497088/uBMN18oS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1049,
+          "following_count": 1483,
+          "like_count": 75701,
+          "listed_count": 1,
+          "media_count": 134,
+          "tweet_count": 5374
+        },
+        "url": "",
+        "username": "bing2000100830",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-02-03T07:49:18.000Z",
+        "description": "⚪️셀프로잘살자⚫️",
+        "id": "2018592562999926784",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2123325624551186895",
+        "name": "ㅱㅿㅱ",
+        "pinned_tweet_id": "2074776908877971659",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2018592562999926784/1784210566",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2082754984643534848/xvkfbkDM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 156,
+          "following_count": 130,
+          "like_count": 2048,
+          "listed_count": 0,
+          "media_count": 51,
+          "tweet_count": 481
+        },
+        "url": "",
+        "username": "hamychopath",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

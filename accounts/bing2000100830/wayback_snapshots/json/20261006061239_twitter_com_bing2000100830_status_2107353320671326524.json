@@ -1,0 +1,482 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "16_2107346015565094912"
+      ],
+      "media_source_tweet_id": [
+        "2107346021873291473"
+      ]
+    },
+    "author_id": "1243590342911410176",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Real world events. ",
+          "id": "29",
+          "name": "Events [Entity Service]"
+        },
+        "entity": {
+          "description": "2024 US Presidential Election",
+          "id": "1665772587467653121",
+          "name": "2024 US Presidential Election"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Politics",
+          "id": "847878884917886977",
+          "name": "Politics"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1291447199595782144",
+          "name": "United States politics"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "2024 US Presidential Election",
+          "id": "1665772587467653121",
+          "name": "2024 US Presidential Election"
+        }
+      }
+    ],
+    "conversation_id": "2107353320671326524",
+    "created_at": "2026-10-06T06:12:39.000Z",
+    "display_text_range": [
+      0,
+      128
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-06T07:12:39.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2107353320671326524"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1816256392195612672",
+          "start": 3,
+          "username": "Leviannatho"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/Z8CaZF33Om",
+          "end": 128,
+          "expanded_url": "https://x.com/Leviannatho/status/2107346021873291473/photo/1",
+          "media_key": "16_2107346015565094912",
+          "start": 105,
+          "url": "https://t.co/Z8CaZF33Om"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2107353320671326524",
+    "lang": "en",
+    "media_metadata": [
+      {
+        "media_key": "16_2107346015565094912"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 5
+    },
+    "referenced_tweets": [
+      {
+        "id": "2107346021873291473",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Leviannatho: GUYSSS PLEASSEEEE OMG please. Vote for me !!!!! I love u all very much thank u guys ong https://t.co/Z8CaZF33Om"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 480,
+        "media_key": "16_2107346015565094912",
+        "preview_image_url": "https://pbs.twimg.com/tweet_video_thumb/HT7MCTSXoAAxrca.jpg",
+        "public_metrics": {},
+        "type": "animated_gif",
+        "variants": [
+          {
+            "bit_rate": 0,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/tweet_video/HT7MCTSXoAAxrca.mp4"
+          }
+        ],
+        "width": 480
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "16_2107346015565094912"
+          ],
+          "media_source_tweet_id": [
+            "2107346021873291473"
+          ]
+        },
+        "author_id": "1243590342911410176",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "description": "2024 US Presidential Election",
+              "id": "1665772587467653121",
+              "name": "2024 US Presidential Election"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politics",
+              "id": "847878884917886977",
+              "name": "Politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1291447199595782144",
+              "name": "United States politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "2024 US Presidential Election",
+              "id": "1665772587467653121",
+              "name": "2024 US Presidential Election"
+            }
+          }
+        ],
+        "conversation_id": "2107353320671326524",
+        "created_at": "2026-10-06T06:12:39.000Z",
+        "display_text_range": [
+          0,
+          128
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-06T07:12:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107353320671326524"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1816256392195612672",
+              "start": 3,
+              "username": "Leviannatho"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/Z8CaZF33Om",
+              "end": 128,
+              "expanded_url": "https://x.com/Leviannatho/status/2107346021873291473/photo/1",
+              "media_key": "16_2107346015565094912",
+              "start": 105,
+              "url": "https://t.co/Z8CaZF33Om"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107353320671326524",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "16_2107346015565094912"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 5
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107346021873291473",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Leviannatho: GUYSSS PLEASSEEEE OMG please. Vote for me !!!!! I love u all very much thank u guys ong https://t.co/Z8CaZF33Om"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "16_2107346015565094912"
+          ]
+        },
+        "author_id": "1816256392195612672",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "description": "2024 US Presidential Election",
+              "id": "1665772587467653121",
+              "name": "2024 US Presidential Election"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politics",
+              "id": "847878884917886977",
+              "name": "Politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1291447199595782144",
+              "name": "United States politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "2024 US Presidential Election",
+              "id": "1665772587467653121",
+              "name": "2024 US Presidential Election"
+            }
+          }
+        ],
+        "conversation_id": "2107346021873291473",
+        "created_at": "2026-10-06T05:43:38.000Z",
+        "display_text_range": [
+          0,
+          87
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-06T06:43:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2107346021873291473"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/Z8CaZF33Om",
+              "end": 111,
+              "expanded_url": "https://x.com/Leviannatho/status/2107346021873291473/photo/1",
+              "media_key": "16_2107346015565094912",
+              "start": 88,
+              "url": "https://t.co/Z8CaZF33Om"
+            },
+            {
+              "display_url": "x.com/signedcinna/st…",
+              "end": 135,
+              "expanded_url": "https://twitter.com/signedcinna/status/2107344520627069222",
+              "start": 112,
+              "url": "https://t.co/uvDoqLH08k"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107346021873291473",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "16_2107346015565094912"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 4,
+          "impression_count": 330,
+          "like_count": 36,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 5
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107344520627069222",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "GUYSSS PLEASSEEEE OMG please. Vote for me !!!!! I love u all very much thank u guys ong https://t.co/Z8CaZF33Om https://t.co/uvDoqLH08k"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-03-27T17:27:10.000Z",
+        "description": "世界还有很多值得我们逃避的东西。",
+        "id": "1243590342911410176",
+        "is_identity_verified": false,
+        "location": "可以躲起来的软软的地方",
+        "most_recent_tweet_id": "2107353320671326524",
+        "name": "饼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1243590342911410176/1762679177",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043756949473497088/uBMN18oS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1021,
+          "following_count": 1444,
+          "like_count": 68422,
+          "listed_count": 2,
+          "media_count": 126,
+          "tweet_count": 4544
+        },
+        "url": "",
+        "username": "bing2000100830",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-07-24T23:37:39.000Z",
+        "description": "humble enjoyer of nso & alst #ilovemybf {Sua, Sayori, Kangel, Mizuki, Miku, Aiko, Aubrey #1 fan ❤️‍🩹!!} @tictactoechamp\n🧬\nhttps://t.co/58blDXOPC4",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 39,
+                "start": 29,
+                "tag": "ilovemybf"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 119,
+                "start": 104,
+                "username": "tictactoechamp"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "raincandysimpu.straw.page",
+                "end": 145,
+                "expanded_url": "https://raincandysimpu.straw.page",
+                "start": 122,
+                "url": "https://t.co/58blDXOPC4"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "throne.com/leviannatho",
+                "end": 23,
+                "expanded_url": "https://throne.com/leviannatho",
+                "start": 0,
+                "url": "https://t.co/oPfGiWFgeQ"
+              }
+            ]
+          }
+        },
+        "id": "1816256392195612672",
+        "is_identity_verified": false,
+        "location": "I love my hubby (18) BLESS 🙏",
+        "most_recent_tweet_id": "2107352107397583244",
+        "name": "Ame",
+        "pinned_tweet_id": "2092081282121355408",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1816256392195612672/1791094750",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100777731789111296/0YOpn_TG_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3107,
+          "following_count": 1580,
+          "like_count": 23467,
+          "listed_count": 11,
+          "media_count": 2445,
+          "tweet_count": 14514
+        },
+        "url": "https://t.co/oPfGiWFgeQ",
+        "username": "Leviannatho",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

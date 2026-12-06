@@ -1,0 +1,216 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1243590342911410176",
+    "conversation_id": "2114483969924493500",
+    "created_at": "2026-10-25T22:27:18.000Z",
+    "display_text_range": [
+      0,
+      45
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-25T23:27:18.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114483969924493500"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "2094670511175536640",
+          "start": 3,
+          "username": "HmeCbg4"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114483969924493500",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 2
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114310124076716036",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @HmeCbg4: みんな毎日1〜2回はODしてるでしょ？\n流石に気にしすぎだよね？"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1243590342911410176",
+        "conversation_id": "2114483969924493500",
+        "created_at": "2026-10-25T22:27:18.000Z",
+        "display_text_range": [
+          0,
+          45
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-25T23:27:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114483969924493500"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2094670511175536640",
+              "start": 3,
+              "username": "HmeCbg4"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114483969924493500",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 2
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114310124076716036",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @HmeCbg4: みんな毎日1〜2回はODしてるでしょ？\n流石に気にしすぎだよね？"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2094670511175536640",
+        "conversation_id": "2114310124076716036",
+        "created_at": "2026-10-25T10:56:30.000Z",
+        "display_text_range": [
+          0,
+          32
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-25T11:56:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114310124076716036"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2114310124076716036",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 1876,
+          "like_count": 78,
+          "quote_count": 1,
+          "reply_count": 1,
+          "retweet_count": 2
+        },
+        "reply_settings": "everyone",
+        "text": "みんな毎日1〜2回はODしてるでしょ？\n流石に気にしすぎだよね？"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-03-27T17:27:10.000Z",
+        "description": "世界还有很多值得我们逃避的东西。",
+        "id": "1243590342911410176",
+        "is_identity_verified": false,
+        "location": "可以躲起来的软软的地方",
+        "most_recent_tweet_id": "2114483969924493500",
+        "name": "饼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1243590342911410176/1762679177",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043756949473497088/uBMN18oS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1012,
+          "following_count": 1443,
+          "like_count": 70843,
+          "listed_count": 0,
+          "media_count": 130,
+          "tweet_count": 4860
+        },
+        "url": "",
+        "username": "bing2000100830",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-01T06:16:34.000Z",
+        "description": "06/",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "amazon.jp/hz/wishlist/ls…",
+                "end": 23,
+                "expanded_url": "https://www.amazon.jp/hz/wishlist/ls/3HF8AA9FCRWL9?ref_=wl_share",
+                "start": 0,
+                "url": "https://t.co/mc9DVKtmPp"
+              }
+            ]
+          }
+        },
+        "id": "2094670511175536640",
+        "is_identity_verified": false,
+        "location": "夢と現実の境界",
+        "most_recent_tweet_id": "2114437901912342669",
+        "name": "二ノ瀬 柚子葉",
+        "pinned_tweet_id": "2110364091558789154",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2094670511175536640/1792320599",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108056474127921152/jRi_0JUH_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 289,
+          "following_count": 200,
+          "like_count": 2116,
+          "listed_count": 5,
+          "media_count": 117,
+          "tweet_count": 973
+        },
+        "url": "https://t.co/mc9DVKtmPp",
+        "username": "HmeCbg4",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

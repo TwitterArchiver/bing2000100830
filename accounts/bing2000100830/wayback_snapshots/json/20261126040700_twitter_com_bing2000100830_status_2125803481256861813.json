@@ -1,0 +1,461 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2119247828220628992"
+      ],
+      "media_source_tweet_id": [
+        "2119247966888497585"
+      ]
+    },
+    "author_id": "1243590342911410176",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+          "id": "1557696888568045569",
+          "name": "Food & Beverage Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2125803481256861813",
+    "created_at": "2026-11-26T04:07:00.000Z",
+    "display_text_range": [
+      0,
+      121
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-26T05:07:00.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125803481256861813"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1927690140681728000",
+          "start": 3,
+          "username": "leninskot_17"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/u9IVHuOE4D",
+          "end": 121,
+          "expanded_url": "https://x.com/Tytolisss/status/2119247966888497585/video/1",
+          "media_key": "13_2119247828220628992",
+          "start": 98,
+          "url": "https://t.co/u9IVHuOE4D"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125803481256861813",
+    "lang": "pt",
+    "media_metadata": [
+      {
+        "media_key": "13_2119247828220628992"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 16082
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125381791922147508",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @leninskot_17: Faculdade no ano todo: quase uma colônia de férias\n\nFaculdade na última semana: https://t.co/u9IVHuOE4D"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 223400,
+        "height": 480,
+        "media_key": "13_2119247828220628992",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2119247828220628992/img/glcfAlEy7H0Jg-Mc.jpg",
+        "public_metrics": {
+          "view_count": 2276901
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 432000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2119247828220628992/vid/avc1/320x320/YiSuGBPBA2AjIO6U.mp4?tag=14"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2119247828220628992/vid/avc1/480x480/NzPJ9Obk8WsApbzq.mp4?tag=14"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2119247828220628992/pl/gwTV_LmXF5W02c_P.m3u8?tag=14"
+          }
+        ],
+        "width": 480
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2119247828220628992"
+          ],
+          "media_source_tweet_id": [
+            "2119247966888497585"
+          ]
+        },
+        "author_id": "1243590342911410176",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2125803481256861813",
+        "created_at": "2026-11-26T04:07:00.000Z",
+        "display_text_range": [
+          0,
+          121
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T05:07:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125803481256861813"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1927690140681728000",
+              "start": 3,
+              "username": "leninskot_17"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/u9IVHuOE4D",
+              "end": 121,
+              "expanded_url": "https://x.com/Tytolisss/status/2119247966888497585/video/1",
+              "media_key": "13_2119247828220628992",
+              "start": 98,
+              "url": "https://t.co/u9IVHuOE4D"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125803481256861813",
+        "lang": "pt",
+        "media_metadata": [
+          {
+            "media_key": "13_2119247828220628992"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 16082
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125381791922147508",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @leninskot_17: Faculdade no ano todo: quase uma colônia de férias\n\nFaculdade na última semana: https://t.co/u9IVHuOE4D"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2119247828220628992"
+          ],
+          "media_source_tweet_id": [
+            "2119247966888497585"
+          ]
+        },
+        "author_id": "1927690140681728000",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2125381791922147508",
+        "created_at": "2026-11-25T00:11:21.000Z",
+        "display_text_range": [
+          0,
+          103
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T01:11:21.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125381791922147508"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/u9IVHuOE4D",
+              "end": 103,
+              "expanded_url": "https://x.com/Tytolisss/status/2119247966888497585/video/1",
+              "media_key": "13_2119247828220628992",
+              "start": 80,
+              "url": "https://t.co/u9IVHuOE4D"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125381791922147508",
+        "lang": "pt",
+        "media_metadata": [
+          {
+            "media_key": "13_2119247828220628992"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 7201,
+          "impression_count": 634678,
+          "like_count": 89823,
+          "quote_count": 537,
+          "reply_count": 117,
+          "retweet_count": 16082
+        },
+        "reply_settings": "everyone",
+        "text": "Faculdade no ano todo: quase uma colônia de férias\n\nFaculdade na última semana: https://t.co/u9IVHuOE4D"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2119247828220628992"
+          ]
+        },
+        "author_id": "1269141924725665792",
+        "conversation_id": "2119247966888497585",
+        "created_at": "2026-11-08T01:57:43.000Z",
+        "display_text_range": [
+          0,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-08T02:57:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119247966888497585"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/eBJEB7vhfZ",
+              "end": 43,
+              "expanded_url": "https://x.com/Tytolisss/status/2119247966888497585/video/1",
+              "media_key": "13_2119247828220628992",
+              "start": 20,
+              "url": "https://t.co/eBJEB7vhfZ"
+            },
+            {
+              "display_url": "x.com/front_ray/stat…",
+              "end": 67,
+              "expanded_url": "https://twitter.com/front_ray/status/2082506919827103794",
+              "start": 44,
+              "url": "https://t.co/SIy37MpQMH"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119247966888497585",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "13_2119247828220628992"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 66682,
+          "impression_count": 3720217,
+          "like_count": 148144,
+          "quote_count": 584,
+          "reply_count": 440,
+          "retweet_count": 26311
+        },
+        "referenced_tweets": [
+          {
+            "id": "2082506919827103794",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "Made a full version https://t.co/eBJEB7vhfZ https://t.co/SIy37MpQMH"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-03-27T17:27:10.000Z",
+        "description": "世界还有很多值得我们逃避的东西",
+        "id": "1243590342911410176",
+        "is_identity_verified": false,
+        "location": "加利福尼亚",
+        "most_recent_tweet_id": "2125803481256861813",
+        "name": "饼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1243590342911410176/1762679177",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043756949473497088/uBMN18oS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1067,
+          "following_count": 1518,
+          "like_count": 78263,
+          "listed_count": 2,
+          "media_count": 136,
+          "tweet_count": 5591
+        },
+        "url": "",
+        "username": "bing2000100830",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-05-28T11:35:37.000Z",
+        "description": "Cuidado: o Posta-Bosta está à solta",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/leninskot",
+                "end": 23,
+                "expanded_url": "http://ngl.link/leninskot",
+                "start": 0,
+                "url": "https://t.co/jPUWDNch4H"
+              }
+            ]
+          }
+        },
+        "id": "1927690140681728000",
+        "is_identity_verified": false,
+        "location": "Leningrado",
+        "most_recent_tweet_id": "2125792327515987977",
+        "name": "Leninskot_17",
+        "pinned_tweet_id": "2115686386904727634",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1927690140681728000/1793251699",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115680201241726976/bEUNZHkL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1573,
+          "following_count": 1030,
+          "like_count": 86396,
+          "listed_count": 10,
+          "media_count": 3551,
+          "tweet_count": 20664
+        },
+        "url": "https://t.co/jPUWDNch4H",
+        "username": "leninskot_17",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

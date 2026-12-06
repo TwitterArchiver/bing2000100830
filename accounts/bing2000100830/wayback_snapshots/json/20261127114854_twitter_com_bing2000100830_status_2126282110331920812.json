@@ -1,0 +1,222 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1243590342911410176",
+    "conversation_id": "2126034069511442610",
+    "created_at": "2026-11-27T11:48:54.000Z",
+    "display_text_range": [
+      14,
+      21
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-27T12:48:54.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126282110331920812"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1911020997752537088",
+          "start": 0,
+          "username": "xjj536773343"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126282110331920812",
+    "in_reply_to_user_id": "1911020997752537088",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126281566833856930",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@xjj536773343 我想到他就会哭"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1243590342911410176",
+        "conversation_id": "2126034069511442610",
+        "created_at": "2026-11-27T11:48:54.000Z",
+        "display_text_range": [
+          14,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T12:48:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126282110331920812"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1911020997752537088",
+              "start": 0,
+              "username": "xjj536773343"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126282110331920812",
+        "in_reply_to_user_id": "1911020997752537088",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126281566833856930",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@xjj536773343 我想到他就会哭"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1911020997752537088",
+        "conversation_id": "2126034069511442610",
+        "created_at": "2026-11-27T11:46:44.000Z",
+        "display_text_range": [
+          16,
+          66
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T12:46:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126281566833856930"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1243590342911410176",
+              "start": 0,
+              "username": "bing2000100830"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126281566833856930",
+        "in_reply_to_user_id": "1243590342911410176",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 6,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126034069511442610",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@bing2000100830 他在我难过的时候摸过我两次头 我们抱过一次 和他还有我朋友一起住的时候就像在昨天 为什么会变成这样？"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-03-27T17:27:10.000Z",
+        "description": "世界还有很多值得我们逃避的东西",
+        "id": "1243590342911410176",
+        "is_identity_verified": false,
+        "location": "Northeast Asisa",
+        "most_recent_tweet_id": "2126282110331920812",
+        "name": "饼",
+        "pinned_tweet_id": "2126034069511442610",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1243590342911410176/1762679177",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043756949473497088/uBMN18oS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1087,
+          "following_count": 1547,
+          "like_count": 79326,
+          "listed_count": 2,
+          "media_count": 138,
+          "tweet_count": 5694
+        },
+        "url": "",
+        "username": "bing2000100830",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-04-12T11:38:23.000Z",
+        "description": "我喜欢比较温柔的人。休学了有🚪，我只是为了圈去买药和让自己活到明天\n感谢投喂和点赞关注！！我爱你们\n喜欢我请多多投喂",
+        "id": "1911020997752537088",
+        "is_identity_verified": false,
+        "location": "東京 新宿区",
+        "most_recent_tweet_id": "2126281566833856930",
+        "name": "我的眼泪一直在滴",
+        "pinned_tweet_id": "2074896897014390787",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1911020997752537088/1744458755",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2071245479430533120/no4ZZj0__normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 26,
+          "following_count": 19,
+          "like_count": 5,
+          "listed_count": 0,
+          "media_count": 17,
+          "tweet_count": 57
+        },
+        "url": "",
+        "username": "xjj536773343",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

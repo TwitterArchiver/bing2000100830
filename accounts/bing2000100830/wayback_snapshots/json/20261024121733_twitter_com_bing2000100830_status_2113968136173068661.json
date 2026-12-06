@@ -1,0 +1,283 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "16_2113843414953299968"
+      ],
+      "media_source_tweet_id": [
+        "2113843447069118778"
+      ]
+    },
+    "author_id": "1243590342911410176",
+    "conversation_id": "2113968136173068661",
+    "created_at": "2026-10-24T12:17:33.000Z",
+    "display_text_range": [
+      0,
+      58
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-24T13:17:33.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2113968136173068661"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1892604272077852672",
+          "start": 3,
+          "username": "_lolKier"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/rbuLn11qBK",
+          "end": 58,
+          "expanded_url": "https://x.com/_lolKier/status/2113843447069118778/photo/1",
+          "media_key": "16_2113843414953299968",
+          "start": 35,
+          "url": "https://t.co/rbuLn11qBK"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113968136173068661",
+    "lang": "es",
+    "media_metadata": [
+      {
+        "media_key": "16_2113843414953299968"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 308
+    },
+    "referenced_tweets": [
+      {
+        "id": "2113843447069118778",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @_lolKier: Yo en estos momentos https://t.co/rbuLn11qBK"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 606,
+        "media_key": "16_2113843414953299968",
+        "preview_image_url": "https://pbs.twimg.com/tweet_video_thumb/HVXhYuMXEAAzUaQ.jpg",
+        "public_metrics": {},
+        "type": "animated_gif",
+        "variants": [
+          {
+            "bit_rate": 0,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/tweet_video/HVXhYuMXEAAzUaQ.mp4"
+          }
+        ],
+        "width": 1280
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "16_2113843414953299968"
+          ],
+          "media_source_tweet_id": [
+            "2113843447069118778"
+          ]
+        },
+        "author_id": "1243590342911410176",
+        "conversation_id": "2113968136173068661",
+        "created_at": "2026-10-24T12:17:33.000Z",
+        "display_text_range": [
+          0,
+          58
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-24T13:17:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113968136173068661"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1892604272077852672",
+              "start": 3,
+              "username": "_lolKier"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/rbuLn11qBK",
+              "end": 58,
+              "expanded_url": "https://x.com/_lolKier/status/2113843447069118778/photo/1",
+              "media_key": "16_2113843414953299968",
+              "start": 35,
+              "url": "https://t.co/rbuLn11qBK"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113968136173068661",
+        "lang": "es",
+        "media_metadata": [
+          {
+            "media_key": "16_2113843414953299968"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 308
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113843447069118778",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @_lolKier: Yo en estos momentos https://t.co/rbuLn11qBK"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "16_2113843414953299968"
+          ]
+        },
+        "author_id": "1892604272077852672",
+        "conversation_id": "2113843447069118778",
+        "created_at": "2026-10-24T04:02:05.000Z",
+        "display_text_range": [
+          0,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-24T05:02:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2113843447069118778"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/rbuLn11qBK",
+              "end": 44,
+              "expanded_url": "https://x.com/_lolKier/status/2113843447069118778/photo/1",
+              "media_key": "16_2113843414953299968",
+              "start": 21,
+              "url": "https://t.co/rbuLn11qBK"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113843447069118778",
+        "lang": "es",
+        "media_metadata": [
+          {
+            "media_key": "16_2113843414953299968"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 86,
+          "impression_count": 10312,
+          "like_count": 1104,
+          "quote_count": 6,
+          "reply_count": 6,
+          "retweet_count": 308
+        },
+        "reply_settings": "everyone",
+        "text": "Yo en estos momentos https://t.co/rbuLn11qBK"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-03-27T17:27:10.000Z",
+        "description": "世界还有很多值得我们逃避的东西。",
+        "id": "1243590342911410176",
+        "is_identity_verified": false,
+        "location": "可以躲起来的软软的地方",
+        "most_recent_tweet_id": "2113968136173068661",
+        "name": "饼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1243590342911410176/1762679177",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043756949473497088/uBMN18oS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1011,
+          "following_count": 1441,
+          "like_count": 70521,
+          "listed_count": 0,
+          "media_count": 130,
+          "tweet_count": 4817
+        },
+        "url": "",
+        "username": "bing2000100830",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-02-20T15:56:47.000Z",
+        "description": "_ _     ✄ㅤ❛    ㅤ𝗔𝗻𝗴𝗲𝗹ㅤ   。 𓏲 ㅤ‿‿꒱\n    ㅤㅤ ⳋ  ㅤ‿ㅤ#shtwtㅤ𓌔ㅤ#edtwtㅤ ꜜㅤ𓂂◌\n     ︶︶     sw: 51 cw: 45 gw: 35  ㅤ ᐩ",
+        "id": "1892604272077852672",
+        "is_identity_verified": false,
+        "location": "‿‿ㅤ𓈒 reii de los babycuts",
+        "most_recent_tweet_id": "2113843550701973953",
+        "name": "゛Angel !! . ♥︎",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1892604272077852672/1792545253",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2112714249797513216/BfZfvL-r_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 182,
+          "following_count": 172,
+          "like_count": 173,
+          "listed_count": 1,
+          "media_count": 31,
+          "tweet_count": 478
+        },
+        "url": "",
+        "username": "_lolKier",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,322 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_1803814728927457282",
+        "3_1803814728923332609"
+      ],
+      "media_source_tweet_id": [
+        "1803814734006784309",
+        "1803814734006784309"
+      ]
+    },
+    "author_id": "1243590342911410176",
+    "conversation_id": "2114747486736875920",
+    "created_at": "2026-10-26T15:54:25.000Z",
+    "display_text_range": [
+      0,
+      105
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-26T16:54:25.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114747486736875920"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1741208947397115904",
+          "start": 3,
+          "username": "7amegachi7"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/mAqp7LbHrp",
+          "end": 105,
+          "expanded_url": "https://x.com/7amegachi7/status/1803814734006784309/photo/1",
+          "media_key": "3_1803814728927457282",
+          "start": 82,
+          "url": "https://t.co/mAqp7LbHrp"
+        },
+        {
+          "display_url": "pic.x.com/mAqp7LbHrp",
+          "end": 105,
+          "expanded_url": "https://x.com/7amegachi7/status/1803814734006784309/photo/1",
+          "media_key": "3_1803814728923332609",
+          "start": 82,
+          "url": "https://t.co/mAqp7LbHrp"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114747486736875920",
+    "lang": "en",
+    "media_metadata": [
+      {
+        "media_key": "3_1803814728927457282"
+      },
+      {
+        "media_key": "3_1803814728923332609"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 179
+    },
+    "referenced_tweets": [
+      {
+        "id": "1803814734006784309",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @7amegachi7: all the cute pien girl designs and then this is literally pchan 😭 https://t.co/mAqp7LbHrp"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1172,
+        "media_key": "3_1803814728927457282",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/GQhv8F5WsAIbsek.jpg",
+        "width": 828
+      },
+      {
+        "height": 1171,
+        "media_key": "3_1803814728923332609",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/GQhv8F4XwAE3zrt.jpg",
+        "width": 828
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_1803814728927457282",
+            "3_1803814728923332609"
+          ],
+          "media_source_tweet_id": [
+            "1803814734006784309",
+            "1803814734006784309"
+          ]
+        },
+        "author_id": "1243590342911410176",
+        "conversation_id": "2114747486736875920",
+        "created_at": "2026-10-26T15:54:25.000Z",
+        "display_text_range": [
+          0,
+          105
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-26T16:54:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114747486736875920"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1741208947397115904",
+              "start": 3,
+              "username": "7amegachi7"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/mAqp7LbHrp",
+              "end": 105,
+              "expanded_url": "https://x.com/7amegachi7/status/1803814734006784309/photo/1",
+              "media_key": "3_1803814728927457282",
+              "start": 82,
+              "url": "https://t.co/mAqp7LbHrp"
+            },
+            {
+              "display_url": "pic.x.com/mAqp7LbHrp",
+              "end": 105,
+              "expanded_url": "https://x.com/7amegachi7/status/1803814734006784309/photo/1",
+              "media_key": "3_1803814728923332609",
+              "start": 82,
+              "url": "https://t.co/mAqp7LbHrp"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114747486736875920",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_1803814728927457282"
+          },
+          {
+            "media_key": "3_1803814728923332609"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 179
+        },
+        "referenced_tweets": [
+          {
+            "id": "1803814734006784309",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @7amegachi7: all the cute pien girl designs and then this is literally pchan 😭 https://t.co/mAqp7LbHrp"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_1803814728927457282",
+            "3_1803814728923332609"
+          ]
+        },
+        "author_id": "1741208947397115904",
+        "conversation_id": "1803814734006784309",
+        "created_at": "2024-06-20T15:38:40.000Z",
+        "display_text_range": [
+          0,
+          65
+        ],
+        "edit_controls": {
+          "editable_until": "2024-06-20T16:38:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "1803814734006784309"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/mAqp7LbHrp",
+              "end": 89,
+              "expanded_url": "https://x.com/7amegachi7/status/1803814734006784309/photo/1",
+              "media_key": "3_1803814728927457282",
+              "start": 66,
+              "url": "https://t.co/mAqp7LbHrp"
+            },
+            {
+              "display_url": "pic.x.com/mAqp7LbHrp",
+              "end": 89,
+              "expanded_url": "https://x.com/7amegachi7/status/1803814734006784309/photo/1",
+              "media_key": "3_1803814728923332609",
+              "start": 66,
+              "url": "https://t.co/mAqp7LbHrp"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1803814734006784309",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_1803814728927457282"
+          },
+          {
+            "media_key": "3_1803814728923332609"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 282,
+          "impression_count": 81552,
+          "like_count": 2644,
+          "quote_count": 202,
+          "reply_count": 37,
+          "retweet_count": 179
+        },
+        "reply_settings": "everyone",
+        "text": "all the cute pien girl designs and then this is literally pchan 😭 https://t.co/mAqp7LbHrp"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-03-27T17:27:10.000Z",
+        "description": "世界还有很多值得我们逃避的东西。",
+        "id": "1243590342911410176",
+        "is_identity_verified": false,
+        "location": "可以躲起来的软软的地方",
+        "most_recent_tweet_id": "2114747486736875920",
+        "name": "饼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1243590342911410176/1762679177",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043756949473497088/uBMN18oS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1014,
+          "following_count": 1444,
+          "like_count": 70934,
+          "listed_count": 0,
+          "media_count": 131,
+          "tweet_count": 4872
+        },
+        "url": "",
+        "username": "bing2000100830",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-12-30T21:25:46.000Z",
+        "description": "HUMANITY IS OVERRATED",
+        "id": "1741208947397115904",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "1990635113663562011",
+        "name": "7",
+        "pinned_tweet_id": "1986208629415084284",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1981799401413554177/ZndkgNjz_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3841,
+          "following_count": 3695,
+          "like_count": 101830,
+          "listed_count": 21,
+          "media_count": 6786,
+          "tweet_count": 29334
+        },
+        "url": "",
+        "username": "7amegachi7",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

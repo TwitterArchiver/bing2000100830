@@ -1,0 +1,351 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2124798950926610432"
+      ],
+      "media_source_tweet_id": [
+        "2124798985370325111"
+      ]
+    },
+    "author_id": "1243590342911410176",
+    "conversation_id": "2124846510475293116",
+    "created_at": "2026-11-23T12:44:20.000Z",
+    "display_text_range": [
+      0,
+      91
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-23T13:44:20.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124846510475293116"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 39,
+          "start": 19,
+          "tag": "NEEDY_GIRL_OVERDOSE"
+        },
+        {
+          "end": 56,
+          "start": 40,
+          "tag": "michicagokubara"
+        },
+        {
+          "end": 67,
+          "start": 57,
+          "tag": "NEEDY_pic"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1646428506577063937",
+          "start": 3,
+          "username": "pikkocola"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/IRRihnB2by",
+          "end": 91,
+          "expanded_url": "https://x.com/pikkocola/status/2124798985370325111/video/1",
+          "media_key": "13_2124798950926610432",
+          "start": 68,
+          "url": "https://t.co/IRRihnB2by"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124846510475293116",
+    "lang": "qme",
+    "media_metadata": [
+      {
+        "media_key": "13_2124798950926610432"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 45
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124798985370325111",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @pikkocola: 🥀 \n\n#NEEDY_GIRL_OVERDOSE #michicagokubara #NEEDY_pic https://t.co/IRRihnB2by"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 21786,
+        "height": 1024,
+        "media_key": "13_2124798950926610432",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2124798950926610432/img/RVo_RYWrX2qnRrRI.jpg",
+        "public_metrics": {
+          "view_count": 650
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2124798950926610432/vid/avc1/320x568/0n8Pc-2zpx7dCJbg.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2124798950926610432/vid/avc1/480x852/N_n7JxWSctQ5-C_B.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2124798950926610432/vid/avc1/576x1024/7aeUtC7MR2_5Cj-A.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2124798950926610432/pl/mXX169UdIkCVCvpV.m3u8?v=69e"
+          }
+        ],
+        "width": 576
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2124798950926610432"
+          ],
+          "media_source_tweet_id": [
+            "2124798985370325111"
+          ]
+        },
+        "author_id": "1243590342911410176",
+        "conversation_id": "2124846510475293116",
+        "created_at": "2026-11-23T12:44:20.000Z",
+        "display_text_range": [
+          0,
+          91
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-23T13:44:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124846510475293116"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 39,
+              "start": 19,
+              "tag": "NEEDY_GIRL_OVERDOSE"
+            },
+            {
+              "end": 56,
+              "start": 40,
+              "tag": "michicagokubara"
+            },
+            {
+              "end": 67,
+              "start": 57,
+              "tag": "NEEDY_pic"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1646428506577063937",
+              "start": 3,
+              "username": "pikkocola"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/IRRihnB2by",
+              "end": 91,
+              "expanded_url": "https://x.com/pikkocola/status/2124798985370325111/video/1",
+              "media_key": "13_2124798950926610432",
+              "start": 68,
+              "url": "https://t.co/IRRihnB2by"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124846510475293116",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "13_2124798950926610432"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 45
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124798985370325111",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @pikkocola: 🥀 \n\n#NEEDY_GIRL_OVERDOSE #michicagokubara #NEEDY_pic https://t.co/IRRihnB2by"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2124798950926610432"
+          ]
+        },
+        "author_id": "1646428506577063937",
+        "conversation_id": "2124798985370325111",
+        "created_at": "2026-11-23T09:35:29.000Z",
+        "display_text_range": [
+          0,
+          52
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-23T10:35:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124798985370325111"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 24,
+              "start": 4,
+              "tag": "NEEDY_GIRL_OVERDOSE"
+            },
+            {
+              "end": 41,
+              "start": 25,
+              "tag": "michicagokubara"
+            },
+            {
+              "end": 52,
+              "start": 42,
+              "tag": "NEEDY_pic"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/IRRihnB2by",
+              "end": 76,
+              "expanded_url": "https://x.com/pikkocola/status/2124798985370325111/video/1",
+              "media_key": "13_2124798950926610432",
+              "start": 53,
+              "url": "https://t.co/IRRihnB2by"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124798985370325111",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "13_2124798950926610432"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 30,
+          "impression_count": 1585,
+          "like_count": 235,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 45
+        },
+        "reply_settings": "everyone",
+        "text": "🥀 \n\n#NEEDY_GIRL_OVERDOSE #michicagokubara #NEEDY_pic https://t.co/IRRihnB2by"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-03-27T17:27:10.000Z",
+        "description": "世界还有很多值得我们逃避的东西",
+        "id": "1243590342911410176",
+        "is_identity_verified": false,
+        "location": "加利福尼亚",
+        "most_recent_tweet_id": "2124846510475293116",
+        "name": "饼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1243590342911410176/1762679177",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043756949473497088/uBMN18oS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1060,
+          "following_count": 1501,
+          "like_count": 77077,
+          "listed_count": 1,
+          "media_count": 136,
+          "tweet_count": 5510
+        },
+        "url": "",
+        "username": "bing2000100830",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-04-13T08:22:08.000Z",
+        "description": "cos/地雷 | ID/EN 🐭",
+        "id": "1646428506577063937",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2124798985370325111",
+        "name": "Pikko! 🐭",
+        "pinned_tweet_id": "1955412308609695983",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1646428506577063937/1794046550",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1953350865416568832/h2cHe6vB_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 232,
+          "following_count": 171,
+          "like_count": 6316,
+          "listed_count": 1,
+          "media_count": 204,
+          "tweet_count": 2443
+        },
+        "url": "",
+        "username": "pikkocola",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

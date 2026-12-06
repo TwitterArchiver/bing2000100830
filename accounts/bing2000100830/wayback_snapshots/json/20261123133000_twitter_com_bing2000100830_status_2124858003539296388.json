@@ -1,0 +1,335 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1243590342911410176",
+    "conversation_id": "2124850155941986589",
+    "created_at": "2026-11-23T13:30:00.000Z",
+    "display_text_range": [
+      10,
+      13
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-23T14:30:00.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124858003539296388"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1643490407094030338",
+          "start": 0,
+          "username": "Usam8964"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124858003539296388",
+    "in_reply_to_user_id": "1643490407094030338",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124850155941986589",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Usam8964 是姐姐"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 4096,
+        "media_key": "3_2124850079005892609",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXz745AbYAE9Hb7.jpg",
+        "width": 1029
+      },
+      {
+        "height": 3482,
+        "media_key": "3_2124850103471181824",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXz76UJaEAAsEXC.jpg",
+        "width": 1080
+      },
+      {
+        "height": 360,
+        "media_key": "3_2124850132172849152",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXz77_EawAAHCb1.jpg",
+        "width": 300
+      },
+      {
+        "height": 1024,
+        "media_key": "3_2124850140586692608",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXz78eab0AAnr2T.jpg",
+        "width": 1024
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1243590342911410176",
+        "conversation_id": "2124850155941986589",
+        "created_at": "2026-11-23T13:30:00.000Z",
+        "display_text_range": [
+          10,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-23T14:30:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124858003539296388"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1643490407094030338",
+              "start": 0,
+              "username": "Usam8964"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124858003539296388",
+        "in_reply_to_user_id": "1643490407094030338",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124850155941986589",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Usam8964 是姐姐"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2124850079005892609",
+            "3_2124850103471181824",
+            "3_2124850132172849152",
+            "3_2124850140586692608"
+          ]
+        },
+        "author_id": "1643490407094030338",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2124850155941986589",
+        "created_at": "2026-11-23T12:58:49.000Z",
+        "display_text_range": [
+          0,
+          38
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-23T13:58:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124850155941986589"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/RcnLvup8kL",
+              "end": 62,
+              "expanded_url": "https://x.com/Usam8964/status/2124850155941986589/photo/1",
+              "media_key": "3_2124850079005892609",
+              "start": 39,
+              "url": "https://t.co/RcnLvup8kL"
+            },
+            {
+              "display_url": "pic.x.com/RcnLvup8kL",
+              "end": 62,
+              "expanded_url": "https://x.com/Usam8964/status/2124850155941986589/photo/2",
+              "media_key": "3_2124850103471181824",
+              "start": 39,
+              "url": "https://t.co/RcnLvup8kL"
+            },
+            {
+              "display_url": "pic.x.com/RcnLvup8kL",
+              "end": 62,
+              "expanded_url": "https://x.com/Usam8964/status/2124850155941986589/photo/3",
+              "media_key": "3_2124850132172849152",
+              "start": 39,
+              "url": "https://t.co/RcnLvup8kL"
+            },
+            {
+              "display_url": "pic.x.com/RcnLvup8kL",
+              "end": 62,
+              "expanded_url": "https://x.com/Usam8964/status/2124850155941986589/photo/4",
+              "media_key": "3_2124850140586692608",
+              "start": 39,
+              "url": "https://t.co/RcnLvup8kL"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124850155941986589",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2124850079005892609"
+          },
+          {
+            "media_key": "3_2124850103471181824"
+          },
+          {
+            "media_key": "3_2124850132172849152"
+          },
+          {
+            "media_key": "3_2124850140586692608"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 87,
+          "like_count": 9,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "隔壁家阿姨一整天窝在房间里不吃饭看着地图做了十九个成就一直傻乐好孩子不要学他 https://t.co/RcnLvup8kL"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-03-27T17:27:10.000Z",
+        "description": "世界还有很多值得我们逃避的东西",
+        "id": "1243590342911410176",
+        "is_identity_verified": false,
+        "location": "加利福尼亚",
+        "most_recent_tweet_id": "2124858003539296388",
+        "name": "饼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1243590342911410176/1762679177",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043756949473497088/uBMN18oS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1060,
+          "following_count": 1502,
+          "like_count": 77141,
+          "listed_count": 1,
+          "media_count": 136,
+          "tweet_count": 5512
+        },
+        "url": "",
+        "username": "bing2000100830",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-04-05T05:47:19.000Z",
+        "description": "Paradoxのゲームで戦略を練る日々。特にヨーロッパの文化史探求が好きです。\n\n興味分野：数学、外国文学（INFP）📚\n\n好きなもの：東方、アズールレーン、松坂さんと塩ちゃん。\n\n 持病（双極性障害など）\n🩷：@SayoriCat8964\n💝：@yuki40582 \n\nℵ₀n-β1naria",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 120,
+                "start": 106,
+                "username": "SayoriCat8964"
+              },
+              {
+                "end": 133,
+                "start": 123,
+                "username": "yuki40582"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "tellonym.me/kanrin.honest/…",
+                "end": 23,
+                "expanded_url": "https://tellonym.me/kanrin.honest/anythingu",
+                "start": 0,
+                "url": "https://t.co/Jb5HpWRzrC"
+              }
+            ]
+          }
+        },
+        "id": "1643490407094030338",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2124850155941986589",
+        "name": "イレンナ",
+        "pinned_tweet_id": "2099023148536742310",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1643490407094030338/1770249101",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2018810990268436480/IVOmWUUv_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4278,
+          "following_count": 1401,
+          "like_count": 104356,
+          "listed_count": 8,
+          "media_count": 697,
+          "tweet_count": 9157
+        },
+        "url": "https://t.co/Jb5HpWRzrC",
+        "username": "Usam8964",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

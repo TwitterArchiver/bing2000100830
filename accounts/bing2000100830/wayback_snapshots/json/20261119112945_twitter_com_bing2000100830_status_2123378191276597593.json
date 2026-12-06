@@ -1,0 +1,323 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2123102975392444417"
+      ],
+      "media_source_tweet_id": [
+        "2123103008259239995"
+      ]
+    },
+    "author_id": "1243590342911410176",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+          "id": "1557696888568045569",
+          "name": "Food & Beverage Business"
+        }
+      }
+    ],
+    "conversation_id": "2123378191276597593",
+    "created_at": "2026-11-19T11:29:45.000Z",
+    "display_text_range": [
+      0,
+      76
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-19T12:29:45.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123378191276597593"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1526517560098930691",
+          "start": 3,
+          "username": "kebabtetas"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/OOqK5HH4gg",
+          "end": 76,
+          "expanded_url": "https://x.com/kebabtetas/status/2123103008259239995/video/1",
+          "media_key": "13_2123102975392444417",
+          "start": 53,
+          "url": "https://t.co/OOqK5HH4gg"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123378191276597593",
+    "lang": "es",
+    "media_metadata": [
+      {
+        "media_key": "13_2123102975392444417"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 5672
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123103008259239995",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @kebabtetas: cuando sueñas algo y termina pasando https://t.co/OOqK5HH4gg"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 9752,
+        "height": 360,
+        "media_key": "13_2123102975392444417",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2123102975392444417/img/RlcE-MdoNdNjl6iw.jpg",
+        "public_metrics": {
+          "view_count": 84049
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 288000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2123102975392444417/vid/avc1/478x270/BzdcIcZkTTXr_C_M.mp4?tag=14"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2123102975392444417/vid/avc1/638x360/rKXFXZpAbaYmHNBS.mp4?tag=14"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2123102975392444417/pl/iVtBJtLRIrVRpBG2.m3u8?tag=14"
+          }
+        ],
+        "width": 638
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2123102975392444417"
+          ],
+          "media_source_tweet_id": [
+            "2123103008259239995"
+          ]
+        },
+        "author_id": "1243590342911410176",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2123378191276597593",
+        "created_at": "2026-11-19T11:29:45.000Z",
+        "display_text_range": [
+          0,
+          76
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T12:29:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123378191276597593"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1526517560098930691",
+              "start": 3,
+              "username": "kebabtetas"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/OOqK5HH4gg",
+              "end": 76,
+              "expanded_url": "https://x.com/kebabtetas/status/2123103008259239995/video/1",
+              "media_key": "13_2123102975392444417",
+              "start": 53,
+              "url": "https://t.co/OOqK5HH4gg"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123378191276597593",
+        "lang": "es",
+        "media_metadata": [
+          {
+            "media_key": "13_2123102975392444417"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 5672
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123103008259239995",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @kebabtetas: cuando sueñas algo y termina pasando https://t.co/OOqK5HH4gg"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2123102975392444417"
+          ]
+        },
+        "author_id": "1526517560098930691",
+        "conversation_id": "2123103008259239995",
+        "created_at": "2026-11-18T17:16:17.000Z",
+        "display_text_range": [
+          0,
+          36
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T18:16:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123103008259239995"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/OOqK5HH4gg",
+              "end": 60,
+              "expanded_url": "https://x.com/kebabtetas/status/2123103008259239995/video/1",
+              "media_key": "13_2123102975392444417",
+              "start": 37,
+              "url": "https://t.co/OOqK5HH4gg"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123103008259239995",
+        "lang": "es",
+        "media_metadata": [
+          {
+            "media_key": "13_2123102975392444417"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1001,
+          "impression_count": 206551,
+          "like_count": 21802,
+          "quote_count": 170,
+          "reply_count": 37,
+          "retweet_count": 5672
+        },
+        "reply_settings": "everyone",
+        "text": "cuando sueñas algo y termina pasando https://t.co/OOqK5HH4gg"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-03-27T17:27:10.000Z",
+        "description": "世界还有很多值得我们逃避的东西。",
+        "id": "1243590342911410176",
+        "is_identity_verified": false,
+        "location": "可以躲起来的软软的地方",
+        "most_recent_tweet_id": "2123378191276597593",
+        "name": "饼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1243590342911410176/1762679177",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043756949473497088/uBMN18oS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1050,
+          "following_count": 1484,
+          "like_count": 75756,
+          "listed_count": 1,
+          "media_count": 134,
+          "tweet_count": 5384
+        },
+        "url": "",
+        "username": "bing2000100830",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-05-17T10:59:01.000Z",
+        "description": "subo memes y eso",
+        "id": "1526517560098930691",
+        "is_identity_verified": false,
+        "location": "she/her",
+        "most_recent_tweet_id": "2123326278237565063",
+        "name": "anna",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1526517560098930691/1794418980",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2120904810534756354/ebQuc9cc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 25140,
+          "following_count": 17358,
+          "like_count": 652,
+          "listed_count": 19,
+          "media_count": 124,
+          "tweet_count": 9665
+        },
+        "url": "",
+        "username": "kebabtetas",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

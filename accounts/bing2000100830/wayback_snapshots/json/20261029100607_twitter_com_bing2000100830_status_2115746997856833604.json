@@ -1,0 +1,201 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1243590342911410176",
+    "conversation_id": "2115746997856833604",
+    "created_at": "2026-10-29T10:06:07.000Z",
+    "display_text_range": [
+      0,
+      40
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-29T11:06:07.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2115746997856833604"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1977419314572738560",
+          "start": 3,
+          "username": "k3u9o"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115746997856833604",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 25
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115442601830793363",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @k3u9o: 一緒に死のうって言われたら一瞬で飛びついて心中する自信ある"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1243590342911410176",
+        "conversation_id": "2115746997856833604",
+        "created_at": "2026-10-29T10:06:07.000Z",
+        "display_text_range": [
+          0,
+          40
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-29T11:06:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115746997856833604"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1977419314572738560",
+              "start": 3,
+              "username": "k3u9o"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115746997856833604",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 25
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115442601830793363",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @k3u9o: 一緒に死のうって言われたら一瞬で飛びついて心中する自信ある"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1977419314572738560",
+        "conversation_id": "2115442601830793363",
+        "created_at": "2026-10-28T13:56:33.000Z",
+        "display_text_range": [
+          0,
+          29
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-28T14:56:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115442601830793363"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2115442601830793363",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 5,
+          "impression_count": 6190,
+          "like_count": 337,
+          "quote_count": 2,
+          "reply_count": 1,
+          "retweet_count": 25
+        },
+        "reply_settings": "everyone",
+        "text": "一緒に死のうって言われたら一瞬で飛びついて心中する自信ある"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-03-27T17:27:10.000Z",
+        "description": "世界还有很多值得我们逃避的东西。",
+        "id": "1243590342911410176",
+        "is_identity_verified": false,
+        "location": "可以躲起来的软软的地方",
+        "most_recent_tweet_id": "2115747006350336089",
+        "name": "饼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1243590342911410176/1762679177",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043756949473497088/uBMN18oS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1021,
+          "following_count": 1448,
+          "like_count": 71455,
+          "listed_count": 0,
+          "media_count": 131,
+          "tweet_count": 4917
+        },
+        "url": "",
+        "username": "bing2000100830",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-10-12T17:01:32.000Z",
+        "description": "08女",
+        "id": "1977419314572738560",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2115442601830793363",
+        "name": "ゆるり",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2085030843966468096/5y0Kwywb_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 46,
+          "following_count": 31,
+          "like_count": 1670,
+          "listed_count": 0,
+          "media_count": 0,
+          "tweet_count": 139
+        },
+        "url": "",
+        "username": "k3u9o",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

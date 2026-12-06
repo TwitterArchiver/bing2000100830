@@ -1,0 +1,202 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1243590342911410176",
+    "conversation_id": "2117612352036319376",
+    "created_at": "2026-11-03T13:38:22.000Z",
+    "display_text_range": [
+      0,
+      34
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-03T14:38:22.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2117612352036319376"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1422439605547065346",
+          "start": 3,
+          "username": "Sdgp107"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117612352036319376",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 3
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117541908042096763",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Sdgp107: やっぱ首締められながらえっちするのきもちい"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1243590342911410176",
+        "conversation_id": "2117612352036319376",
+        "created_at": "2026-11-03T13:38:22.000Z",
+        "display_text_range": [
+          0,
+          34
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-03T14:38:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117612352036319376"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1422439605547065346",
+              "start": 3,
+              "username": "Sdgp107"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117612352036319376",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 3
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117541908042096763",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Sdgp107: やっぱ首締められながらえっちするのきもちい"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1422439605547065346",
+        "conversation_id": "2117541908042096763",
+        "created_at": "2026-11-03T08:58:27.000Z",
+        "display_text_range": [
+          0,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-03T09:58:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117541908042096763"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2117541908042096763",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3,
+          "impression_count": 4266,
+          "like_count": 177,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 3
+        },
+        "reply_settings": "everyone",
+        "text": "やっぱ首締められながらえっちするのきもちい"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-03-27T17:27:10.000Z",
+        "description": "世界还有很多值得我们逃避的东西。",
+        "id": "1243590342911410176",
+        "is_identity_verified": false,
+        "location": "可以躲起来的软软的地方",
+        "most_recent_tweet_id": "2117612352036319376",
+        "name": "饼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1243590342911410176/1762679177",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043756949473497088/uBMN18oS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1016,
+          "following_count": 1449,
+          "like_count": 72422,
+          "listed_count": 0,
+          "media_count": 131,
+          "tweet_count": 5035
+        },
+        "url": "",
+        "username": "bing2000100830",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-08-03T06:10:15.000Z",
+        "description": "ないしょ",
+        "id": "1422439605547065346",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2117551433289740692",
+        "name": "Y",
+        "pinned_tweet_id": "1769027346366169581",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1422439605547065346/1629988280",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103927785098215424/EUxb2G5P_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 174,
+          "following_count": 4,
+          "like_count": 468,
+          "listed_count": 7,
+          "media_count": 5,
+          "tweet_count": 519
+        },
+        "url": "",
+        "username": "Sdgp107",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

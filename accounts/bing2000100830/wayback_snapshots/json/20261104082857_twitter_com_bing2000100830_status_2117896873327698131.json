@@ -1,0 +1,424 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2117795417492484096"
+      ],
+      "media_source_tweet_id": [
+        "2117795420130709689"
+      ]
+    },
+    "author_id": "1243590342911410176",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Real world events. ",
+          "id": "29",
+          "name": "Events [Entity Service]"
+        },
+        "entity": {
+          "description": "2024 US Presidential Election",
+          "id": "1665772587467653121",
+          "name": "2024 US Presidential Election"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Politics",
+          "id": "847878884917886977",
+          "name": "Politics"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1291447199595782144",
+          "name": "United States politics"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "2024 US Presidential Election",
+          "id": "1665772587467653121",
+          "name": "2024 US Presidential Election"
+        }
+      }
+    ],
+    "conversation_id": "2117896873327698131",
+    "created_at": "2026-11-04T08:28:57.000Z",
+    "display_text_range": [
+      0,
+      51
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-04T09:28:57.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2117896873327698131"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1064938908235034624",
+          "start": 3,
+          "username": "LiscoSen"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/SpZ46ENkoa",
+          "end": 51,
+          "expanded_url": "https://x.com/LiscoSen/status/2117795420130709689/photo/1",
+          "media_key": "3_2117795417492484096",
+          "start": 28,
+          "url": "https://t.co/SpZ46ENkoa"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117896873327698131",
+    "lang": "en",
+    "media_metadata": [
+      {
+        "media_key": "3_2117795417492484096"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 645
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117795420130709689",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @LiscoSen: election 2026 https://t.co/SpZ46ENkoa"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 375,
+        "media_key": "3_2117795417492484096",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWPrti6W8AADm71.jpg",
+        "width": 800
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2117795417492484096"
+          ],
+          "media_source_tweet_id": [
+            "2117795420130709689"
+          ]
+        },
+        "author_id": "1243590342911410176",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "description": "2024 US Presidential Election",
+              "id": "1665772587467653121",
+              "name": "2024 US Presidential Election"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politics",
+              "id": "847878884917886977",
+              "name": "Politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1291447199595782144",
+              "name": "United States politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "2024 US Presidential Election",
+              "id": "1665772587467653121",
+              "name": "2024 US Presidential Election"
+            }
+          }
+        ],
+        "conversation_id": "2117896873327698131",
+        "created_at": "2026-11-04T08:28:57.000Z",
+        "display_text_range": [
+          0,
+          51
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T09:28:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117896873327698131"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1064938908235034624",
+              "start": 3,
+              "username": "LiscoSen"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/SpZ46ENkoa",
+              "end": 51,
+              "expanded_url": "https://x.com/LiscoSen/status/2117795420130709689/photo/1",
+              "media_key": "3_2117795417492484096",
+              "start": 28,
+              "url": "https://t.co/SpZ46ENkoa"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117896873327698131",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2117795417492484096"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 645
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117795420130709689",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @LiscoSen: election 2026 https://t.co/SpZ46ENkoa"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2117795417492484096"
+          ]
+        },
+        "author_id": "1064938908235034624",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "description": "2024 US Presidential Election",
+              "id": "1665772587467653121",
+              "name": "2024 US Presidential Election"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politics",
+              "id": "847878884917886977",
+              "name": "Politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1291447199595782144",
+              "name": "United States politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "2024 US Presidential Election",
+              "id": "1665772587467653121",
+              "name": "2024 US Presidential Election"
+            }
+          }
+        ],
+        "conversation_id": "2117795420130709689",
+        "created_at": "2026-11-04T01:45:49.000Z",
+        "display_text_range": [
+          0,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T02:45:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117795420130709689"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/SpZ46ENkoa",
+              "end": 37,
+              "expanded_url": "https://x.com/LiscoSen/status/2117795420130709689/photo/1",
+              "media_key": "3_2117795417492484096",
+              "start": 14,
+              "url": "https://t.co/SpZ46ENkoa"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117795420130709689",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2117795417492484096"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 71,
+          "impression_count": 20699,
+          "like_count": 3856,
+          "quote_count": 1,
+          "reply_count": 3,
+          "retweet_count": 645
+        },
+        "reply_settings": "everyone",
+        "text": "election 2026 https://t.co/SpZ46ENkoa"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-03-27T17:27:10.000Z",
+        "description": "世界还有很多值得我们逃避的东西。",
+        "id": "1243590342911410176",
+        "is_identity_verified": false,
+        "location": "可以躲起来的软软的地方",
+        "most_recent_tweet_id": "2117896873327698131",
+        "name": "饼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1243590342911410176/1762679177",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043756949473497088/uBMN18oS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1016,
+          "following_count": 1446,
+          "like_count": 72577,
+          "listed_count": 0,
+          "media_count": 131,
+          "tweet_count": 5064
+        },
+        "url": "",
+        "username": "bing2000100830",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2018-11-20T17:49:56.000Z",
+        "description": "「For just this moment lost in time, I am finally me. 」 Lead Software Engineer, working in Solar Energy. Married. 🇺🇸/🇯🇵/Bi 🏳️‍🌈/Any Pronouns",
+        "id": "1064938908235034624",
+        "is_identity_verified": false,
+        "location": "Dublin, OH",
+        "most_recent_tweet_id": "2117886238396965227",
+        "name": "sen 💜",
+        "pinned_tweet_id": "1383634612685991945",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1064938908235034624/1728963882",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1991205887604559872/97PZUpZv_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 241,
+          "following_count": 446,
+          "like_count": 58594,
+          "listed_count": 8,
+          "media_count": 3086,
+          "tweet_count": 18808
+        },
+        "url": "",
+        "username": "LiscoSen",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

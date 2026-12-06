@@ -1,0 +1,233 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1243590342911410176",
+    "conversation_id": "2125223314461475149",
+    "created_at": "2026-11-24T13:56:42.000Z",
+    "display_text_range": [
+      11,
+      12
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-24T14:56:42.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125227109866234145"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "2124961428205674496",
+          "start": 0,
+          "username": "Siori_403"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125227109866234145",
+    "in_reply_to_user_id": "2124961428205674496",
+    "lang": "qme",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125223314461475149",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Siori_403 😢"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1196,
+        "media_key": "3_2125223290470100992",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX5PUqDbcAALXaN.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1243590342911410176",
+        "conversation_id": "2125223314461475149",
+        "created_at": "2026-11-24T13:56:42.000Z",
+        "display_text_range": [
+          11,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T14:56:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125227109866234145"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "2124961428205674496",
+              "start": 0,
+              "username": "Siori_403"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125227109866234145",
+        "in_reply_to_user_id": "2124961428205674496",
+        "lang": "qme",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125223314461475149",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Siori_403 😢"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125223290470100992"
+          ]
+        },
+        "author_id": "2124961428205674496",
+        "conversation_id": "2125223314461475149",
+        "created_at": "2026-11-24T13:41:37.000Z",
+        "display_text_range": [
+          0,
+          2
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T14:41:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125223314461475149"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/tWcFGroGHb",
+              "end": 26,
+              "expanded_url": "https://x.com/Siori_403/status/2125223314461475149/photo/1",
+              "media_key": "3_2125223290470100992",
+              "start": 3,
+              "url": "https://t.co/tWcFGroGHb"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125223314461475149",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2125223290470100992"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 113,
+          "like_count": 5,
+          "quote_count": 1,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "再见 https://t.co/tWcFGroGHb"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-03-27T17:27:10.000Z",
+        "description": "世界还有很多值得我们逃避的东西",
+        "id": "1243590342911410176",
+        "is_identity_verified": false,
+        "location": "加利福尼亚",
+        "most_recent_tweet_id": "2125227109866234145",
+        "name": "饼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1243590342911410176/1762679177",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043756949473497088/uBMN18oS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1064,
+          "following_count": 1505,
+          "like_count": 77561,
+          "listed_count": 2,
+          "media_count": 136,
+          "tweet_count": 5533
+        },
+        "url": "",
+        "username": "bing2000100830",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-11-23T20:22:10.000Z",
+        "description": "🚪35",
+        "id": "2124961428205674496",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2125223314461475149",
+        "name": "Siori",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2124961428205674496/1795465526",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2124962547652849664/s5qjxSO2_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 29,
+          "following_count": 10,
+          "like_count": 52,
+          "listed_count": 0,
+          "media_count": 8,
+          "tweet_count": 22
+        },
+        "url": "",
+        "username": "Siori_403",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

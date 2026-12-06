@@ -1,0 +1,286 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2117607863279669248"
+      ],
+      "media_source_tweet_id": [
+        "2117607872041549897"
+      ]
+    },
+    "author_id": "1243590342911410176",
+    "conversation_id": "2117899339100262900",
+    "created_at": "2026-11-04T08:38:45.000Z",
+    "display_text_range": [
+      0,
+      36
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-04T09:38:45.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2117899339100262900"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1865616078367608832",
+          "start": 3,
+          "username": "O_shiO8"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/rhvQpfmwYx",
+          "end": 36,
+          "expanded_url": "https://x.com/O_shiO8/status/2117607872041549897/photo/1",
+          "media_key": "3_2117607863279669248",
+          "start": 13,
+          "url": "https://t.co/rhvQpfmwYx"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117899339100262900",
+    "lang": "zxx",
+    "media_metadata": [
+      {
+        "media_key": "3_2117607863279669248"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 12
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117607872041549897",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @O_shiO8: https://t.co/rhvQpfmwYx"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2117607863279669248",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWNBIdBb0AAwT5l.jpg",
+        "width": 1636
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2117607863279669248"
+          ],
+          "media_source_tweet_id": [
+            "2117607872041549897"
+          ]
+        },
+        "author_id": "1243590342911410176",
+        "conversation_id": "2117899339100262900",
+        "created_at": "2026-11-04T08:38:45.000Z",
+        "display_text_range": [
+          0,
+          36
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T09:38:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117899339100262900"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1865616078367608832",
+              "start": 3,
+              "username": "O_shiO8"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/rhvQpfmwYx",
+              "end": 36,
+              "expanded_url": "https://x.com/O_shiO8/status/2117607872041549897/photo/1",
+              "media_key": "3_2117607863279669248",
+              "start": 13,
+              "url": "https://t.co/rhvQpfmwYx"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117899339100262900",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2117607863279669248"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 12
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117607872041549897",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @O_shiO8: https://t.co/rhvQpfmwYx"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2117607863279669248"
+          ]
+        },
+        "author_id": "1865616078367608832",
+        "conversation_id": "2117607872041549897",
+        "created_at": "2026-11-03T13:20:34.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-03T14:20:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117607872041549897"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/rhvQpfmwYx",
+              "end": 23,
+              "expanded_url": "https://x.com/O_shiO8/status/2117607872041549897/photo/1",
+              "media_key": "3_2117607863279669248",
+              "start": 0,
+              "url": "https://t.co/rhvQpfmwYx"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117607872041549897",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2117607863279669248"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 5,
+          "impression_count": 831,
+          "like_count": 115,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 12
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/rhvQpfmwYx"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-03-27T17:27:10.000Z",
+        "description": "世界还有很多值得我们逃避的东西。",
+        "id": "1243590342911410176",
+        "is_identity_verified": false,
+        "location": "可以躲起来的软软的地方",
+        "most_recent_tweet_id": "2117899339100262900",
+        "name": "饼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1243590342911410176/1762679177",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043756949473497088/uBMN18oS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1016,
+          "following_count": 1446,
+          "like_count": 72606,
+          "listed_count": 0,
+          "media_count": 131,
+          "tweet_count": 5069
+        },
+        "url": "",
+        "username": "bing2000100830",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-12-08T04:36:28.000Z",
+        "description": "@nakataa_7のさぶです",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 10,
+                "start": 0,
+                "username": "nakataa_7"
+              }
+            ]
+          }
+        },
+        "id": "1865616078367608832",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2117607872041549897",
+        "name": "のしお",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1865616078367608832/1792314396",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2083117212995592192/vSaxRH5D_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 163,
+          "following_count": 36,
+          "like_count": 186,
+          "listed_count": 2,
+          "media_count": 76,
+          "tweet_count": 175
+        },
+        "url": "",
+        "username": "O_shiO8",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

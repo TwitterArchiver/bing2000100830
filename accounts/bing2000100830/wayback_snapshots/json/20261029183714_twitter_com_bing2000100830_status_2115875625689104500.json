@@ -1,0 +1,278 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1243590342911410176",
+    "conversation_id": "2115875625689104500",
+    "created_at": "2026-10-29T18:37:14.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-29T19:37:14.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2115875625689104500"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 61,
+          "start": 57,
+          "tag": "AO3"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 14,
+          "id": "90173824",
+          "start": 3,
+          "username": "AO3_Status"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115875625689104500",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 6884
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115864946093305955",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @AO3_Status: We estimate that service restoration for #AO3 will take around 2 weeks but it could be up to 4 weeks. We are hopeful that w…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1243590342911410176",
+        "conversation_id": "2115875625689104500",
+        "created_at": "2026-10-29T18:37:14.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-29T19:37:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115875625689104500"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 61,
+              "start": 57,
+              "tag": "AO3"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 14,
+              "id": "90173824",
+              "start": 3,
+              "username": "AO3_Status"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115875625689104500",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 6884
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115864946093305955",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @AO3_Status: We estimate that service restoration for #AO3 will take around 2 weeks but it could be up to 4 weeks. We are hopeful that w…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "90173824",
+        "conversation_id": "2115864946093305955",
+        "created_at": "2026-10-29T17:54:48.000Z",
+        "display_text_range": [
+          0,
+          253
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-29T18:54:48.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115864946093305955"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 45,
+              "start": 41,
+              "tag": "AO3"
+            }
+          ],
+          "urls": [
+            {
+              "description": "Welcome to Organization for Transformative Works's home for real-time and historical data on system performance.",
+              "display_url": "otwstatus.org",
+              "end": 253,
+              "expanded_url": "https://www.otwstatus.org/",
+              "start": 230,
+              "status": 200,
+              "title": "Organization for Transformative Works Status",
+              "unwound_url": "https://www.otwstatus.org/",
+              "url": "https://t.co/YAyyoTDOpE"
+            },
+            {
+              "display_url": "x.com/AO3_Status/sta…",
+              "end": 277,
+              "expanded_url": "https://twitter.com/AO3_Status/status/2115732313669787753",
+              "start": 254,
+              "url": "https://t.co/PUWaHF9M8L"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115864946093305955",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 7354,
+          "impression_count": 2295242,
+          "like_count": 55996,
+          "quote_count": 40439,
+          "reply_count": 4397,
+          "retweet_count": 6956
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115732313669787753",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "We estimate that service restoration for #AO3 will take around 2 weeks but it could be up to 4 weeks. We are hopeful that we will be able to bring the site back up in a degraded state sooner. Refer to our status page for updates: https://t.co/YAyyoTDOpE https://t.co/PUWaHF9M8L"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-03-27T17:27:10.000Z",
+        "description": "世界还有很多值得我们逃避的东西。",
+        "id": "1243590342911410176",
+        "is_identity_verified": false,
+        "location": "可以躲起来的软软的地方",
+        "most_recent_tweet_id": "2115875625689104500",
+        "name": "饼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1243590342911410176/1762679177",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043756949473497088/uBMN18oS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1020,
+          "following_count": 1447,
+          "like_count": 71476,
+          "listed_count": 0,
+          "media_count": 131,
+          "tweet_count": 4920
+        },
+        "url": "",
+        "username": "bing2000100830",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2009-11-15T14:42:37.000Z",
+        "description": "Site status updates for the Archive of Our Own (@AO3org), a Hugo Award-winning project of the Organization for Transformative Works (@OTW_News)",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 55,
+                "start": 48,
+                "username": "AO3org"
+              },
+              {
+                "end": 142,
+                "start": 133,
+                "username": "OTW_News"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "archiveofourown.org",
+                "end": 23,
+                "expanded_url": "https://archiveofourown.org/",
+                "start": 0,
+                "url": "https://t.co/VUflQl4Wjo"
+              }
+            ]
+          }
+        },
+        "id": "90173824",
+        "is_identity_verified": false,
+        "location": "Worldwide",
+        "most_recent_tweet_id": "2115864946093305955",
+        "name": "AO3 Status",
+        "pinned_tweet_id": "583365562434195456",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/958203064/AO3logo3-02_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1077628,
+          "following_count": 9,
+          "like_count": 67,
+          "listed_count": 569,
+          "media_count": 21,
+          "tweet_count": 3976
+        },
+        "url": "https://t.co/VUflQl4Wjo",
+        "username": "AO3_Status",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

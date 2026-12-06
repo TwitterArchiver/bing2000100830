@@ -1,0 +1,411 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2125942681956454400"
+      ],
+      "media_source_tweet_id": [
+        "2125957748709859432"
+      ]
+    },
+    "author_id": "1243590342911410176",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2126038960606736827",
+    "created_at": "2026-11-26T19:42:42.000Z",
+    "display_text_range": [
+      0,
+      110
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-26T20:42:42.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126038960606736827"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 29,
+          "start": 21,
+          "tag": "slittwt"
+        },
+        {
+          "end": 34,
+          "start": 30,
+          "tag": "sfx"
+        },
+        {
+          "end": 44,
+          "start": 35,
+          "tag": "shedrtwt"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 19,
+          "id": "2117475234228084736",
+          "start": 3,
+          "username": "Ih4t3_mys3lf_xx"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/fB33ZUdRY7",
+          "end": 110,
+          "expanded_url": "https://x.com/Ih4t3_mys3lf_xx/status/2125957748709859432/video/1",
+          "media_key": "13_2125942681956454400",
+          "start": 87,
+          "url": "https://t.co/fB33ZUdRY7"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126038960606736827",
+    "lang": "en",
+    "media_metadata": [
+      {
+        "media_key": "13_2125942681956454400"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 53
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125957748709859432",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Ih4t3_mys3lf_xx: #slittwt #sfx #shedrtwt \nrepost... :&lt; this is just a red slime https://t.co/fB33ZUdRY7"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 13733,
+        "height": 1280,
+        "media_key": "13_2125942681956454400",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2125942681956454400/img/H9tSPd69LwGcGDnz.jpg",
+        "public_metrics": {
+          "view_count": 1008
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2125942681956454400/vid/avc1/320x568/4489KNjiTCZ0X_NY.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2125942681956454400/vid/avc1/480x852/7RWdYwdl_uxDOXo9.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2125942681956454400/vid/avc1/720x1280/R9XCkCDWAR5lw7NZ.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2125942681956454400/pl/HLsFJs0ReDBeJKsx.m3u8?v=cfc"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2125942681956454400"
+          ],
+          "media_source_tweet_id": [
+            "2125957748709859432"
+          ]
+        },
+        "author_id": "1243590342911410176",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2126038960606736827",
+        "created_at": "2026-11-26T19:42:42.000Z",
+        "display_text_range": [
+          0,
+          110
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T20:42:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126038960606736827"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 29,
+              "start": 21,
+              "tag": "slittwt"
+            },
+            {
+              "end": 34,
+              "start": 30,
+              "tag": "sfx"
+            },
+            {
+              "end": 44,
+              "start": 35,
+              "tag": "shedrtwt"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 19,
+              "id": "2117475234228084736",
+              "start": 3,
+              "username": "Ih4t3_mys3lf_xx"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/fB33ZUdRY7",
+              "end": 110,
+              "expanded_url": "https://x.com/Ih4t3_mys3lf_xx/status/2125957748709859432/video/1",
+              "media_key": "13_2125942681956454400",
+              "start": 87,
+              "url": "https://t.co/fB33ZUdRY7"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126038960606736827",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "13_2125942681956454400"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 53
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125957748709859432",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Ih4t3_mys3lf_xx: #slittwt #sfx #shedrtwt \nrepost... :&lt; this is just a red slime https://t.co/fB33ZUdRY7"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2125942681956454400"
+          ]
+        },
+        "author_id": "2117475234228084736",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2125957748709859432",
+        "created_at": "2026-11-26T14:20:00.000Z",
+        "display_text_range": [
+          0,
+          65
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T15:20:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125957748709859432"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 8,
+              "start": 0,
+              "tag": "slittwt"
+            },
+            {
+              "end": 13,
+              "start": 9,
+              "tag": "sfx"
+            },
+            {
+              "end": 23,
+              "start": 14,
+              "tag": "shedrtwt"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/fB33ZUdRY7",
+              "end": 89,
+              "expanded_url": "https://x.com/Ih4t3_mys3lf_xx/status/2125957748709859432/video/1",
+              "media_key": "13_2125942681956454400",
+              "start": 66,
+              "url": "https://t.co/fB33ZUdRY7"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125957748709859432",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "13_2125942681956454400"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 29,
+          "impression_count": 2125,
+          "like_count": 319,
+          "quote_count": 0,
+          "reply_count": 4,
+          "retweet_count": 53
+        },
+        "reply_settings": "everyone",
+        "text": "#slittwt #sfx #shedrtwt \nrepost... :&lt; this is just a red slime https://t.co/fB33ZUdRY7"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-03-27T17:27:10.000Z",
+        "description": "世界还有很多值得我们逃避的东西",
+        "id": "1243590342911410176",
+        "is_identity_verified": false,
+        "location": "Northeast Asisa",
+        "most_recent_tweet_id": "2126038960606736827",
+        "name": "饼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1243590342911410176/1762679177",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043756949473497088/uBMN18oS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1077,
+          "following_count": 1532,
+          "like_count": 78707,
+          "listed_count": 2,
+          "media_count": 137,
+          "tweet_count": 5637
+        },
+        "url": "",
+        "username": "bing2000100830",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-11-03T04:39:34.000Z",
+        "description": "🇯🇵/17/#shedtwt account\n(I draw things from time to time)\nIm sorry if my tweet made you feel uncomfortable...my fav friend→@Apefp5s",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 14,
+                "start": 6,
+                "tag": "shedtwt"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 130,
+                "start": 122,
+                "username": "Apefp5s"
+              }
+            ]
+          }
+        },
+        "id": "2117475234228084736",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2126003005501972703",
+        "name": "Avery",
+        "pinned_tweet_id": "2124200857277489198",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2117475234228084736/1795171972",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2123731248602603520/36MXFkaJ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 95,
+          "following_count": 8,
+          "like_count": 637,
+          "listed_count": 0,
+          "media_count": 14,
+          "tweet_count": 170
+        },
+        "url": "",
+        "username": "Ih4t3_mys3lf_xx",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

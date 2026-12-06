@@ -1,0 +1,299 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2125903738347073536"
+      ],
+      "media_source_tweet_id": [
+        "2125903751450132554"
+      ]
+    },
+    "author_id": "1243590342911410176",
+    "conversation_id": "2126079056533950899",
+    "created_at": "2026-11-26T22:22:02.000Z",
+    "display_text_range": [
+      0,
+      50
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-26T23:22:02.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126079056533950899"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1934978221470277632",
+          "start": 3,
+          "username": "AnKoTwT"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/qh1nphhHUD",
+          "end": 50,
+          "expanded_url": "https://x.com/AnKoTwT/status/2125903751450132554/photo/1",
+          "media_key": "3_2125903738347073536",
+          "start": 27,
+          "url": "https://t.co/qh1nphhHUD"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126079056533950899",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2125903738347073536"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 23
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125903751450132554",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @AnKoTwT: 你这个仆人给我伺候好了呀。 https://t.co/qh1nphhHUD"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2125903738347073536",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYC6L77aMAAYUSl.jpg",
+        "width": 1536
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125903738347073536"
+          ],
+          "media_source_tweet_id": [
+            "2125903751450132554"
+          ]
+        },
+        "author_id": "1243590342911410176",
+        "conversation_id": "2126079056533950899",
+        "created_at": "2026-11-26T22:22:02.000Z",
+        "display_text_range": [
+          0,
+          50
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T23:22:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126079056533950899"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1934978221470277632",
+              "start": 3,
+              "username": "AnKoTwT"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/qh1nphhHUD",
+              "end": 50,
+              "expanded_url": "https://x.com/AnKoTwT/status/2125903751450132554/photo/1",
+              "media_key": "3_2125903738347073536",
+              "start": 27,
+              "url": "https://t.co/qh1nphhHUD"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126079056533950899",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2125903738347073536"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 23
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125903751450132554",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @AnKoTwT: 你这个仆人给我伺候好了呀。 https://t.co/qh1nphhHUD"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125903738347073536"
+          ]
+        },
+        "author_id": "1934978221470277632",
+        "conversation_id": "2125903751450132554",
+        "created_at": "2026-11-26T10:45:26.000Z",
+        "display_text_range": [
+          0,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T11:45:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125903751450132554"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/qh1nphhHUD",
+              "end": 37,
+              "expanded_url": "https://x.com/AnKoTwT/status/2125903751450132554/photo/1",
+              "media_key": "3_2125903738347073536",
+              "start": 14,
+              "url": "https://t.co/qh1nphhHUD"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125903751450132554",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2125903738347073536"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 64,
+          "impression_count": 6664,
+          "like_count": 669,
+          "quote_count": 0,
+          "reply_count": 5,
+          "retweet_count": 23
+        },
+        "reply_settings": "everyone",
+        "text": "你这个仆人给我伺候好了呀。 https://t.co/qh1nphhHUD"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-03-27T17:27:10.000Z",
+        "description": "世界还有很多值得我们逃避的东西",
+        "id": "1243590342911410176",
+        "is_identity_verified": false,
+        "location": "Northeast Asisa",
+        "most_recent_tweet_id": "2126079056533950899",
+        "name": "饼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1243590342911410176/1762679177",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043756949473497088/uBMN18oS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1078,
+          "following_count": 1532,
+          "like_count": 78805,
+          "listed_count": 2,
+          "media_count": 138,
+          "tweet_count": 5648
+        },
+        "url": "",
+        "username": "bing2000100830",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-06-17T14:16:13.000Z",
+        "description": "✞ 造物主@xx10Neko ✞ 🐈‍⬛ 购图在→微店:黑猫の甜品店 🐾 社恐游戏宅 🐾喜欢被喜欢 窝只想被宠爱喵^ω^",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 14,
+                "start": 5,
+                "username": "xx10Neko"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/ankoku1",
+                "end": 23,
+                "expanded_url": "https://ngl.link/ankoku1",
+                "start": 0,
+                "url": "https://t.co/aI0OTcm1s8"
+              }
+            ]
+          }
+        },
+        "id": "1934978221470277632",
+        "is_identity_verified": false,
+        "location": "扩列q188/v520",
+        "most_recent_tweet_id": "2125903751450132554",
+        "name": "お姫様",
+        "pinned_tweet_id": "2097909043880992869",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1934978221470277632/1757715445",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1987937391345364995/nE64tg6k_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7647,
+          "following_count": 194,
+          "like_count": 9661,
+          "listed_count": 25,
+          "media_count": 589,
+          "tweet_count": 3767
+        },
+        "url": "https://t.co/aI0OTcm1s8",
+        "username": "AnKoTwT",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

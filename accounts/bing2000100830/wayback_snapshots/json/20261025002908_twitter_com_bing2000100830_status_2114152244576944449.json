@@ -1,0 +1,450 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2114070578395037696"
+      ],
+      "media_source_tweet_id": [
+        "2114070584355147829"
+      ]
+    },
+    "author_id": "1243590342911410176",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Top level interests and hobbies groupings, like Food or Travel",
+          "id": "65",
+          "name": "Interests and Hobbies Vertical"
+        },
+        "entity": {
+          "id": "1280550787207147521",
+          "name": "Arts & culture"
+        }
+      },
+      {
+        "domain": {
+          "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+          "id": "66",
+          "name": "Interests and Hobbies Category"
+        },
+        "entity": {
+          "description": "Cosplay",
+          "id": "1047106191829028865",
+          "name": "Cosplay"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Cosplay",
+          "id": "1047106191829028865",
+          "name": "Cosplay"
+        }
+      }
+    ],
+    "conversation_id": "2114152244576944449",
+    "created_at": "2026-10-25T00:29:08.000Z",
+    "display_text_range": [
+      0,
+      95
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-25T01:29:08.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114152244576944449"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 54,
+          "start": 34,
+          "tag": "NEEDY_GIRL_OVERDOSE"
+        },
+        {
+          "end": 62,
+          "start": 55,
+          "tag": "nsotwt"
+        },
+        {
+          "end": 71,
+          "start": 63,
+          "tag": "cosplay"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1984309408541917186",
+          "start": 3,
+          "username": "bruilepsy"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/6OQX7yzkCd",
+          "end": 95,
+          "expanded_url": "https://x.com/bruilepsy/status/2114070584355147829/photo/1",
+          "media_key": "3_2114070578395037696",
+          "start": 72,
+          "url": "https://t.co/6OQX7yzkCd"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114152244576944449",
+    "lang": "en",
+    "media_metadata": [
+      {
+        "media_key": "3_2114070578395037696"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 9
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114070584355147829",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @bruilepsy: love forever ♡ ﹃ ♡ #NEEDY_GIRL_OVERDOSE #nsotwt #cosplay https://t.co/6OQX7yzkCd"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2114070578395037696",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVav_X9XQAA4M0P.jpg",
+        "width": 1776
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2114070578395037696"
+          ],
+          "media_source_tweet_id": [
+            "2114070584355147829"
+          ]
+        },
+        "author_id": "1243590342911410176",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "id": "1280550787207147521",
+              "name": "Arts & culture"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Cosplay",
+              "id": "1047106191829028865",
+              "name": "Cosplay"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Cosplay",
+              "id": "1047106191829028865",
+              "name": "Cosplay"
+            }
+          }
+        ],
+        "conversation_id": "2114152244576944449",
+        "created_at": "2026-10-25T00:29:08.000Z",
+        "display_text_range": [
+          0,
+          95
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-25T01:29:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114152244576944449"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 54,
+              "start": 34,
+              "tag": "NEEDY_GIRL_OVERDOSE"
+            },
+            {
+              "end": 62,
+              "start": 55,
+              "tag": "nsotwt"
+            },
+            {
+              "end": 71,
+              "start": 63,
+              "tag": "cosplay"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1984309408541917186",
+              "start": 3,
+              "username": "bruilepsy"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/6OQX7yzkCd",
+              "end": 95,
+              "expanded_url": "https://x.com/bruilepsy/status/2114070584355147829/photo/1",
+              "media_key": "3_2114070578395037696",
+              "start": 72,
+              "url": "https://t.co/6OQX7yzkCd"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114152244576944449",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2114070578395037696"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 9
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114070584355147829",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @bruilepsy: love forever ♡ ﹃ ♡ #NEEDY_GIRL_OVERDOSE #nsotwt #cosplay https://t.co/6OQX7yzkCd"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2114070578395037696"
+          ]
+        },
+        "author_id": "1984309408541917186",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "id": "1280550787207147521",
+              "name": "Arts & culture"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Cosplay",
+              "id": "1047106191829028865",
+              "name": "Cosplay"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Cosplay",
+              "id": "1047106191829028865",
+              "name": "Cosplay"
+            }
+          }
+        ],
+        "conversation_id": "2114070584355147829",
+        "created_at": "2026-10-24T19:04:39.000Z",
+        "display_text_range": [
+          0,
+          56
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-24T20:04:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114070584355147829"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 39,
+              "start": 19,
+              "tag": "NEEDY_GIRL_OVERDOSE"
+            },
+            {
+              "end": 47,
+              "start": 40,
+              "tag": "nsotwt"
+            },
+            {
+              "end": 56,
+              "start": 48,
+              "tag": "cosplay"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/6OQX7yzkCd",
+              "end": 80,
+              "expanded_url": "https://x.com/bruilepsy/status/2114070584355147829/photo/1",
+              "media_key": "3_2114070578395037696",
+              "start": 57,
+              "url": "https://t.co/6OQX7yzkCd"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114070584355147829",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2114070578395037696"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 4,
+          "impression_count": 525,
+          "like_count": 66,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 9
+        },
+        "reply_settings": "everyone",
+        "text": "love forever ♡ ﹃ ♡ #NEEDY_GIRL_OVERDOSE #nsotwt #cosplay https://t.co/6OQX7yzkCd"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-03-27T17:27:10.000Z",
+        "description": "世界还有很多值得我们逃避的东西。",
+        "id": "1243590342911410176",
+        "is_identity_verified": false,
+        "location": "可以躲起来的软软的地方",
+        "most_recent_tweet_id": "2114152244576944449",
+        "name": "饼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1243590342911410176/1762679177",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043756949473497088/uBMN18oS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1011,
+          "following_count": 1440,
+          "like_count": 70643,
+          "listed_count": 0,
+          "media_count": 130,
+          "tweet_count": 4832
+        },
+        "url": "",
+        "username": "bing2000100830",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-10-31T17:20:17.000Z",
+        "description": "delete twitter, reinstall, 3 days of doomscrolling, delete, reinstall, repeat every 2 months. cosplays and fashion??",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "throne.com/vruilepsi",
+                "end": 23,
+                "expanded_url": "https://throne.com/vruilepsi",
+                "start": 0,
+                "url": "https://t.co/tdEaZnABFa"
+              }
+            ]
+          }
+        },
+        "id": "1984309408541917186",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2114070584355147829",
+        "name": "brui ^—^",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1984309408541917186/1787944467",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2095491887616430082/GVketttR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 175,
+          "following_count": 13,
+          "like_count": 436,
+          "listed_count": 0,
+          "media_count": 22,
+          "tweet_count": 83
+        },
+        "url": "https://t.co/tdEaZnABFa",
+        "username": "bruilepsy",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,289 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2117115625227108352"
+      ],
+      "media_source_tweet_id": [
+        "2117115631749235002"
+      ]
+    },
+    "author_id": "1243590342911410176",
+    "conversation_id": "2117395110635913463",
+    "created_at": "2026-11-02T23:15:08.000Z",
+    "display_text_range": [
+      0,
+      41
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-03T00:15:08.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2117395110635913463"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1634903363169992705",
+          "start": 3,
+          "username": "bamboumystic"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/JzBgOxfFMM",
+          "end": 41,
+          "expanded_url": "https://x.com/bamboumystic/status/2117115631749235002/photo/1",
+          "media_key": "3_2117115625227108352",
+          "start": 18,
+          "url": "https://t.co/JzBgOxfFMM"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117395110635913463",
+    "lang": "zxx",
+    "media_metadata": [
+      {
+        "media_key": "3_2117115625227108352"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 203
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117115631749235002",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @bamboumystic: https://t.co/JzBgOxfFMM"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 601,
+        "media_key": "3_2117115625227108352",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWGBcbYXQAApQ7u.jpg",
+        "width": 542
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2117115625227108352"
+          ],
+          "media_source_tweet_id": [
+            "2117115631749235002"
+          ]
+        },
+        "author_id": "1243590342911410176",
+        "conversation_id": "2117395110635913463",
+        "created_at": "2026-11-02T23:15:08.000Z",
+        "display_text_range": [
+          0,
+          41
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-03T00:15:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117395110635913463"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1634903363169992705",
+              "start": 3,
+              "username": "bamboumystic"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/JzBgOxfFMM",
+              "end": 41,
+              "expanded_url": "https://x.com/bamboumystic/status/2117115631749235002/photo/1",
+              "media_key": "3_2117115625227108352",
+              "start": 18,
+              "url": "https://t.co/JzBgOxfFMM"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117395110635913463",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2117115625227108352"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 203
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117115631749235002",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @bamboumystic: https://t.co/JzBgOxfFMM"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2117115625227108352"
+          ]
+        },
+        "author_id": "1634903363169992705",
+        "conversation_id": "2117115631749235002",
+        "created_at": "2026-11-02T04:44:35.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-02T05:44:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117115631749235002"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/JzBgOxfFMM",
+              "end": 23,
+              "expanded_url": "https://x.com/bamboumystic/status/2117115631749235002/photo/1",
+              "media_key": "3_2117115625227108352",
+              "start": 0,
+              "url": "https://t.co/JzBgOxfFMM"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117115631749235002",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2117115625227108352"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 84,
+          "impression_count": 8646,
+          "like_count": 1187,
+          "quote_count": 1,
+          "reply_count": 2,
+          "retweet_count": 203
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/JzBgOxfFMM"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-03-27T17:27:10.000Z",
+        "description": "世界还有很多值得我们逃避的东西。",
+        "id": "1243590342911410176",
+        "is_identity_verified": false,
+        "location": "可以躲起来的软软的地方",
+        "most_recent_tweet_id": "2117395110635913463",
+        "name": "饼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1243590342911410176/1762679177",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043756949473497088/uBMN18oS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1014,
+          "following_count": 1446,
+          "like_count": 72296,
+          "listed_count": 0,
+          "media_count": 131,
+          "tweet_count": 5016
+        },
+        "url": "",
+        "username": "bing2000100830",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-03-12T13:05:43.000Z",
+        "description": "🦇💜🔞Déesse des ombres, gardienne des secrets, déesse des âmes oubliées 💜🦇🔞",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "twitch.tv/alex_chouchou",
+                "end": 23,
+                "expanded_url": "https://www.twitch.tv/alex_chouchou",
+                "start": 0,
+                "url": "https://t.co/PRXPKSOm9q"
+              }
+            ]
+          }
+        },
+        "id": "1634903363169992705",
+        "is_identity_verified": false,
+        "location": "France",
+        "most_recent_tweet_id": "2117364141627412726",
+        "name": "Alex_chouchou",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1634903363169992705/1792753289",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2110710311300775937/czEEc9rB_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 76,
+          "following_count": 261,
+          "like_count": 300,
+          "listed_count": 0,
+          "media_count": 84,
+          "tweet_count": 150
+        },
+        "url": "https://t.co/PRXPKSOm9q",
+        "username": "bamboumystic",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

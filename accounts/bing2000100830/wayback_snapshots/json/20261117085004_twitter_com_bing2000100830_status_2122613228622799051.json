@@ -1,0 +1,356 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2122136372714622976"
+      ],
+      "media_source_tweet_id": [
+        "2122136402955518459"
+      ]
+    },
+    "author_id": "1243590342911410176",
+    "conversation_id": "2122613228622799051",
+    "created_at": "2026-11-17T08:50:04.000Z",
+    "display_text_range": [
+      0,
+      42
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-17T09:50:04.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122613228622799051"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "1632013320851947521",
+          "start": 3,
+          "username": "marcusvinciuz"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/ZmapVFcmBO",
+          "end": 42,
+          "expanded_url": "https://x.com/hotcoregirl/status/2122136402955518459/video/1",
+          "media_key": "13_2122136372714622976",
+          "start": 19,
+          "url": "https://t.co/ZmapVFcmBO"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122613228622799051",
+    "lang": "zxx",
+    "media_metadata": [
+      {
+        "media_key": "13_2122136372714622976"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 401
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122321538666115307",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @marcusvinciuz: https://t.co/ZmapVFcmBO"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 15905,
+        "height": 854,
+        "media_key": "13_2122136372714622976",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2122136372714622976/img/3-xHkphk2n037jxW.jpg",
+        "public_metrics": {
+          "view_count": 127129
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2122136372714622976/vid/avc1/320x568/FmWCsySHFeHSWzxp.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2122136372714622976/vid/avc1/480x854/qtYS-og8HUbjwJ-7.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2122136372714622976/pl/VTFr0KNM9Gw5cnv7.m3u8?v=cfc"
+          }
+        ],
+        "width": 480
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2122136372714622976"
+          ],
+          "media_source_tweet_id": [
+            "2122136402955518459"
+          ]
+        },
+        "author_id": "1243590342911410176",
+        "conversation_id": "2122613228622799051",
+        "created_at": "2026-11-17T08:50:04.000Z",
+        "display_text_range": [
+          0,
+          42
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T09:50:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122613228622799051"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "1632013320851947521",
+              "start": 3,
+              "username": "marcusvinciuz"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/ZmapVFcmBO",
+              "end": 42,
+              "expanded_url": "https://x.com/hotcoregirl/status/2122136402955518459/video/1",
+              "media_key": "13_2122136372714622976",
+              "start": 19,
+              "url": "https://t.co/ZmapVFcmBO"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122613228622799051",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "13_2122136372714622976"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 401
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122321538666115307",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @marcusvinciuz: https://t.co/ZmapVFcmBO"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2122136372714622976"
+          ],
+          "media_source_tweet_id": [
+            "2122136402955518459"
+          ]
+        },
+        "author_id": "1632013320851947521",
+        "conversation_id": "2122321538666115307",
+        "created_at": "2026-11-16T13:31:00.000Z",
+        "display_text_range": [
+          0,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-16T14:31:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122321538666115307"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/ZmapVFcmBO",
+              "end": 23,
+              "expanded_url": "https://x.com/hotcoregirl/status/2122136402955518459/video/1",
+              "media_key": "13_2122136372714622976",
+              "start": 0,
+              "url": "https://t.co/ZmapVFcmBO"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122321538666115307",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "13_2122136372714622976"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 94,
+          "impression_count": 18538,
+          "like_count": 1734,
+          "quote_count": 20,
+          "reply_count": 5,
+          "retweet_count": 401
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/ZmapVFcmBO"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2122136372714622976"
+          ]
+        },
+        "author_id": "1743818594574553088",
+        "conversation_id": "2122136402955518459",
+        "created_at": "2026-11-16T01:15:20.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-16T02:15:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122136402955518459"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/did9uCLri4",
+              "end": 23,
+              "expanded_url": "https://x.com/hotcoregirl/status/2122136402955518459/video/1",
+              "media_key": "13_2122136372714622976",
+              "start": 0,
+              "url": "https://t.co/did9uCLri4"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122136402955518459",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "13_2122136372714622976"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1723,
+          "impression_count": 353819,
+          "like_count": 37604,
+          "quote_count": 340,
+          "reply_count": 113,
+          "retweet_count": 11664
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/did9uCLri4"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-03-27T17:27:10.000Z",
+        "description": "世界还有很多值得我们逃避的东西。",
+        "id": "1243590342911410176",
+        "is_identity_verified": false,
+        "location": "可以躲起来的软软的地方",
+        "most_recent_tweet_id": "2122613228622799051",
+        "name": "饼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1243590342911410176/1762679177",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043756949473497088/uBMN18oS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1043,
+          "following_count": 1479,
+          "like_count": 75350,
+          "listed_count": 1,
+          "media_count": 134,
+          "tweet_count": 5345
+        },
+        "url": "",
+        "username": "bing2000100830",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-03-04T13:41:22.000Z",
+        "description": "um pouco temperamental",
+        "id": "1632013320851947521",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2122493731374768443",
+        "name": "marcus ✰🐆",
+        "pinned_tweet_id": "1884316790798573930",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1632013320851947521/1786488091",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1972072265119346688/L2rmzUv1_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 34,
+          "following_count": 49,
+          "like_count": 42573,
+          "listed_count": 0,
+          "media_count": 3549,
+          "tweet_count": 14500
+        },
+        "url": "",
+        "username": "marcusvinciuz",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

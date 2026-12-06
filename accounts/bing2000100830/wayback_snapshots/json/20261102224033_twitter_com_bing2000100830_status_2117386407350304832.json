@@ -1,0 +1,311 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "16_2117331807028822016"
+      ],
+      "media_source_tweet_id": [
+        "2117331826725245226"
+      ]
+    },
+    "author_id": "1243590342911410176",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2117386407350304832",
+    "created_at": "2026-11-02T22:40:33.000Z",
+    "display_text_range": [
+      0,
+      97
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-02T23:40:33.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2117386407350304832"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 18,
+          "id": "2103725806421745664",
+          "start": 3,
+          "username": "Choomychanmn7g"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/yeKQiCUh2d",
+          "end": 97,
+          "expanded_url": "https://x.com/Choomychanmn7g/status/2117331826725245226/photo/1",
+          "media_key": "16_2117331807028822016",
+          "start": 74,
+          "url": "https://t.co/yeKQiCUh2d"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117386407350304832",
+    "lang": "es",
+    "media_metadata": [
+      {
+        "media_key": "16_2117331807028822016"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 3
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117331826725245226",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Choomychanmn7g: Ya me arrepentí de abrirme tanto lo voy a borrar todo https://t.co/yeKQiCUh2d"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 480,
+        "media_key": "16_2117331807028822016",
+        "preview_image_url": "https://pbs.twimg.com/tweet_video_thumb/HWJGD3WWwAA21oT.jpg",
+        "public_metrics": {},
+        "type": "animated_gif",
+        "variants": [
+          {
+            "bit_rate": 0,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/tweet_video/HWJGD3WWwAA21oT.mp4"
+          }
+        ],
+        "width": 480
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "16_2117331807028822016"
+          ],
+          "media_source_tweet_id": [
+            "2117331826725245226"
+          ]
+        },
+        "author_id": "1243590342911410176",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2117386407350304832",
+        "created_at": "2026-11-02T22:40:33.000Z",
+        "display_text_range": [
+          0,
+          97
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-02T23:40:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117386407350304832"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 18,
+              "id": "2103725806421745664",
+              "start": 3,
+              "username": "Choomychanmn7g"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/yeKQiCUh2d",
+              "end": 97,
+              "expanded_url": "https://x.com/Choomychanmn7g/status/2117331826725245226/photo/1",
+              "media_key": "16_2117331807028822016",
+              "start": 74,
+              "url": "https://t.co/yeKQiCUh2d"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117386407350304832",
+        "lang": "es",
+        "media_metadata": [
+          {
+            "media_key": "16_2117331807028822016"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 3
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117331826725245226",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Choomychanmn7g: Ya me arrepentí de abrirme tanto lo voy a borrar todo https://t.co/yeKQiCUh2d"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "16_2117331807028822016"
+          ]
+        },
+        "author_id": "2103725806421745664",
+        "conversation_id": "2117331826725245226",
+        "created_at": "2026-11-02T19:03:40.000Z",
+        "display_text_range": [
+          0,
+          53
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-02T20:03:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117331826725245226"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/yeKQiCUh2d",
+              "end": 77,
+              "expanded_url": "https://x.com/Choomychanmn7g/status/2117331826725245226/photo/1",
+              "media_key": "16_2117331807028822016",
+              "start": 54,
+              "url": "https://t.co/yeKQiCUh2d"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117331826725245226",
+        "lang": "es",
+        "media_metadata": [
+          {
+            "media_key": "16_2117331807028822016"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 402,
+          "like_count": 12,
+          "quote_count": 1,
+          "reply_count": 3,
+          "retweet_count": 3
+        },
+        "reply_settings": "everyone",
+        "text": "Ya me arrepentí de abrirme tanto lo voy a borrar todo https://t.co/yeKQiCUh2d"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-03-27T17:27:10.000Z",
+        "description": "世界还有很多值得我们逃避的东西。",
+        "id": "1243590342911410176",
+        "is_identity_verified": false,
+        "location": "可以躲起来的软软的地方",
+        "most_recent_tweet_id": "2117386414849769876",
+        "name": "饼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1243590342911410176/1762679177",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043756949473497088/uBMN18oS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1014,
+          "following_count": 1445,
+          "like_count": 72275,
+          "listed_count": 0,
+          "media_count": 131,
+          "tweet_count": 5005
+        },
+        "url": "",
+        "username": "bing2000100830",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-26T05:59:48.000Z",
+        "description": "She/Her MINOR\nDNI: Pdf, zoo, 25+ and nsfw\n#: vent/ sh\n Baby  Jirai kei",
+        "id": "2103725806421745664",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2117333758110245120",
+        "name": "˚₊‧꒰აAme-Chan໒꒱ ‧₊˚",
+        "pinned_tweet_id": "2113792126597427231",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2103725806421745664/1792800058",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117216075351740416/z0cEiwVV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 887,
+          "following_count": 322,
+          "like_count": 5013,
+          "listed_count": 3,
+          "media_count": 568,
+          "tweet_count": 1838
+        },
+        "url": "",
+        "username": "Choomychanmn7g",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

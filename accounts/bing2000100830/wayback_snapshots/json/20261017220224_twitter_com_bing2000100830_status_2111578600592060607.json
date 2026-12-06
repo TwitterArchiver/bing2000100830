@@ -1,0 +1,576 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2111412058067476480"
+      ],
+      "media_source_tweet_id": [
+        "2111412062198866240"
+      ]
+    },
+    "author_id": "1243590342911410176",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks",
+          "id": "67",
+          "name": "Interests and Hobbies"
+        },
+        "entity": {
+          "description": "Drawing and sketching",
+          "id": "847869251595542528",
+          "name": "Drawing & illustration"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Drawing and sketching",
+          "id": "847869251595542528",
+          "name": "Drawing & illustration"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Visual Arts",
+          "id": "1046577790353428480",
+          "name": "Visual arts"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1265660441822281728",
+          "name": "Art"
+        }
+      }
+    ],
+    "conversation_id": "2111578600592060607",
+    "created_at": "2026-10-17T22:02:24.000Z",
+    "display_text_range": [
+      0,
+      89
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-17T23:02:24.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111578600592060607"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 65,
+          "start": 46,
+          "tag": "NEEDYGIRLOVERNIGHT"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1790319108875227136",
+          "start": 3,
+          "username": "needygirl_o"
+        },
+        {
+          "end": 43,
+          "id": "1748784035600781312",
+          "start": 33,
+          "username": "uichimaho"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/KsGOBCZThB",
+          "end": 89,
+          "expanded_url": "https://x.com/needygirl_o/status/2111412062198866240/photo/1",
+          "media_key": "3_2111412058067476480",
+          "start": 66,
+          "url": "https://t.co/KsGOBCZThB"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111578600592060607",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2111412058067476480"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 611
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111412062198866240",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @needygirl_o: 🐈🫙\n\nイラスト：羽壱まほ先生（@uichimaho ）\n#NEEDYGIRLOVERNIGHT https://t.co/KsGOBCZThB"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 4093,
+        "media_key": "3_2111412058067476480",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU0-FH-WoAASkF2.jpg",
+        "width": 2894
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2111412058067476480"
+          ],
+          "media_source_tweet_id": [
+            "2111412062198866240"
+          ]
+        },
+        "author_id": "1243590342911410176",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks",
+              "id": "67",
+              "name": "Interests and Hobbies"
+            },
+            "entity": {
+              "description": "Drawing and sketching",
+              "id": "847869251595542528",
+              "name": "Drawing & illustration"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Drawing and sketching",
+              "id": "847869251595542528",
+              "name": "Drawing & illustration"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Visual Arts",
+              "id": "1046577790353428480",
+              "name": "Visual arts"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1265660441822281728",
+              "name": "Art"
+            }
+          }
+        ],
+        "conversation_id": "2111578600592060607",
+        "created_at": "2026-10-17T22:02:24.000Z",
+        "display_text_range": [
+          0,
+          89
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T23:02:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111578600592060607"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 65,
+              "start": 46,
+              "tag": "NEEDYGIRLOVERNIGHT"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1790319108875227136",
+              "start": 3,
+              "username": "needygirl_o"
+            },
+            {
+              "end": 43,
+              "id": "1748784035600781312",
+              "start": 33,
+              "username": "uichimaho"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/KsGOBCZThB",
+              "end": 89,
+              "expanded_url": "https://x.com/needygirl_o/status/2111412062198866240/photo/1",
+              "media_key": "3_2111412058067476480",
+              "start": 66,
+              "url": "https://t.co/KsGOBCZThB"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111578600592060607",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2111412058067476480"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 611
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111412062198866240",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @needygirl_o: 🐈🫙\n\nイラスト：羽壱まほ先生（@uichimaho ）\n#NEEDYGIRLOVERNIGHT https://t.co/KsGOBCZThB"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2111412058067476480"
+          ]
+        },
+        "author_id": "1790319108875227136",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks",
+              "id": "67",
+              "name": "Interests and Hobbies"
+            },
+            "entity": {
+              "description": "Drawing and sketching",
+              "id": "847869251595542528",
+              "name": "Drawing & illustration"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Drawing and sketching",
+              "id": "847869251595542528",
+              "name": "Drawing & illustration"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Visual Arts",
+              "id": "1046577790353428480",
+              "name": "Visual arts"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1265660441822281728",
+              "name": "Art"
+            }
+          }
+        ],
+        "conversation_id": "2111412062198866240",
+        "created_at": "2026-10-17T11:00:38.000Z",
+        "display_text_range": [
+          0,
+          48
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T12:00:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111412062198866240"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 48,
+              "start": 29,
+              "tag": "NEEDYGIRLOVERNIGHT"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 26,
+              "id": "1748784035600781312",
+              "start": 16,
+              "username": "uichimaho"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/KsGOBCZThB",
+              "end": 72,
+              "expanded_url": "https://x.com/needygirl_o/status/2111412062198866240/photo/1",
+              "media_key": "3_2111412058067476480",
+              "start": 49,
+              "url": "https://t.co/KsGOBCZThB"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111412062198866240",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2111412058067476480"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 219,
+          "impression_count": 23214,
+          "like_count": 3388,
+          "quote_count": 10,
+          "reply_count": 3,
+          "retweet_count": 611
+        },
+        "reply_settings": "everyone",
+        "text": "🐈🫙\n\nイラスト：羽壱まほ先生（@uichimaho ）\n#NEEDYGIRLOVERNIGHT https://t.co/KsGOBCZThB"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-03-27T17:27:10.000Z",
+        "description": "世界还有很多值得我们逃避的东西。",
+        "id": "1243590342911410176",
+        "is_identity_verified": false,
+        "location": "可以躲起来的软软的地方",
+        "most_recent_tweet_id": "2111578600592060607",
+        "name": "饼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1243590342911410176/1762679177",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043756949473497088/uBMN18oS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1018,
+          "following_count": 1446,
+          "like_count": 69944,
+          "listed_count": 2,
+          "media_count": 130,
+          "tweet_count": 4769
+        },
+        "url": "",
+        "username": "bing2000100830",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-05-14T09:52:26.000Z",
+        "description": "最強配信者（インターネット・エンジェル）と暮らすADV「NEEDY GIRL OVERDOSE」（ニディガと呼ぶ人もいるよ！）の公式アカウントです。\nYouTube：https://t.co/BKpkQo5DFg\nお問い合わせ：https://t.co/nXwN8xhR49",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "youtube.com/@wssplayground",
+                "end": 106,
+                "expanded_url": "https://www.youtube.com/@wssplayground",
+                "start": 83,
+                "url": "https://t.co/BKpkQo5DFg"
+              },
+              {
+                "display_url": "angelkawaii.com",
+                "end": 137,
+                "expanded_url": "https://angelkawaii.com/",
+                "start": 114,
+                "url": "https://t.co/nXwN8xhR49"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "whysoserious.jp/needy/",
+                "end": 23,
+                "expanded_url": "https://whysoserious.jp/needy/",
+                "start": 0,
+                "url": "https://t.co/M5DW5V8xeX"
+              }
+            ]
+          }
+        },
+        "id": "1790319108875227136",
+        "is_identity_verified": true,
+        "most_recent_tweet_id": "2111412064497418279",
+        "name": "NEEDY GIRL Official",
+        "pinned_tweet_id": "2110173749219668201",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1790319108875227136/1715680819",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1790321034090147840/ohWusD8Z_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 64497,
+          "following_count": 8,
+          "like_count": 44,
+          "listed_count": 80,
+          "media_count": 838,
+          "tweet_count": 1451
+        },
+        "url": "https://t.co/M5DW5V8xeX",
+        "username": "needygirl_o",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-01-20T19:06:47.000Z",
+        "description": "Illustrator/ ホラーを愛する魔法使い.ᐟ.ᐟ\nskeb╎https://t.co/FqPPzN7YN7\nPortfolio╎https://t.co/qoa7kuQkRX\n📺#ういちなまほーそー 🎨 #ういちらすと \n@monaka6300 @terunonedi",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 103,
+                "start": 93,
+                "tag": "ういちなまほーそー"
+              },
+              {
+                "end": 113,
+                "start": 106,
+                "tag": "ういちらすと"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 126,
+                "start": 115,
+                "username": "monaka6300"
+              },
+              {
+                "end": 138,
+                "start": 127,
+                "username": "terunonedi"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "skeb.jp/@uichimaho",
+                "end": 57,
+                "expanded_url": "https://skeb.jp/@uichimaho",
+                "start": 34,
+                "url": "https://t.co/FqPPzN7YN7"
+              },
+              {
+                "display_url": "fori.io/uichimaho",
+                "end": 91,
+                "expanded_url": "https://fori.io/uichimaho",
+                "start": 68,
+                "url": "https://t.co/qoa7kuQkRX"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "youtube.com/@uichimaho",
+                "end": 23,
+                "expanded_url": "https://www.youtube.com/@uichimaho",
+                "start": 0,
+                "url": "https://t.co/Qf8tidSjjg"
+              }
+            ]
+          }
+        },
+        "id": "1748784035600781312",
+        "is_identity_verified": false,
+        "location": "お仕事のご連絡はDMへ",
+        "most_recent_tweet_id": "2111577837354557893",
+        "name": "羽壱まほ♦️🔮今年3D化決定！ぶいじだい",
+        "pinned_tweet_id": "2083146770998231543",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1748784035600781312/1783149563",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2097340337476026368/Wlk2SGb6_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3254,
+          "following_count": 296,
+          "like_count": 26164,
+          "listed_count": 44,
+          "media_count": 1950,
+          "tweet_count": 17978
+        },
+        "url": "https://t.co/Qf8tidSjjg",
+        "username": "uichimaho",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

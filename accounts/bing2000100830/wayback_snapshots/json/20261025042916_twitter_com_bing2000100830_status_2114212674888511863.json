@@ -1,0 +1,329 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2114174221186408448"
+      ],
+      "media_source_tweet_id": [
+        "2114174285678006320"
+      ]
+    },
+    "author_id": "1243590342911410176",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+          "id": "1557696888568045569",
+          "name": "Food & Beverage Business"
+        }
+      }
+    ],
+    "conversation_id": "2114212674888511863",
+    "created_at": "2026-10-25T04:29:16.000Z",
+    "display_text_range": [
+      0,
+      53
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-25T05:29:16.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114212674888511863"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1680629468589875201",
+          "start": 3,
+          "username": "xilai4973"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/3B8GHtKdvK",
+          "end": 53,
+          "expanded_url": "https://x.com/xilai4973/status/2114174285678006320/video/1",
+          "media_key": "13_2114174221186408448",
+          "start": 30,
+          "url": "https://t.co/3B8GHtKdvK"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114212674888511863",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "13_2114174221186408448"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 7
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114174285678006320",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @xilai4973: 我的贪吃程度be like： https://t.co/3B8GHtKdvK"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 45813,
+        "height": 960,
+        "media_key": "13_2114174221186408448",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2114174221186408448/img/qwZEE0aIHba_6v2Q.jpg",
+        "public_metrics": {
+          "view_count": 4975
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2114174221186408448/vid/avc1/320x426/tpKhderqtNLPHRB_.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2114174221186408448/vid/avc1/480x640/7H84x17ZfyIP9F59.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2114174221186408448/vid/avc1/720x960/YoU2dc4hLlRHkoLQ.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2114174221186408448/pl/tqgruLumkSx67kzU.m3u8?v=cfc"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2114174221186408448"
+          ],
+          "media_source_tweet_id": [
+            "2114174285678006320"
+          ]
+        },
+        "author_id": "1243590342911410176",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2114212674888511863",
+        "created_at": "2026-10-25T04:29:16.000Z",
+        "display_text_range": [
+          0,
+          53
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-25T05:29:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114212674888511863"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1680629468589875201",
+              "start": 3,
+              "username": "xilai4973"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/3B8GHtKdvK",
+              "end": 53,
+              "expanded_url": "https://x.com/xilai4973/status/2114174285678006320/video/1",
+              "media_key": "13_2114174221186408448",
+              "start": 30,
+              "url": "https://t.co/3B8GHtKdvK"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114212674888511863",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2114174221186408448"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 7
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114174285678006320",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @xilai4973: 我的贪吃程度be like： https://t.co/3B8GHtKdvK"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2114174221186408448"
+          ]
+        },
+        "author_id": "1680629468589875201",
+        "conversation_id": "2114174285678006320",
+        "created_at": "2026-10-25T01:56:43.000Z",
+        "display_text_range": [
+          0,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-25T02:56:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114174285678006320"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/3B8GHtKdvK",
+              "end": 38,
+              "expanded_url": "https://x.com/xilai4973/status/2114174285678006320/video/1",
+              "media_key": "13_2114174221186408448",
+              "start": 15,
+              "url": "https://t.co/3B8GHtKdvK"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114174285678006320",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2114174221186408448"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 23,
+          "impression_count": 7212,
+          "like_count": 163,
+          "quote_count": 1,
+          "reply_count": 8,
+          "retweet_count": 7
+        },
+        "reply_settings": "everyone",
+        "text": "我的贪吃程度be like： https://t.co/3B8GHtKdvK"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-03-27T17:27:10.000Z",
+        "description": "世界还有很多值得我们逃避的东西。",
+        "id": "1243590342911410176",
+        "is_identity_verified": false,
+        "location": "可以躲起来的软软的地方",
+        "most_recent_tweet_id": "2114212674888511863",
+        "name": "饼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1243590342911410176/1762679177",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043756949473497088/uBMN18oS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1012,
+          "following_count": 1445,
+          "like_count": 70734,
+          "listed_count": 0,
+          "media_count": 130,
+          "tweet_count": 4845
+        },
+        "url": "",
+        "username": "bing2000100830",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-07-16T17:25:27.000Z",
+        "description": "习惯了近来平平淡淡的日子",
+        "id": "1680629468589875201",
+        "is_identity_verified": false,
+        "location": "瀛台",
+        "most_recent_tweet_id": "2114205961124773957",
+        "name": "白逍林",
+        "pinned_tweet_id": "2111414521331937457",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1680629468589875201/1792205201",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2091207577225084928/qjnnFc2u_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 429,
+          "following_count": 87,
+          "like_count": 3325,
+          "listed_count": 1,
+          "media_count": 43,
+          "tweet_count": 147
+        },
+        "url": "",
+        "username": "xilai4973",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,358 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2125985409033256960"
+      ],
+      "media_source_tweet_id": [
+        "2125985423910633522"
+      ]
+    },
+    "author_id": "1243590342911410176",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+          "id": "1557696888568045569",
+          "name": "Food & Beverage Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "id": "10045225402",
+          "name": "X"
+        }
+      }
+    ],
+    "conversation_id": "2126211344424960281",
+    "created_at": "2026-11-27T07:07:42.000Z",
+    "display_text_range": [
+      0,
+      64
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-27T08:07:42.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126211344424960281"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1975324233115815936",
+          "start": 3,
+          "username": "paperssil"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/lSLCX45Afu",
+          "end": 64,
+          "expanded_url": "https://x.com/paperssil/status/2125985423910633522/video/1",
+          "media_key": "13_2125985409033256960",
+          "start": 41,
+          "url": "https://t.co/lSLCX45Afu"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126211344424960281",
+    "lang": "en",
+    "media_metadata": [
+      {
+        "media_key": "13_2125985409033256960"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 4237
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125985423910633522",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @paperssil: opening twitter in public https://t.co/lSLCX45Afu"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 2837,
+        "height": 800,
+        "media_key": "13_2125985409033256960",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2125985409033256960/img/EI1aG_TM6HneMjEg.jpg",
+        "public_metrics": {
+          "view_count": 215795
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2125985409033256960/vid/avc1/320x568/Iy0ki5Cd61wihHgc.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2125985409033256960/vid/avc1/450x800/LXWwHs8pUxy1m0fc.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2125985409033256960/pl/hSiQwlDOat1QOMPJ.m3u8"
+          }
+        ],
+        "width": 450
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2125985409033256960"
+          ],
+          "media_source_tweet_id": [
+            "2125985423910633522"
+          ]
+        },
+        "author_id": "1243590342911410176",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10045225402",
+              "name": "X"
+            }
+          }
+        ],
+        "conversation_id": "2126211344424960281",
+        "created_at": "2026-11-27T07:07:42.000Z",
+        "display_text_range": [
+          0,
+          64
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T08:07:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126211344424960281"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1975324233115815936",
+              "start": 3,
+              "username": "paperssil"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/lSLCX45Afu",
+              "end": 64,
+              "expanded_url": "https://x.com/paperssil/status/2125985423910633522/video/1",
+              "media_key": "13_2125985409033256960",
+              "start": 41,
+              "url": "https://t.co/lSLCX45Afu"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126211344424960281",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "13_2125985409033256960"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 4237
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125985423910633522",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @paperssil: opening twitter in public https://t.co/lSLCX45Afu"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2125985409033256960"
+          ]
+        },
+        "author_id": "1975324233115815936",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10045225402",
+              "name": "X"
+            }
+          }
+        ],
+        "conversation_id": "2125985423910633522",
+        "created_at": "2026-11-26T16:09:58.000Z",
+        "display_text_range": [
+          0,
+          25
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T17:09:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125985423910633522"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/lSLCX45Afu",
+              "end": 49,
+              "expanded_url": "https://x.com/paperssil/status/2125985423910633522/video/1",
+              "media_key": "13_2125985409033256960",
+              "start": 26,
+              "url": "https://t.co/lSLCX45Afu"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125985423910633522",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "13_2125985409033256960"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2762,
+          "impression_count": 439371,
+          "like_count": 29833,
+          "quote_count": 131,
+          "reply_count": 82,
+          "retweet_count": 4237
+        },
+        "reply_settings": "everyone",
+        "text": "opening twitter in public https://t.co/lSLCX45Afu"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-03-27T17:27:10.000Z",
+        "description": "世界还有很多值得我们逃避的东西",
+        "id": "1243590342911410176",
+        "is_identity_verified": false,
+        "location": "Northeast Asisa",
+        "most_recent_tweet_id": "2126211344424960281",
+        "name": "饼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1243590342911410176/1762679177",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043756949473497088/uBMN18oS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1085,
+          "following_count": 1540,
+          "like_count": 79031,
+          "listed_count": 2,
+          "media_count": 138,
+          "tweet_count": 5661
+        },
+        "url": "",
+        "username": "bing2000100830",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-10-06T22:16:20.000Z",
+        "description": "I've seen worse",
+        "id": "1975324233115815936",
+        "is_identity_verified": true,
+        "most_recent_tweet_id": "2126135585739788426",
+        "name": "lux",
+        "pinned_tweet_id": "2125736381637087688",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1975324233115815936/1759790844",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1975330606994124800/1VgpHUWv_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 55854,
+          "following_count": 4917,
+          "like_count": 7676,
+          "listed_count": 43,
+          "media_count": 1799,
+          "tweet_count": 5354
+        },
+        "url": "",
+        "username": "paperssil",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

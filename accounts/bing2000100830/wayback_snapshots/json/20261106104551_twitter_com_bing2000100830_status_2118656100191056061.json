@@ -1,0 +1,522 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2104147900099899392"
+      ],
+      "media_source_tweet_id": [
+        "2104148037367132444"
+      ]
+    },
+    "author_id": "1243590342911410176",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+          "id": "1557696888568045569",
+          "name": "Food & Beverage Business"
+        }
+      }
+    ],
+    "conversation_id": "2118656100191056061",
+    "created_at": "2026-11-06T10:45:51.000Z",
+    "display_text_range": [
+      0,
+      119
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-06T11:45:51.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2118656100191056061"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1089198292708311056",
+          "start": 3,
+          "username": "LinageAf"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/7a8Fd9gh3L",
+          "end": 119,
+          "expanded_url": "https://x.com/oomfwuah/status/2104148037367132444/video/1",
+          "media_key": "13_2104147900099899392",
+          "start": 96,
+          "url": "https://t.co/7a8Fd9gh3L"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118656100191056061",
+    "lang": "es",
+    "media_metadata": [
+      {
+        "media_key": "13_2104147900099899392"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 628
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118395887407772085",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @LinageAf: Cuando el top y el bottom entran a una habitación comiéndose la boca con urgencia\nhttps://t.co/7a8Fd9gh3L"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 6229,
+        "height": 530,
+        "media_key": "13_2104147900099899392",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2104147900099899392/img/NW7zlZvM4AOybBKq.jpg",
+        "public_metrics": {
+          "view_count": 58459851
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 288000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2104147900099899392/vid/avc1/292x270/3dx-JGarLL5PqqUc.mp4?tag=14"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2104147900099899392/vid/avc1/390x360/rSAr4BYp4ZN3aS3b.mp4?tag=14"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2104147900099899392/vid/avc1/576x530/tU-9hzwJ85RgJYG-.mp4?tag=14"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2104147900099899392/pl/PG5eiSyEfISon-e4.m3u8?tag=14"
+          }
+        ],
+        "width": 576
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2104147900099899392"
+          ],
+          "media_source_tweet_id": [
+            "2104148037367132444"
+          ]
+        },
+        "author_id": "1243590342911410176",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2118656100191056061",
+        "created_at": "2026-11-06T10:45:51.000Z",
+        "display_text_range": [
+          0,
+          119
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-06T11:45:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118656100191056061"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1089198292708311056",
+              "start": 3,
+              "username": "LinageAf"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/7a8Fd9gh3L",
+              "end": 119,
+              "expanded_url": "https://x.com/oomfwuah/status/2104148037367132444/video/1",
+              "media_key": "13_2104147900099899392",
+              "start": 96,
+              "url": "https://t.co/7a8Fd9gh3L"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118656100191056061",
+        "lang": "es",
+        "media_metadata": [
+          {
+            "media_key": "13_2104147900099899392"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 628
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118395887407772085",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @LinageAf: Cuando el top y el bottom entran a una habitación comiéndose la boca con urgencia\nhttps://t.co/7a8Fd9gh3L"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2104147900099899392"
+          ],
+          "media_source_tweet_id": [
+            "2104148037367132444"
+          ]
+        },
+        "author_id": "1089198292708311056",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2118395887407772085",
+        "created_at": "2026-11-05T17:31:52.000Z",
+        "display_text_range": [
+          0,
+          105
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T18:31:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118395887407772085"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/7a8Fd9gh3L",
+              "end": 105,
+              "expanded_url": "https://x.com/oomfwuah/status/2104148037367132444/video/1",
+              "media_key": "13_2104147900099899392",
+              "start": 82,
+              "url": "https://t.co/7a8Fd9gh3L"
+            },
+            {
+              "display_url": "x.com/koddsukeis/sta…",
+              "end": 129,
+              "expanded_url": "https://twitter.com/koddsukeis/status/2118161047127298321",
+              "start": 106,
+              "url": "https://t.co/VdFAzidRc0"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118395887407772085",
+        "lang": "es",
+        "media_metadata": [
+          {
+            "media_key": "13_2104147900099899392"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 190,
+          "impression_count": 25123,
+          "like_count": 3721,
+          "quote_count": 34,
+          "reply_count": 0,
+          "retweet_count": 628
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118161047127298321",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "Cuando el top y el bottom entran a una habitación comiéndose la boca con urgencia\nhttps://t.co/7a8Fd9gh3L https://t.co/VdFAzidRc0"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2104147900099899392"
+          ]
+        },
+        "author_id": "1778170300632334336",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "description": "Hugh Jackman",
+              "id": "809112469134143488",
+              "name": "Hugh Jackman"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "An actor or actress in the world, like Kate Winslet or Leonardo DiCaprio",
+              "id": "56",
+              "name": "Actor"
+            },
+            "entity": {
+              "description": "Hugh Jackman",
+              "id": "809112469134143488",
+              "name": "Hugh Jackman"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Hugh Jackman",
+              "id": "809112469134143488",
+              "name": "Hugh Jackman"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Movies",
+              "id": "1072936713134071808",
+              "name": "Movies"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1276514328007467008",
+              "name": "Movies & TV"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1303713470638993414",
+              "name": "Australian actors"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1338541950929006592",
+              "name": "Movie trailers"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1495098678423347202",
+              "name": "Movies & TV podcasts"
+            }
+          }
+        ],
+        "conversation_id": "2104148037367132444",
+        "created_at": "2026-09-27T09:55:59.000Z",
+        "display_text_range": [
+          0,
+          53
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-27T10:55:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2104148037367132444"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/6cFM0wRw7S",
+              "end": 77,
+              "expanded_url": "https://x.com/oomfwuah/status/2104148037367132444/video/1",
+              "media_key": "13_2104147900099899392",
+              "start": 54,
+              "url": "https://t.co/6cFM0wRw7S"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2104148037367132444",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "13_2104147900099899392"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 17433,
+          "impression_count": 105197477,
+          "like_count": 9160,
+          "quote_count": 876,
+          "reply_count": 35,
+          "retweet_count": 1113
+        },
+        "reply_settings": "everyone",
+        "text": "hugh jackman gagged and enjoying tf out of a sandwich https://t.co/6cFM0wRw7S"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-03-27T17:27:10.000Z",
+        "description": "世界还有很多值得我们逃避的东西。",
+        "id": "1243590342911410176",
+        "is_identity_verified": false,
+        "location": "可以躲起来的软软的地方",
+        "most_recent_tweet_id": "2118656100191056061",
+        "name": "饼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1243590342911410176/1762679177",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043756949473497088/uBMN18oS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1020,
+          "following_count": 1452,
+          "like_count": 73248,
+          "listed_count": 0,
+          "media_count": 131,
+          "tweet_count": 5142
+        },
+        "url": "",
+        "username": "bing2000100830",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2019-01-26T16:28:04.000Z",
+        "description": "she/he/they.  | 22✨️ | artist and writter | latín people🇦🇷 | cosplayer | multifandom",
+        "id": "1089198292708311056",
+        "is_identity_verified": false,
+        "location": "ciudad de la furia",
+        "most_recent_tweet_id": "2118573439124394015",
+        "name": "☆Alfu☆",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1089198292708311056/1793034432",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114765802775756800/uAKOCOqb_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1621,
+          "following_count": 1426,
+          "like_count": 156341,
+          "listed_count": 11,
+          "media_count": 1770,
+          "tweet_count": 36289
+        },
+        "url": "",
+        "username": "LinageAf",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

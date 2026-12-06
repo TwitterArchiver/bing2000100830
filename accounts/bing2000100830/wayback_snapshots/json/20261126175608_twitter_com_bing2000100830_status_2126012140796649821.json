@@ -1,0 +1,159 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2126012131598553088"
+      ]
+    },
+    "author_id": "1243590342911410176",
+    "conversation_id": "2126012140796649821",
+    "created_at": "2026-11-26T17:56:08.000Z",
+    "display_text_range": [
+      0,
+      5
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-26T18:56:08.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2126012140796649821"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/gIqmW2wVtp",
+          "end": 29,
+          "expanded_url": "https://x.com/bing2000100830/status/2126012140796649821/photo/1",
+          "media_key": "3_2126012131598553088",
+          "start": 6,
+          "url": "https://t.co/gIqmW2wVtp"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126012140796649821",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2126012131598553088"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "永远尿潴留 https://t.co/gIqmW2wVtp"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1920,
+        "media_key": "3_2126012131598553088",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYEcxQQaUAAmArs.jpg",
+        "width": 1440
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2126012131598553088"
+          ]
+        },
+        "author_id": "1243590342911410176",
+        "conversation_id": "2126012140796649821",
+        "created_at": "2026-11-26T17:56:08.000Z",
+        "display_text_range": [
+          0,
+          5
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T18:56:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126012140796649821"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/gIqmW2wVtp",
+              "end": 29,
+              "expanded_url": "https://x.com/bing2000100830/status/2126012140796649821/photo/1",
+              "media_key": "3_2126012131598553088",
+              "start": 6,
+              "url": "https://t.co/gIqmW2wVtp"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126012140796649821",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2126012131598553088"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "永远尿潴留 https://t.co/gIqmW2wVtp"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-03-27T17:27:10.000Z",
+        "description": "世界还有很多值得我们逃避的东西",
+        "id": "1243590342911410176",
+        "is_identity_verified": false,
+        "location": "加利福尼亚",
+        "most_recent_tweet_id": "2126012140796649821",
+        "name": "饼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1243590342911410176/1762679177",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043756949473497088/uBMN18oS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1075,
+          "following_count": 1528,
+          "like_count": 78613,
+          "listed_count": 2,
+          "media_count": 137,
+          "tweet_count": 5610
+        },
+        "url": "",
+        "username": "bing2000100830",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

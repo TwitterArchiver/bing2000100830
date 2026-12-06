@@ -1,0 +1,201 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1243590342911410176",
+    "conversation_id": "2120778176146391078",
+    "created_at": "2026-11-12T07:18:14.000Z",
+    "display_text_range": [
+      0,
+      23
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-12T08:18:14.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2120778176146391078"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "2103802587283861504",
+          "start": 3,
+          "username": "nbhwnh"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120778176146391078",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1983
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120490600395055134",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @nbhwnh: 寝てる間に突然死したい"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1243590342911410176",
+        "conversation_id": "2120778176146391078",
+        "created_at": "2026-11-12T07:18:14.000Z",
+        "display_text_range": [
+          0,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-12T08:18:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120778176146391078"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "2103802587283861504",
+              "start": 3,
+              "username": "nbhwnh"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120778176146391078",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1983
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120490600395055134",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @nbhwnh: 寝てる間に突然死したい"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2103802587283861504",
+        "conversation_id": "2120490600395055134",
+        "created_at": "2026-11-11T12:15:30.000Z",
+        "display_text_range": [
+          0,
+          11
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-11T13:15:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120490600395055134"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2120490600395055134",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 183,
+          "impression_count": 149278,
+          "like_count": 8881,
+          "quote_count": 55,
+          "reply_count": 38,
+          "retweet_count": 1983
+        },
+        "reply_settings": "everyone",
+        "text": "寝てる間に突然死したい"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-03-27T17:27:10.000Z",
+        "description": "世界还有很多值得我们逃避的东西。",
+        "id": "1243590342911410176",
+        "is_identity_verified": false,
+        "location": "可以躲起来的软软的地方",
+        "most_recent_tweet_id": "2120778176146391078",
+        "name": "饼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1243590342911410176/1762679177",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043756949473497088/uBMN18oS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1022,
+          "following_count": 1454,
+          "like_count": 74338,
+          "listed_count": 0,
+          "media_count": 132,
+          "tweet_count": 5230
+        },
+        "url": "",
+        "username": "bing2000100830",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-26T11:06:26.000Z",
+        "description": "",
+        "id": "2103802587283861504",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2120490600395055134",
+        "name": "はなこ",
+        "profile_banner_url": "",
+        "profile_image_url": "https://abs.twimg.com/sticky/default_profile_images/default_profile_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 97,
+          "following_count": 0,
+          "like_count": 1,
+          "listed_count": 0,
+          "media_count": 0,
+          "tweet_count": 240
+        },
+        "url": "",
+        "username": "nbhwnh",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

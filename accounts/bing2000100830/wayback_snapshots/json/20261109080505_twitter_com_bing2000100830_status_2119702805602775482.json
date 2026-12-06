@@ -1,0 +1,391 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1243590342911410176",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Real world events. ",
+          "id": "29",
+          "name": "Events [Entity Service]"
+        },
+        "entity": {
+          "description": "Page for Global Pride Month for all years",
+          "id": "1275153105659650048",
+          "name": "Pride Month"
+        }
+      },
+      {
+        "domain": {
+          "description": "Real world events. ",
+          "id": "29",
+          "name": "Events [Entity Service]"
+        },
+        "entity": {
+          "id": "1275179649987784704",
+          "name": "International Pride Day"
+        }
+      },
+      {
+        "domain": {
+          "description": "Holidays like Christmas or Halloween",
+          "id": "119",
+          "name": "Holiday"
+        },
+        "entity": {
+          "id": "1275179649987784704",
+          "name": "International Pride Day"
+        }
+      }
+    ],
+    "conversation_id": "2119702805602775482",
+    "created_at": "2026-11-09T08:05:05.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-09T09:05:05.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119702805602775482"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1018695089537802240",
+          "start": 3,
+          "username": "yourunni"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119702805602775482",
+    "lang": "in",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 859
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119456009957847250",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "following",
+    "text": "RT @yourunni: kemarin pas womensmarch, gw liat byk bgt tmn2 queer bawa pride flags mereka. trs krn penasaran, gw jd nyari tau lagi ttg berb…"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 18903,
+        "height": 1920,
+        "media_key": "13_2119455944807690240",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2119455944807690240/img/LrIvSpTLklN86qeY.jpg",
+        "public_metrics": {
+          "view_count": 24149
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2119455944807690240/vid/avc1/720x1280/hyD5vQ_pEFXeVEGH.mp4"
+          },
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2119455944807690240/vid/avc1/320x568/vK4lhQB6gfrtsgtb.mp4"
+          },
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2119455944807690240/vid/avc1/1080x1920/zSuwRzbBFY7c-jvW.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2119455944807690240/pl/DX3YG7NK72bY7AJQ.m3u8?v=353"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2119455944807690240/vid/avc1/480x852/idu8rdVDdC8oQJHU.mp4"
+          }
+        ],
+        "width": 1080
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2119455944828755968",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWnR89SboAAshwi.jpg",
+        "width": 1598
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1243590342911410176",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "description": "Page for Global Pride Month for all years",
+              "id": "1275153105659650048",
+              "name": "Pride Month"
+            }
+          },
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "id": "1275179649987784704",
+              "name": "International Pride Day"
+            }
+          },
+          {
+            "domain": {
+              "description": "Holidays like Christmas or Halloween",
+              "id": "119",
+              "name": "Holiday"
+            },
+            "entity": {
+              "id": "1275179649987784704",
+              "name": "International Pride Day"
+            }
+          }
+        ],
+        "conversation_id": "2119702805602775482",
+        "created_at": "2026-11-09T08:05:05.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-09T09:05:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119702805602775482"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1018695089537802240",
+              "start": 3,
+              "username": "yourunni"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119702805602775482",
+        "lang": "in",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 859
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119456009957847250",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "following",
+        "text": "RT @yourunni: kemarin pas womensmarch, gw liat byk bgt tmn2 queer bawa pride flags mereka. trs krn penasaran, gw jd nyari tau lagi ttg berb…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2119455944807690240",
+            "3_2119455944828755968"
+          ]
+        },
+        "author_id": "1018695089537802240",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "description": "Page for Global Pride Month for all years",
+              "id": "1275153105659650048",
+              "name": "Pride Month"
+            }
+          },
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "id": "1275179649987784704",
+              "name": "International Pride Day"
+            }
+          },
+          {
+            "domain": {
+              "description": "Holidays like Christmas or Halloween",
+              "id": "119",
+              "name": "Holiday"
+            },
+            "entity": {
+              "id": "1275179649987784704",
+              "name": "International Pride Day"
+            }
+          }
+        ],
+        "conversation_id": "2119456009957847250",
+        "created_at": "2026-11-08T15:44:25.000Z",
+        "display_text_range": [
+          0,
+          282
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-08T16:44:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119456009957847250"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/dy91ISOATH",
+              "end": 306,
+              "expanded_url": "https://x.com/yourunni/status/2119456009957847250/video/1",
+              "media_key": "13_2119455944807690240",
+              "start": 283,
+              "url": "https://t.co/dy91ISOATH"
+            },
+            {
+              "display_url": "pic.x.com/dy91ISOATH",
+              "end": 306,
+              "expanded_url": "https://x.com/yourunni/status/2119456009957847250/video/1",
+              "media_key": "3_2119455944828755968",
+              "start": 283,
+              "url": "https://t.co/dy91ISOATH"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119456009957847250",
+        "lang": "in",
+        "media_metadata": [
+          {
+            "media_key": "13_2119455944807690240"
+          },
+          {
+            "media_key": "3_2119455944828755968"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "kemarin pas womensmarch, gw liat byk bgt tmn2 queer bawa pride flags mereka. trs krn penasaran, gw jd nyari tau lagi ttg berbagai jenis flag itu & what each of them represents.\n\nand it got me thinking, trnyata cinta tuh pny banyak banget bentuk yah. persis kyk warna. ada begitu byk warna, fg shade yang beda2, and somehow that’s what makes the world so beautiful 🌈"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 509,
+          "impression_count": 34632,
+          "like_count": 3571,
+          "quote_count": 31,
+          "reply_count": 2,
+          "retweet_count": 859
+        },
+        "reply_settings": "following",
+        "text": "kemarin pas womensmarch, gw liat byk bgt tmn2 queer bawa pride flags mereka. trs krn penasaran, gw jd nyari tau lagi ttg berbagai jenis flag itu &amp; what each of them represents.\n\nand it got me thinking, trnyata cinta tuh pny banyak banget bentuk yah. persis kyk warna. ada begitu https://t.co/dy91ISOATH"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-03-27T17:27:10.000Z",
+        "description": "世界还有很多值得我们逃避的东西。",
+        "id": "1243590342911410176",
+        "is_identity_verified": false,
+        "location": "可以躲起来的软软的地方",
+        "most_recent_tweet_id": "2119702805602775482",
+        "name": "饼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1243590342911410176/1762679177",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043756949473497088/uBMN18oS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1017,
+          "following_count": 1449,
+          "like_count": 73797,
+          "listed_count": 0,
+          "media_count": 131,
+          "tweet_count": 5178
+        },
+        "url": "",
+        "username": "bing2000100830",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2018-07-16T03:13:30.000Z",
+        "description": "akun kpop wni (kasian)",
+        "id": "1018695089537802240",
+        "is_identity_verified": false,
+        "location": "ADULT ONLY ⚠️ NO MINOR PLS",
+        "most_recent_tweet_id": "2119696819785769192",
+        "name": "chu🎧ྀི",
+        "pinned_tweet_id": "2117934898543788458",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1018695089537802240/1781456924",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2060366753235181569/fXvSz1qS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1166,
+          "following_count": 616,
+          "like_count": 70016,
+          "listed_count": 1,
+          "media_count": 10584,
+          "tweet_count": 75773
+        },
+        "url": "",
+        "username": "yourunni",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

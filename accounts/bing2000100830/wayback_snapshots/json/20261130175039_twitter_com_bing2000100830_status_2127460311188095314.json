@@ -1,0 +1,524 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2127357332879511552"
+      ],
+      "media_source_tweet_id": [
+        "2127357347387597273"
+      ]
+    },
+    "author_id": "1243590342911410176",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Top level interests and hobbies groupings, like Food or Travel",
+          "id": "65",
+          "name": "Interests and Hobbies Vertical"
+        },
+        "entity": {
+          "id": "1280550787207147521",
+          "name": "Arts & culture"
+        }
+      },
+      {
+        "domain": {
+          "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+          "id": "66",
+          "name": "Interests and Hobbies Category"
+        },
+        "entity": {
+          "description": "Cosplay",
+          "id": "1047106191829028865",
+          "name": "Cosplay"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Cosplay",
+          "id": "1047106191829028865",
+          "name": "Cosplay"
+        }
+      },
+      {
+        "domain": {
+          "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+          "id": "30",
+          "name": "Entities [Entity Service]"
+        },
+        "entity": {
+          "description": "Pudding",
+          "id": "864561121675563008",
+          "name": "Pudding"
+        }
+      }
+    ],
+    "conversation_id": "2127460311188095314",
+    "created_at": "2026-11-30T17:50:39.000Z",
+    "display_text_range": [
+      0,
+      127
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-30T18:50:39.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127460311188095314"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 70,
+          "start": 50,
+          "tag": "NEEDY_GIRL_OVERDOSE"
+        },
+        {
+          "end": 80,
+          "start": 72,
+          "tag": "cosplay"
+        },
+        {
+          "end": 85,
+          "start": 81,
+          "tag": "ame"
+        },
+        {
+          "end": 92,
+          "start": 86,
+          "tag": "gstar"
+        },
+        {
+          "end": 103,
+          "start": 93,
+          "tag": "GSTAR2026"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1840775874767126528",
+          "start": 3,
+          "username": "s1eze_"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/o7av0XJBSt",
+          "end": 127,
+          "expanded_url": "https://x.com/s1eze_/status/2127357347387597273/photo/1",
+          "media_key": "3_2127357332879511552",
+          "start": 104,
+          "url": "https://t.co/o7av0XJBSt"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127460311188095314",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2127357332879511552"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 3
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127357347387597273",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @s1eze_: 冷蔵庫に入ってたプリン勝手に食べちゃった　わたしって死刑？？？\n\nˣ˷ˣ\n\n#NEEDY_GIRL_OVERDOSE \n#cosplay #ame #gstar #GSTAR2026 https://t.co/o7av0XJBSt"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 3000,
+        "media_key": "3_2127357332879511552",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYXkORibEAAflEQ.jpg",
+        "width": 2000
+      },
+      {
+        "height": 3000,
+        "media_key": "3_2127357340878094336",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYXkOvVbwAAQXsq.jpg",
+        "width": 2000
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2127357332879511552"
+          ],
+          "media_source_tweet_id": [
+            "2127357347387597273"
+          ]
+        },
+        "author_id": "1243590342911410176",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "id": "1280550787207147521",
+              "name": "Arts & culture"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Cosplay",
+              "id": "1047106191829028865",
+              "name": "Cosplay"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Cosplay",
+              "id": "1047106191829028865",
+              "name": "Cosplay"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Pudding",
+              "id": "864561121675563008",
+              "name": "Pudding"
+            }
+          }
+        ],
+        "conversation_id": "2127460311188095314",
+        "created_at": "2026-11-30T17:50:39.000Z",
+        "display_text_range": [
+          0,
+          127
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T18:50:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127460311188095314"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 70,
+              "start": 50,
+              "tag": "NEEDY_GIRL_OVERDOSE"
+            },
+            {
+              "end": 80,
+              "start": 72,
+              "tag": "cosplay"
+            },
+            {
+              "end": 85,
+              "start": 81,
+              "tag": "ame"
+            },
+            {
+              "end": 92,
+              "start": 86,
+              "tag": "gstar"
+            },
+            {
+              "end": 103,
+              "start": 93,
+              "tag": "GSTAR2026"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1840775874767126528",
+              "start": 3,
+              "username": "s1eze_"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/o7av0XJBSt",
+              "end": 127,
+              "expanded_url": "https://x.com/s1eze_/status/2127357347387597273/photo/1",
+              "media_key": "3_2127357332879511552",
+              "start": 104,
+              "url": "https://t.co/o7av0XJBSt"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127460311188095314",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2127357332879511552"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 3
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127357347387597273",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @s1eze_: 冷蔵庫に入ってたプリン勝手に食べちゃった　わたしって死刑？？？\n\nˣ˷ˣ\n\n#NEEDY_GIRL_OVERDOSE \n#cosplay #ame #gstar #GSTAR2026 https://t.co/o7av0XJBSt"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2127357332879511552",
+            "3_2127357340878094336"
+          ]
+        },
+        "author_id": "1840775874767126528",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "id": "1280550787207147521",
+              "name": "Arts & culture"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Cosplay",
+              "id": "1047106191829028865",
+              "name": "Cosplay"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Cosplay",
+              "id": "1047106191829028865",
+              "name": "Cosplay"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Pudding",
+              "id": "864561121675563008",
+              "name": "Pudding"
+            }
+          }
+        ],
+        "conversation_id": "2127357347387597273",
+        "created_at": "2026-11-30T11:01:30.000Z",
+        "display_text_range": [
+          0,
+          91
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T12:01:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127357347387597273"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 58,
+              "start": 38,
+              "tag": "NEEDY_GIRL_OVERDOSE"
+            },
+            {
+              "end": 68,
+              "start": 60,
+              "tag": "cosplay"
+            },
+            {
+              "end": 73,
+              "start": 69,
+              "tag": "ame"
+            },
+            {
+              "end": 80,
+              "start": 74,
+              "tag": "gstar"
+            },
+            {
+              "end": 91,
+              "start": 81,
+              "tag": "GSTAR2026"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/o7av0XJBSt",
+              "end": 115,
+              "expanded_url": "https://x.com/s1eze_/status/2127357347387597273/photo/1",
+              "media_key": "3_2127357332879511552",
+              "start": 92,
+              "url": "https://t.co/o7av0XJBSt"
+            },
+            {
+              "display_url": "pic.x.com/o7av0XJBSt",
+              "end": 115,
+              "expanded_url": "https://x.com/s1eze_/status/2127357347387597273/photo/2",
+              "media_key": "3_2127357340878094336",
+              "start": 92,
+              "url": "https://t.co/o7av0XJBSt"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127357347387597273",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2127357332879511552"
+          },
+          {
+            "media_key": "3_2127357340878094336"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3,
+          "impression_count": 380,
+          "like_count": 23,
+          "quote_count": 1,
+          "reply_count": 1,
+          "retweet_count": 3
+        },
+        "reply_settings": "everyone",
+        "text": "冷蔵庫に入ってたプリン勝手に食べちゃった　わたしって死刑？？？\n\nˣ˷ˣ\n\n#NEEDY_GIRL_OVERDOSE \n#cosplay #ame #gstar #GSTAR2026 https://t.co/o7av0XJBSt"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-03-27T17:27:10.000Z",
+        "description": "世界还有很多值得我们逃避的东西",
+        "id": "1243590342911410176",
+        "is_identity_verified": false,
+        "location": "Northeast Asisa",
+        "most_recent_tweet_id": "2127460311188095314",
+        "name": "饼",
+        "pinned_tweet_id": "2126034069511442610",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1243590342911410176/1762679177",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043756949473497088/uBMN18oS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1111,
+          "following_count": 1564,
+          "like_count": 80659,
+          "listed_count": 2,
+          "media_count": 138,
+          "tweet_count": 5771
+        },
+        "url": "",
+        "username": "bing2000100830",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-09-30T15:29:18.000Z",
+        "description": "시즈\ns68115596@gmail.com",
+        "id": "1840775874767126528",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2127418242822271039",
+        "name": "しず",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1840775874767126528/1787460784",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2091387809198424064/zT6ryTod_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 29,
+          "following_count": 35,
+          "like_count": 266,
+          "listed_count": 0,
+          "media_count": 23,
+          "tweet_count": 98
+        },
+        "url": "",
+        "username": "s1eze_",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

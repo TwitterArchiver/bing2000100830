@@ -1,0 +1,360 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_1992491746018865152"
+      ],
+      "media_source_tweet_id": [
+        "1992620278980219060"
+      ]
+    },
+    "author_id": "1243590342911410176",
+    "conversation_id": "2109297112056021002",
+    "created_at": "2026-10-11T14:56:35.000Z",
+    "display_text_range": [
+      0,
+      58
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-11T15:56:35.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2109297112056021002"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "1749088597138112512",
+          "start": 3,
+          "username": "yuriyalloween"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/L2exx89uYe",
+          "end": 58,
+          "expanded_url": "https://x.com/yuriyalloween/status/1992620278980219060/video/1",
+          "media_key": "13_1992491746018865152",
+          "start": 35,
+          "url": "https://t.co/L2exx89uYe"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109297112056021002",
+    "lang": "en",
+    "media_metadata": [
+      {
+        "media_key": "13_1992491746018865152"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 107
+    },
+    "referenced_tweets": [
+      {
+        "id": "1992620278980219060",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @yuriyalloween: Never happening https://t.co/L2exx89uYe"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 3440,
+        "height": 514,
+        "media_key": "13_1992491746018865152",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/1992491746018865152/img/PEDnP9bApBfZAgZQ.jpg",
+        "public_metrics": {
+          "view_count": 7010
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 288000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/1992491746018865152/vid/avc1/294x270/1DBfo3eI4FVfM13P.mp4?tag=14"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/1992491746018865152/vid/avc1/392x360/n0IXQaPpTW__IMC2.mp4?tag=14"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/1992491746018865152/vid/avc1/560x514/91PxuY_1M_DKjNhF.mp4?tag=14"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/1992491746018865152/pl/dutWqj8p803htyy_.m3u8?tag=14"
+          }
+        ],
+        "width": 560
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_1992491746018865152"
+          ],
+          "media_source_tweet_id": [
+            "1992620278980219060"
+          ]
+        },
+        "author_id": "1243590342911410176",
+        "conversation_id": "2109297112056021002",
+        "created_at": "2026-10-11T14:56:35.000Z",
+        "display_text_range": [
+          0,
+          58
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-11T15:56:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109297112056021002"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "1749088597138112512",
+              "start": 3,
+              "username": "yuriyalloween"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/L2exx89uYe",
+              "end": 58,
+              "expanded_url": "https://x.com/yuriyalloween/status/1992620278980219060/video/1",
+              "media_key": "13_1992491746018865152",
+              "start": 35,
+              "url": "https://t.co/L2exx89uYe"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109297112056021002",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "13_1992491746018865152"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 107
+        },
+        "referenced_tweets": [
+          {
+            "id": "1992620278980219060",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @yuriyalloween: Never happening https://t.co/L2exx89uYe"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_1992491746018865152"
+          ]
+        },
+        "author_id": "1749088597138112512",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "id": "839543165002506240",
+              "name": "Anime"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "839543165002506240",
+              "name": "Anime"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1297951101136732160",
+              "name": "Animation & comics"
+            }
+          }
+        ],
+        "conversation_id": "1992620278980219060",
+        "created_at": "2025-11-23T15:44:30.000Z",
+        "display_text_range": [
+          0,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2025-11-23T16:44:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "1992620278980219060"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/L2exx89uYe",
+              "end": 39,
+              "expanded_url": "https://x.com/yuriyalloween/status/1992620278980219060/video/1",
+              "media_key": "13_1992491746018865152",
+              "start": 16,
+              "url": "https://t.co/L2exx89uYe"
+            },
+            {
+              "display_url": "x.com/xXLuci_StarXx/…",
+              "end": 63,
+              "expanded_url": "https://twitter.com/xXLuci_StarXx/status/1991908104464650317",
+              "start": 40,
+              "url": "https://t.co/0f1yWezozW"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1992620278980219060",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "13_1992491746018865152"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 209,
+          "impression_count": 24899,
+          "like_count": 1038,
+          "quote_count": 2,
+          "reply_count": 11,
+          "retweet_count": 107
+        },
+        "referenced_tweets": [
+          {
+            "id": "1991908104464650317",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "Never happening https://t.co/L2exx89uYe https://t.co/0f1yWezozW"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-03-27T17:27:10.000Z",
+        "description": "世界还有很多值得我们逃避的东西。",
+        "id": "1243590342911410176",
+        "is_identity_verified": false,
+        "location": "可以躲起来的软软的地方",
+        "most_recent_tweet_id": "2109297112056021002",
+        "name": "饼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1243590342911410176/1762679177",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043756949473497088/uBMN18oS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1023,
+          "following_count": 1448,
+          "like_count": 69142,
+          "listed_count": 2,
+          "media_count": 130,
+          "tweet_count": 4654
+        },
+        "url": "",
+        "username": "bing2000100830",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-01-21T15:16:46.000Z",
+        "description": "amepien yuri propaganda machine. i love halloween & yuri/yaoislop\nno AI + repost w/ credit thx",
+        "id": "1749088597138112512",
+        "is_identity_verified": false,
+        "location": "she/her 19",
+        "most_recent_tweet_id": "2107666652330643653",
+        "name": "yuriya",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1749088597138112512/1779585194",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2040237366800216064/Cz5qfCgC_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7092,
+          "following_count": 636,
+          "like_count": 14384,
+          "listed_count": 8,
+          "media_count": 54,
+          "tweet_count": 667
+        },
+        "url": "",
+        "username": "yuriyalloween",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,301 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2112760605551788032"
+      ],
+      "media_source_tweet_id": [
+        "2112760639647301907"
+      ]
+    },
+    "author_id": "1243590342911410176",
+    "conversation_id": "2113146862945579384",
+    "created_at": "2026-10-22T05:54:07.000Z",
+    "display_text_range": [
+      0,
+      43
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-22T06:54:07.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2113146862945579384"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 18,
+          "id": "2109375899070304256",
+          "start": 3,
+          "username": "woshijunji2778"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/zQ7dIeids5",
+          "end": 43,
+          "expanded_url": "https://x.com/woshijunji2778/status/2112760639647301907/video/1",
+          "media_key": "13_2112760605551788032",
+          "start": 20,
+          "url": "https://t.co/zQ7dIeids5"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113146862945579384",
+    "lang": "zxx",
+    "media_metadata": [
+      {
+        "media_key": "13_2112760605551788032"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 55
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112760639647301907",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @woshijunji2778: https://t.co/zQ7dIeids5"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 19411,
+        "height": 720,
+        "media_key": "13_2112760605551788032",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2112760605551788032/img/Mpkodcu-TTTRNT1o.jpg",
+        "public_metrics": {
+          "view_count": 37278
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2112760605551788032/vid/avc1/480x270/LSbQdqLGPJ8kjOb5.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2112760605551788032/vid/avc1/640x360/1Puud3IO_lk_0Xch.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2112760605551788032/vid/avc1/1280x720/vXgK0h0iBi_oNRhS.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2112760605551788032/pl/46TlbqaKYggoCIBe.m3u8?v=aeb"
+          }
+        ],
+        "width": 1280
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2112760605551788032"
+          ],
+          "media_source_tweet_id": [
+            "2112760639647301907"
+          ]
+        },
+        "author_id": "1243590342911410176",
+        "conversation_id": "2113146862945579384",
+        "created_at": "2026-10-22T05:54:07.000Z",
+        "display_text_range": [
+          0,
+          43
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-22T06:54:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113146862945579384"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 18,
+              "id": "2109375899070304256",
+              "start": 3,
+              "username": "woshijunji2778"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/zQ7dIeids5",
+              "end": 43,
+              "expanded_url": "https://x.com/woshijunji2778/status/2112760639647301907/video/1",
+              "media_key": "13_2112760605551788032",
+              "start": 20,
+              "url": "https://t.co/zQ7dIeids5"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113146862945579384",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "13_2112760605551788032"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 55
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112760639647301907",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @woshijunji2778: https://t.co/zQ7dIeids5"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2112760605551788032"
+          ]
+        },
+        "author_id": "2109375899070304256",
+        "conversation_id": "2112760639647301907",
+        "created_at": "2026-10-21T04:19:24.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-21T05:19:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112760639647301907"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/zQ7dIeids5",
+              "end": 23,
+              "expanded_url": "https://x.com/woshijunji2778/status/2112760639647301907/video/1",
+              "media_key": "13_2112760605551788032",
+              "start": 0,
+              "url": "https://t.co/zQ7dIeids5"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112760639647301907",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "13_2112760605551788032"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 124,
+          "impression_count": 53977,
+          "like_count": 831,
+          "quote_count": 7,
+          "reply_count": 19,
+          "retweet_count": 55
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/zQ7dIeids5"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-03-27T17:27:10.000Z",
+        "description": "世界还有很多值得我们逃避的东西。",
+        "id": "1243590342911410176",
+        "is_identity_verified": false,
+        "location": "可以躲起来的软软的地方",
+        "most_recent_tweet_id": "2113146862945579384",
+        "name": "饼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1243590342911410176/1762679177",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043756949473497088/uBMN18oS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1016,
+          "following_count": 1441,
+          "like_count": 70265,
+          "listed_count": 0,
+          "media_count": 130,
+          "tweet_count": 4793
+        },
+        "url": "",
+        "username": "bing2000100830",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-11T20:21:19.000Z",
+        "description": "Libertarian Socialism（自由意志社会主义者）\n友LGBTQIA+🏳️‍🌈🏳️‍⚧️ 也欢迎各位ally！",
+        "id": "2109375899070304256",
+        "is_identity_verified": false,
+        "location": "不存在的乌托邦",
+        "most_recent_tweet_id": "2113145188361396516",
+        "name": "全家都爱搞中表🏳️‍🌈",
+        "pinned_tweet_id": "2110181569910669671",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2110165904155877376/p8XIrvLo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 93,
+          "following_count": 79,
+          "like_count": 12,
+          "listed_count": 0,
+          "media_count": 16,
+          "tweet_count": 81
+        },
+        "url": "",
+        "username": "woshijunji2778",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

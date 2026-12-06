@@ -1,0 +1,444 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2050443365313916928"
+      ],
+      "media_source_tweet_id": [
+        "2050443416614416751"
+      ]
+    },
+    "author_id": "1243590342911410176",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+          "id": "1557696888568045569",
+          "name": "Food & Beverage Business"
+        }
+      }
+    ],
+    "conversation_id": "2121962259912212980",
+    "created_at": "2026-11-15T13:43:21.000Z",
+    "display_text_range": [
+      0,
+      66
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-15T14:43:21.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121962259912212980"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1481133837669351426",
+          "start": 3,
+          "username": "ishyuniin"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/sHteEyWOWa",
+          "end": 66,
+          "expanded_url": "https://x.com/cherryreactions/status/2050443416614416751/video/1",
+          "media_key": "13_2050443365313916928",
+          "start": 43,
+          "url": "https://t.co/sHteEyWOWa"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121962259912212980",
+    "lang": "es",
+    "media_metadata": [
+      {
+        "media_key": "13_2050443365313916928"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 2683
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121887065461633332",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @ishyuniin: todos ahora que ao3 volvió  https://t.co/sHteEyWOWa"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 6110,
+        "height": 960,
+        "media_key": "13_2050443365313916928",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2050443365313916928/img/b8WdUtLuruwo38Vp.jpg",
+        "public_metrics": {
+          "view_count": 4962669
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 8768000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2050443365313916928/vid/avc1/960x960/v4vEd0JiuskK-F6O.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2050443365313916928/pl/W8FTlXfszE_Ai-N2.m3u8"
+          },
+          {
+            "bit_rate": 432000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2050443365313916928/vid/avc1/320x320/Q3VKOpHx3hjYDUkS.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2050443365313916928/vid/avc1/540x540/ZEZHQXtPsOL7qfds.mp4"
+          },
+          {
+            "bit_rate": 1280000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2050443365313916928/vid/avc1/720x720/aeo7_5jslPyv3uNc.mp4"
+          }
+        ],
+        "width": 960
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2050443365313916928"
+          ],
+          "media_source_tweet_id": [
+            "2050443416614416751"
+          ]
+        },
+        "author_id": "1243590342911410176",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2121962259912212980",
+        "created_at": "2026-11-15T13:43:21.000Z",
+        "display_text_range": [
+          0,
+          66
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-15T14:43:21.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121962259912212980"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1481133837669351426",
+              "start": 3,
+              "username": "ishyuniin"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/sHteEyWOWa",
+              "end": 66,
+              "expanded_url": "https://x.com/cherryreactions/status/2050443416614416751/video/1",
+              "media_key": "13_2050443365313916928",
+              "start": 43,
+              "url": "https://t.co/sHteEyWOWa"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121962259912212980",
+        "lang": "es",
+        "media_metadata": [
+          {
+            "media_key": "13_2050443365313916928"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 2683
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121887065461633332",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @ishyuniin: todos ahora que ao3 volvió  https://t.co/sHteEyWOWa"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2050443365313916928"
+          ],
+          "media_source_tweet_id": [
+            "2050443416614416751"
+          ]
+        },
+        "author_id": "1481133837669351426",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2121887065461633332",
+        "created_at": "2026-11-15T08:44:33.000Z",
+        "display_text_range": [
+          0,
+          51
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-15T09:44:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121887065461633332"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/sHteEyWOWa",
+              "end": 51,
+              "expanded_url": "https://x.com/cherryreactions/status/2050443416614416751/video/1",
+              "media_key": "13_2050443365313916928",
+              "start": 28,
+              "url": "https://t.co/sHteEyWOWa"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121887065461633332",
+        "lang": "es",
+        "media_metadata": [
+          {
+            "media_key": "13_2050443365313916928"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 218,
+          "impression_count": 43423,
+          "like_count": 9725,
+          "quote_count": 33,
+          "reply_count": 9,
+          "retweet_count": 2683
+        },
+        "reply_settings": "everyone",
+        "text": "todos ahora que ao3 volvió  https://t.co/sHteEyWOWa"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2050443365313916928"
+          ]
+        },
+        "author_id": "1354193324471701508",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1489535366646222853",
+              "name": "Restaurant industry"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1563172216375615490",
+              "name": "Buffets"
+            }
+          },
+          {
+            "domain": {
+              "description": "Topics about food, like Donuts or Brunch",
+              "id": "152",
+              "name": "Food"
+            },
+            "entity": {
+              "id": "1563172216375615490",
+              "name": "Buffets"
+            }
+          }
+        ],
+        "conversation_id": "2050443416614416751",
+        "created_at": "2026-05-02T05:13:00.000Z",
+        "display_text_range": [
+          0,
+          100
+        ],
+        "edit_controls": {
+          "editable_until": "2026-05-02T06:13:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2050443416614416751"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/Z6rPz0cpul",
+              "end": 124,
+              "expanded_url": "https://x.com/cherryreactions/status/2050443416614416751/video/1",
+              "media_key": "13_2050443365313916928",
+              "start": 101,
+              "url": "https://t.co/Z6rPz0cpul"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2050443416614416751",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "13_2050443365313916928"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 8782,
+          "impression_count": 6341331,
+          "like_count": 7827,
+          "quote_count": 187,
+          "reply_count": 19,
+          "retweet_count": 808
+        },
+        "reply_settings": "everyone",
+        "text": "people at a buffet/food court grabbing all the crab legs quickly “we were hungry ASF” reaction video https://t.co/Z6rPz0cpul"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-03-27T17:27:10.000Z",
+        "description": "世界还有很多值得我们逃避的东西。",
+        "id": "1243590342911410176",
+        "is_identity_verified": false,
+        "location": "可以躲起来的软软的地方",
+        "most_recent_tweet_id": "2121962259912212980",
+        "name": "饼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1243590342911410176/1762679177",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043756949473497088/uBMN18oS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1041,
+          "following_count": 1472,
+          "like_count": 75026,
+          "listed_count": 1,
+          "media_count": 133,
+          "tweet_count": 5314
+        },
+        "url": "",
+        "username": "bing2000100830",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-01-12T05:20:08.000Z",
+        "description": "ponele que diga yoshikaru hasta la muerte",
+        "id": "1481133837669351426",
+        "is_identity_verified": false,
+        "location": "skz ᢉ𐭩",
+        "most_recent_tweet_id": "2121888464010412118",
+        "name": "arii",
+        "pinned_tweet_id": "1822387109438648586",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1481133837669351426/1788067431",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2120819109717839872/R6uZS8l9_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2282,
+          "following_count": 710,
+          "like_count": 92367,
+          "listed_count": 4,
+          "media_count": 3726,
+          "tweet_count": 17629
+        },
+        "url": "",
+        "username": "ishyuniin",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

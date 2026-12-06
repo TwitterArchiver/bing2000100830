@@ -1,0 +1,223 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1243590342911410176",
+    "conversation_id": "2125967533874545030",
+    "created_at": "2026-11-26T16:40:15.000Z",
+    "display_text_range": [
+      11,
+      12
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-26T17:40:15.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125993043446907061"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1816148552764252169",
+          "start": 0,
+          "username": "chedis1qu"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125993043446907061",
+    "in_reply_to_user_id": "1816148552764252169",
+    "lang": "qme",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125967533874545030",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@chedis1qu 😢"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1243590342911410176",
+        "conversation_id": "2125967533874545030",
+        "created_at": "2026-11-26T16:40:15.000Z",
+        "display_text_range": [
+          11,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T17:40:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125993043446907061"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1816148552764252169",
+              "start": 0,
+              "username": "chedis1qu"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125993043446907061",
+        "in_reply_to_user_id": "1816148552764252169",
+        "lang": "qme",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125967533874545030",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@chedis1qu 😢"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1816148552764252169",
+        "conversation_id": "2125967533874545030",
+        "created_at": "2026-11-26T14:58:53.000Z",
+        "display_text_range": [
+          0,
+          7
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T15:58:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125967533874545030"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/utu_qaq/status…",
+              "end": 31,
+              "expanded_url": "https://twitter.com/utu_qaq/status/2125941934388904317",
+              "start": 8,
+              "url": "https://t.co/ztDTJ82vGJ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125967533874545030",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 161,
+          "like_count": 7,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125941934388904317",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "随你愿了 混蛋 https://t.co/ztDTJ82vGJ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-03-27T17:27:10.000Z",
+        "description": "世界还有很多值得我们逃避的东西",
+        "id": "1243590342911410176",
+        "is_identity_verified": false,
+        "location": "加利福尼亚",
+        "most_recent_tweet_id": "2125993043446907061",
+        "name": "饼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1243590342911410176/1762679177",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043756949473497088/uBMN18oS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1074,
+          "following_count": 1525,
+          "like_count": 78552,
+          "listed_count": 2,
+          "media_count": 136,
+          "tweet_count": 5605
+        },
+        "url": "",
+        "username": "bing2000100830",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2024-07-24T16:29:11.000Z",
+        "description": "谁的客体小a？",
+        "id": "1816148552764252169",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2125987135480316234",
+        "name": "正在重生……",
+        "pinned_tweet_id": "2120933146669851081",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1816148552764252169/1783398007",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2092822203691937792/eDv-Evrp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1017,
+          "following_count": 894,
+          "like_count": 30890,
+          "listed_count": 3,
+          "media_count": 646,
+          "tweet_count": 14085
+        },
+        "url": "",
+        "username": "chedis1qu",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

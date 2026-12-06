@@ -1,0 +1,244 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1243590342911410176",
+    "conversation_id": "2125609249854378198",
+    "created_at": "2026-11-25T15:26:36.000Z",
+    "display_text_range": [
+      10,
+      12
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-25T16:26:36.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125612123275644944"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "2098600331265683456",
+          "start": 0,
+          "username": "_ropuris"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125612123275644944",
+    "in_reply_to_user_id": "2098600331265683456",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125609249854378198",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@_ropuris 好耶"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 368,
+        "media_key": "3_2125609240203329536",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX-uV42bgAAgeu7.jpg",
+        "width": 382
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1243590342911410176",
+        "conversation_id": "2125609249854378198",
+        "created_at": "2026-11-25T15:26:36.000Z",
+        "display_text_range": [
+          10,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T16:26:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125612123275644944"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "2098600331265683456",
+              "start": 0,
+              "username": "_ropuris"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125612123275644944",
+        "in_reply_to_user_id": "2098600331265683456",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125609249854378198",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@_ropuris 好耶"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125609240203329536"
+          ]
+        },
+        "author_id": "2098600331265683456",
+        "conversation_id": "2125609249854378198",
+        "created_at": "2026-11-25T15:15:11.000Z",
+        "display_text_range": [
+          0,
+          5
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T16:15:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125609249854378198"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/JVmiq2bWPh",
+              "end": 29,
+              "expanded_url": "https://x.com/_ropuris/status/2125609249854378198/photo/1",
+              "media_key": "3_2125609240203329536",
+              "start": 6,
+              "url": "https://t.co/JVmiq2bWPh"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125609249854378198",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2125609240203329536"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 5,
+          "like_count": 3,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "你想我了吗 https://t.co/JVmiq2bWPh"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-03-27T17:27:10.000Z",
+        "description": "世界还有很多值得我们逃避的东西",
+        "id": "1243590342911410176",
+        "is_identity_verified": false,
+        "location": "加利福尼亚",
+        "most_recent_tweet_id": "2125612123275644944",
+        "name": "饼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1243590342911410176/1762679177",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043756949473497088/uBMN18oS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1066,
+          "following_count": 1515,
+          "like_count": 78103,
+          "listed_count": 2,
+          "media_count": 136,
+          "tweet_count": 5577
+        },
+        "url": "",
+        "username": "bing2000100830",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-12T02:32:34.000Z",
+        "description": "|| 20↑ || ロプ四代目 || 互 Fo 大欢迎 || 兴趣转型中 || 前世记忆恢复中 || #まのさば  ||",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 56,
+                "start": 51,
+                "tag": "まのさば"
+              }
+            ]
+          }
+        },
+        "id": "2098600331265683456",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2125609546760749405",
+        "name": "ロプ",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2098600331265683456/1789180712",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111729923467710464/8Z_dEE1S_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 116,
+          "following_count": 132,
+          "like_count": 108,
+          "listed_count": 0,
+          "media_count": 17,
+          "tweet_count": 292
+        },
+        "url": "",
+        "username": "_ropuris",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,203 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1243590342911410176",
+    "conversation_id": "2128002720019980319",
+    "created_at": "2026-12-02T05:45:59.000Z",
+    "display_text_range": [
+      0,
+      132
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-02T06:45:59.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2128002720019980319"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1998490209533722624",
+          "start": 3,
+          "username": "Riva_limon"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128002720019980319",
+    "lang": "ru",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 2655
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127705595465593237",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Riva_limon: я когда зарегалась в твиттере ощущала себя как будто перехожу в новую школу где все друг друга знают а я как лохушка"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1243590342911410176",
+        "conversation_id": "2128002720019980319",
+        "created_at": "2026-12-02T05:45:59.000Z",
+        "display_text_range": [
+          0,
+          132
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-02T06:45:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128002720019980319"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1998490209533722624",
+              "start": 3,
+              "username": "Riva_limon"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128002720019980319",
+        "lang": "ru",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 2655
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127705595465593237",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Riva_limon: я когда зарегалась в твиттере ощущала себя как будто перехожу в новую школу где все друг друга знают а я как лохушка"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1998490209533722624",
+        "conversation_id": "2127705595465593237",
+        "created_at": "2026-12-01T10:05:19.000Z",
+        "display_text_range": [
+          0,
+          116
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-01T11:05:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127705595465593237"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2127705595465593237",
+        "lang": "ru",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 101,
+          "impression_count": 75879,
+          "like_count": 11089,
+          "quote_count": 24,
+          "reply_count": 76,
+          "retweet_count": 2655
+        },
+        "reply_settings": "everyone",
+        "text": "я когда зарегалась в твиттере ощущала себя как будто перехожу в новую школу где все друг друга знают а я как лохушка"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-03-27T17:27:10.000Z",
+        "description": "世界还有很多值得我们逃避的东西",
+        "id": "1243590342911410176",
+        "is_identity_verified": false,
+        "location": "Northeast Asisa",
+        "most_recent_tweet_id": "2128002720019980319",
+        "name": "饼",
+        "pinned_tweet_id": "2126034069511442610",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1243590342911410176/1762679177",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043756949473497088/uBMN18oS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1115,
+          "following_count": 1565,
+          "like_count": 81011,
+          "listed_count": 2,
+          "media_count": 139,
+          "tweet_count": 5793
+        },
+        "url": "",
+        "username": "bing2000100830",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-12-09T20:29:40.000Z",
+        "description": "дунула дунула дунула\n16 y.o.\nINTP",
+        "id": "1998490209533722624",
+        "is_identity_verified": false,
+        "location": "гавгав",
+        "most_recent_tweet_id": "2127886735564800504",
+        "name": "хикка Риvva",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1998490209533722624/1795741510",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2126118793105588224/3uImK-AI_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 78,
+          "following_count": 44,
+          "like_count": 1609,
+          "listed_count": 0,
+          "media_count": 3,
+          "tweet_count": 193
+        },
+        "url": "",
+        "username": "Riva_limon",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

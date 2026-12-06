@@ -1,0 +1,297 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2117705344596021249"
+      ],
+      "media_source_tweet_id": [
+        "2117705354465136768"
+      ]
+    },
+    "author_id": "1243590342911410176",
+    "conversation_id": "2117739644377014618",
+    "created_at": "2026-11-03T22:04:11.000Z",
+    "display_text_range": [
+      0,
+      35
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-03T23:04:11.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2117739644377014618"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "2033580707012845569",
+          "start": 3,
+          "username": "amiacr"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/CvwdUhs72u",
+          "end": 35,
+          "expanded_url": "https://x.com/amiacr/status/2117705354465136768/photo/1",
+          "media_key": "3_2117705344596021249",
+          "start": 12,
+          "url": "https://t.co/CvwdUhs72u"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117739644377014618",
+    "lang": "zxx",
+    "media_metadata": [
+      {
+        "media_key": "3_2117705344596021249"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 68
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117705354465136768",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @amiacr: https://t.co/CvwdUhs72u"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1340,
+        "media_key": "3_2117705344596021249",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWOZynOXkAEU_AD.jpg",
+        "width": 1199
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2117705344596021249"
+          ],
+          "media_source_tweet_id": [
+            "2117705354465136768"
+          ]
+        },
+        "author_id": "1243590342911410176",
+        "conversation_id": "2117739644377014618",
+        "created_at": "2026-11-03T22:04:11.000Z",
+        "display_text_range": [
+          0,
+          35
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-03T23:04:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117739644377014618"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "2033580707012845569",
+              "start": 3,
+              "username": "amiacr"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/CvwdUhs72u",
+              "end": 35,
+              "expanded_url": "https://x.com/amiacr/status/2117705354465136768/photo/1",
+              "media_key": "3_2117705344596021249",
+              "start": 12,
+              "url": "https://t.co/CvwdUhs72u"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117739644377014618",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2117705344596021249"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 68
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117705354465136768",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @amiacr: https://t.co/CvwdUhs72u"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2117705344596021249"
+          ]
+        },
+        "author_id": "2033580707012845569",
+        "conversation_id": "2117705354465136768",
+        "created_at": "2026-11-03T19:47:56.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-03T20:47:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117705354465136768"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/CvwdUhs72u",
+              "end": 23,
+              "expanded_url": "https://x.com/amiacr/status/2117705354465136768/photo/1",
+              "media_key": "3_2117705344596021249",
+              "start": 0,
+              "url": "https://t.co/CvwdUhs72u"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117705354465136768",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2117705344596021249"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 8,
+          "impression_count": 1050,
+          "like_count": 167,
+          "quote_count": 1,
+          "reply_count": 2,
+          "retweet_count": 68
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/CvwdUhs72u"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-03-27T17:27:10.000Z",
+        "description": "世界还有很多值得我们逃避的东西。",
+        "id": "1243590342911410176",
+        "is_identity_verified": false,
+        "location": "可以躲起来的软软的地方",
+        "most_recent_tweet_id": "2117739644377014618",
+        "name": "饼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1243590342911410176/1762679177",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043756949473497088/uBMN18oS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1017,
+          "following_count": 1448,
+          "like_count": 72475,
+          "listed_count": 0,
+          "media_count": 131,
+          "tweet_count": 5049
+        },
+        "url": "",
+        "username": "bing2000100830",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-03-16T16:27:50.000Z",
+        "description": "⠀ ⠀ ⋆⟢ ⠀#暁山瑞希 oshi. ✦ ݁˖ 󠀠 󠀠ᛝ 󠀠 irl ame-chan † #everythingtwt #地雷系",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 13,
+                "start": 8,
+                "tag": "暁山瑞希"
+              },
+              {
+                "end": 61,
+                "start": 47,
+                "tag": "everythingtwt"
+              },
+              {
+                "end": 66,
+                "start": 62,
+                "tag": "地雷系"
+              }
+            ]
+          }
+        },
+        "id": "2033580707012845569",
+        "is_identity_verified": false,
+        "location": "󠁩 󠁩 22 ⏖ she | tr/eng",
+        "most_recent_tweet_id": "2117718094189904040",
+        "name": "mɑdeline ❤︎",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2033580707012845569/1789840338",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101368700083253248/FUG5_XNY_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 632,
+          "following_count": 606,
+          "like_count": 14094,
+          "listed_count": 3,
+          "media_count": 374,
+          "tweet_count": 5466
+        },
+        "url": "",
+        "username": "amiacr",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

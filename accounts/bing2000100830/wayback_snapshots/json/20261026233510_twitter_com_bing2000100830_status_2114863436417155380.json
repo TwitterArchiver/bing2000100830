@@ -1,0 +1,202 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1243590342911410176",
+    "conversation_id": "2114863436417155380",
+    "created_at": "2026-10-26T23:35:10.000Z",
+    "display_text_range": [
+      0,
+      59
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-27T00:35:10.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114863436417155380"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "38880890",
+          "start": 3,
+          "username": "kakutyou"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114863436417155380",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1966
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114230170663989679",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @kakutyou: おしっこがまんの性癖はわかるんだけど、身体に良くないから無理にがまんせずに漏らしててほしい"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1243590342911410176",
+        "conversation_id": "2114863436417155380",
+        "created_at": "2026-10-26T23:35:10.000Z",
+        "display_text_range": [
+          0,
+          59
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-27T00:35:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114863436417155380"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "38880890",
+              "start": 3,
+              "username": "kakutyou"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114863436417155380",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1966
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114230170663989679",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @kakutyou: おしっこがまんの性癖はわかるんだけど、身体に良くないから無理にがまんせずに漏らしててほしい"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "38880890",
+        "conversation_id": "2114230170663989679",
+        "created_at": "2026-10-25T05:38:47.000Z",
+        "display_text_range": [
+          0,
+          45
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-25T06:38:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114230170663989679"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2114230170663989679",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1488,
+          "impression_count": 854099,
+          "like_count": 39065,
+          "quote_count": 287,
+          "reply_count": 37,
+          "retweet_count": 1966
+        },
+        "reply_settings": "everyone",
+        "text": "おしっこがまんの性癖はわかるんだけど、身体に良くないから無理にがまんせずに漏らしててほしい"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-03-27T17:27:10.000Z",
+        "description": "世界还有很多值得我们逃避的东西。",
+        "id": "1243590342911410176",
+        "is_identity_verified": false,
+        "location": "可以躲起来的软软的地方",
+        "most_recent_tweet_id": "2114863436417155380",
+        "name": "饼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1243590342911410176/1762679177",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043756949473497088/uBMN18oS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1014,
+          "following_count": 1448,
+          "like_count": 71065,
+          "listed_count": 0,
+          "media_count": 131,
+          "tweet_count": 4883
+        },
+        "url": "",
+        "username": "bing2000100830",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2009-05-09T16:29:17.000Z",
+        "description": "上行結腸癌からのリンパ節と肝転移\n2024年7月時点での予後は中央値30ヶ月らしい",
+        "id": "38880890",
+        "is_identity_verified": false,
+        "location": "流刑民が流される流刑地",
+        "most_recent_tweet_id": "2114389250997440890",
+        "name": "y",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1891143686546935808/2PiLt39I_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 104,
+          "following_count": 348,
+          "like_count": 5005,
+          "listed_count": 2,
+          "media_count": 1292,
+          "tweet_count": 17724
+        },
+        "url": "",
+        "username": "kakutyou",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

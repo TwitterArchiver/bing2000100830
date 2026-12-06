@@ -1,0 +1,504 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "7_931606104441794560"
+      ],
+      "media_source_tweet_id": [
+        "931606600049098752"
+      ]
+    },
+    "author_id": "1243590342911410176",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Named people in the world like Nelson Mandela",
+          "id": "10",
+          "name": "Person"
+        },
+        "entity": {
+          "description": "Lil Peep",
+          "id": "931123878335676417",
+          "name": "Lil Peep"
+        }
+      },
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+          "id": "1557696802391859201",
+          "name": "Entertainment & Leisure Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "A musician in the world, like Adele or Bob Dylan",
+          "id": "54",
+          "name": "Musician"
+        },
+        "entity": {
+          "description": "Lil Peep",
+          "id": "931123878335676417",
+          "name": "Lil Peep"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Hip-Hop/Rap",
+          "id": "810937888334487552",
+          "name": "Rap"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Music and radio",
+          "id": "847524658970636288",
+          "name": "Music"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Lil Peep",
+          "id": "931123878335676417",
+          "name": "Lil Peep"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1291184917221535744",
+          "name": "Hip hop"
+        }
+      }
+    ],
+    "conversation_id": "2118584197795434983",
+    "created_at": "2026-11-06T06:00:08.000Z",
+    "display_text_range": [
+      0,
+      97
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-06T07:00:08.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2118584197795434983"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "871958619218214914",
+          "start": 3,
+          "username": "hopepics7"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/UjaJTM9FyF",
+          "end": 97,
+          "expanded_url": "https://x.com/7pxcs/status/931606600049098752/video/1",
+          "media_key": "7_931606104441794560",
+          "start": 74,
+          "url": "https://t.co/UjaJTM9FyF"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118584197795434983",
+    "lang": "pt",
+    "media_metadata": [
+      {
+        "media_key": "7_931606104441794560"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 20
+    },
+    "referenced_tweets": [
+      {
+        "id": "931606600049098752",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @hopepics7: Vídeo do Lil Peep usando seus \"Xanax\" horas antes da morte https://t.co/UjaJTM9FyF"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 47033,
+        "height": 360,
+        "media_key": "7_931606104441794560",
+        "preview_image_url": "https://pbs.twimg.com/ext_tw_video_thumb/931606104441794560/pu/img/cHdRO3QrAIwujmGn.jpg",
+        "public_metrics": {
+          "view_count": 3065
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/931606104441794560/pu/vid/640x360/oxu9YWBgwMTOfHs3.mp4"
+          },
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/931606104441794560/pu/vid/320x180/QvJnZChmTEdQo_Hr.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/ext_tw_video/931606104441794560/pu/pl/pjpC5yrhS27oK-HS.m3u8"
+          }
+        ],
+        "width": 640
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "7_931606104441794560"
+          ],
+          "media_source_tweet_id": [
+            "931606600049098752"
+          ]
+        },
+        "author_id": "1243590342911410176",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "description": "Lil Peep",
+              "id": "931123878335676417",
+              "name": "Lil Peep"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A musician in the world, like Adele or Bob Dylan",
+              "id": "54",
+              "name": "Musician"
+            },
+            "entity": {
+              "description": "Lil Peep",
+              "id": "931123878335676417",
+              "name": "Lil Peep"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Hip-Hop/Rap",
+              "id": "810937888334487552",
+              "name": "Rap"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Music and radio",
+              "id": "847524658970636288",
+              "name": "Music"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Lil Peep",
+              "id": "931123878335676417",
+              "name": "Lil Peep"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1291184917221535744",
+              "name": "Hip hop"
+            }
+          }
+        ],
+        "conversation_id": "2118584197795434983",
+        "created_at": "2026-11-06T06:00:08.000Z",
+        "display_text_range": [
+          0,
+          97
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-06T07:00:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118584197795434983"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "871958619218214914",
+              "start": 3,
+              "username": "hopepics7"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/UjaJTM9FyF",
+              "end": 97,
+              "expanded_url": "https://x.com/7pxcs/status/931606600049098752/video/1",
+              "media_key": "7_931606104441794560",
+              "start": 74,
+              "url": "https://t.co/UjaJTM9FyF"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118584197795434983",
+        "lang": "pt",
+        "media_metadata": [
+          {
+            "media_key": "7_931606104441794560"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 20
+        },
+        "referenced_tweets": [
+          {
+            "id": "931606600049098752",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @hopepics7: Vídeo do Lil Peep usando seus \"Xanax\" horas antes da morte https://t.co/UjaJTM9FyF"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "7_931606104441794560"
+          ]
+        },
+        "author_id": "871958619218214914",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "description": "Lil Peep",
+              "id": "931123878335676417",
+              "name": "Lil Peep"
+            }
+          },
+          {
+            "domain": {
+              "description": "A musician in the world, like Adele or Bob Dylan",
+              "id": "54",
+              "name": "Musician"
+            },
+            "entity": {
+              "description": "Lil Peep",
+              "id": "931123878335676417",
+              "name": "Lil Peep"
+            }
+          }
+        ],
+        "conversation_id": "931606600049098752",
+        "created_at": "2017-11-17T19:34:56.000Z",
+        "display_text_range": [
+          0,
+          58
+        ],
+        "edit_controls": {
+          "editable_until": "2017-11-17T20:04:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "931606600049098752"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/UjaJTM9FyF",
+              "end": 82,
+              "expanded_url": "https://x.com/7pxcs/status/931606600049098752/video/1",
+              "media_key": "7_931606104441794560",
+              "start": 59,
+              "url": "https://t.co/UjaJTM9FyF"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "931606600049098752",
+        "lang": "pt",
+        "media_metadata": [
+          {
+            "media_key": "7_931606104441794560"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 57,
+          "quote_count": 3,
+          "reply_count": 0,
+          "retweet_count": 20
+        },
+        "reply_settings": "everyone",
+        "text": "Vídeo do Lil Peep usando seus \"Xanax\" horas antes da morte https://t.co/UjaJTM9FyF"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-03-27T17:27:10.000Z",
+        "description": "世界还有很多值得我们逃避的东西。",
+        "id": "1243590342911410176",
+        "is_identity_verified": false,
+        "location": "可以躲起来的软软的地方",
+        "most_recent_tweet_id": "2118584197795434983",
+        "name": "饼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1243590342911410176/1762679177",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043756949473497088/uBMN18oS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1018,
+          "following_count": 1452,
+          "like_count": 73192,
+          "listed_count": 0,
+          "media_count": 131,
+          "tweet_count": 5136
+        },
+        "url": "",
+        "username": "bing2000100830",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2017-06-06T05:15:09.000Z",
+        "description": ".",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "instagram.com",
+                "end": 23,
+                "expanded_url": "http://www.instagram.com",
+                "start": 0,
+                "url": "https://t.co/t5F7G5DJfP"
+              }
+            ]
+          }
+        },
+        "id": "871958619218214914",
+        "is_identity_verified": false,
+        "location": ".",
+        "most_recent_tweet_id": "2100366352196206835",
+        "name": "Hope Pics",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2070095799048921088/Y0h17sok_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9285,
+          "following_count": 45,
+          "like_count": 410,
+          "listed_count": 9,
+          "media_count": 3956,
+          "tweet_count": 5485
+        },
+        "url": "https://t.co/t5F7G5DJfP",
+        "username": "hopepics7",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

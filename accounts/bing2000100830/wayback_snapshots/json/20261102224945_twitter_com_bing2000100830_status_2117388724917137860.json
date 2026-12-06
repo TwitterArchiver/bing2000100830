@@ -1,0 +1,304 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2117161754644131841"
+      ],
+      "media_source_tweet_id": [
+        "2117161884118143364"
+      ]
+    },
+    "author_id": "1243590342911410176",
+    "conversation_id": "2117388724917137860",
+    "created_at": "2026-11-02T22:49:45.000Z",
+    "display_text_range": [
+      0,
+      79
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-02T23:49:45.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2117388724917137860"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1916588501744644096",
+          "start": 3,
+          "username": "sammycore333"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/0QQMBgZrFY",
+          "end": 79,
+          "expanded_url": "https://x.com/sammycore333/status/2117161884118143364/photo/1",
+          "media_key": "3_2117161754644131841",
+          "start": 56,
+          "url": "https://t.co/0QQMBgZrFY"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117388724917137860",
+    "lang": "en",
+    "media_metadata": [
+      {
+        "media_key": "3_2117161754644131841"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 3877
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117161884118143364",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @sammycore333: i forgot i made this like 2 years ago https://t.co/0QQMBgZrFY"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 464,
+        "media_key": "3_2117161754644131841",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWGrZg2bMAEOwnr.png",
+        "width": 500
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2117161754644131841"
+          ],
+          "media_source_tweet_id": [
+            "2117161884118143364"
+          ]
+        },
+        "author_id": "1243590342911410176",
+        "conversation_id": "2117388724917137860",
+        "created_at": "2026-11-02T22:49:45.000Z",
+        "display_text_range": [
+          0,
+          79
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-02T23:49:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117388724917137860"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1916588501744644096",
+              "start": 3,
+              "username": "sammycore333"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/0QQMBgZrFY",
+              "end": 79,
+              "expanded_url": "https://x.com/sammycore333/status/2117161884118143364/photo/1",
+              "media_key": "3_2117161754644131841",
+              "start": 56,
+              "url": "https://t.co/0QQMBgZrFY"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117388724917137860",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2117161754644131841"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 3877
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117161884118143364",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @sammycore333: i forgot i made this like 2 years ago https://t.co/0QQMBgZrFY"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2117161754644131841"
+          ]
+        },
+        "author_id": "1916588501744644096",
+        "conversation_id": "2117161884118143364",
+        "created_at": "2026-11-02T07:48:22.000Z",
+        "display_text_range": [
+          0,
+          37
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-02T08:48:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117161884118143364"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/0QQMBgZrFY",
+              "end": 61,
+              "expanded_url": "https://x.com/sammycore333/status/2117161884118143364/photo/1",
+              "media_key": "3_2117161754644131841",
+              "start": 38,
+              "url": "https://t.co/0QQMBgZrFY"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117161884118143364",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2117161754644131841"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1252,
+          "impression_count": 137798,
+          "like_count": 32360,
+          "quote_count": 32,
+          "reply_count": 38,
+          "retweet_count": 3877
+        },
+        "reply_settings": "everyone",
+        "text": "i forgot i made this like 2 years ago https://t.co/0QQMBgZrFY"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-03-27T17:27:10.000Z",
+        "description": "世界还有很多值得我们逃避的东西。",
+        "id": "1243590342911410176",
+        "is_identity_verified": false,
+        "location": "可以躲起来的软软的地方",
+        "most_recent_tweet_id": "2117388724917137860",
+        "name": "饼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1243590342911410176/1762679177",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043756949473497088/uBMN18oS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1014,
+          "following_count": 1445,
+          "like_count": 72282,
+          "listed_count": 0,
+          "media_count": 131,
+          "tweet_count": 5010
+        },
+        "url": "",
+        "username": "bing2000100830",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-04-27T20:21:33.000Z",
+        "description": "29 . she/her . artist & musician @maybein333 . 18+ NO MINORS . a girl that is kinda like a plushie dog thing . pfp by @eepyjiji . love, i love, i love you",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 44,
+                "start": 33,
+                "username": "maybein333"
+              },
+              {
+                "end": 127,
+                "start": 118,
+                "username": "eepyjiji"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "linktr.ee/sammycore333",
+                "end": 23,
+                "expanded_url": "https://linktr.ee/sammycore333",
+                "start": 0,
+                "url": "https://t.co/jtjXZvRGkY"
+              }
+            ]
+          }
+        },
+        "id": "1916588501744644096",
+        "is_identity_verified": false,
+        "location": "in your sock drawer",
+        "most_recent_tweet_id": "2117368407096213919",
+        "name": "just a girl",
+        "pinned_tweet_id": "2115951993898647581",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1916588501744644096/1793409953",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2098644926959624192/k-5QOOyY_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 17425,
+          "following_count": 396,
+          "like_count": 38356,
+          "listed_count": 26,
+          "media_count": 1461,
+          "tweet_count": 7793
+        },
+        "url": "https://t.co/jtjXZvRGkY",
+        "username": "sammycore333",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

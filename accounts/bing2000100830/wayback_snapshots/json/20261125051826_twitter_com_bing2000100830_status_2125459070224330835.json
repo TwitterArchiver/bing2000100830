@@ -1,0 +1,296 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2124743634528727040"
+      ],
+      "media_source_tweet_id": [
+        "2124743639339536864"
+      ]
+    },
+    "author_id": "1243590342911410176",
+    "conversation_id": "2125459070224330835",
+    "created_at": "2026-11-25T05:18:26.000Z",
+    "display_text_range": [
+      0,
+      43
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-25T06:18:26.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125459070224330835"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 18,
+          "id": "2112922734082887680",
+          "start": 3,
+          "username": "skeleton_10000"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/cuIc0CrM7b",
+          "end": 43,
+          "expanded_url": "https://x.com/skeleton_10000/status/2124743639339536864/photo/1",
+          "media_key": "3_2124743634528727040",
+          "start": 20,
+          "url": "https://t.co/cuIc0CrM7b"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125459070224330835",
+    "lang": "zxx",
+    "media_metadata": [
+      {
+        "media_key": "3_2124743634528727040"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 24
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124743639339536864",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @skeleton_10000: https://t.co/cuIc0CrM7b"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 785,
+        "media_key": "3_2124743634528727040",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXybFAbbcAA4Fdn.jpg",
+        "width": 1055
+      },
+      {
+        "height": 1129,
+        "media_key": "3_2124743634511929346",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXybFAXbIAIkl6L.jpg",
+        "width": 1117
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2124743634528727040"
+          ],
+          "media_source_tweet_id": [
+            "2124743639339536864"
+          ]
+        },
+        "author_id": "1243590342911410176",
+        "conversation_id": "2125459070224330835",
+        "created_at": "2026-11-25T05:18:26.000Z",
+        "display_text_range": [
+          0,
+          43
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T06:18:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125459070224330835"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 18,
+              "id": "2112922734082887680",
+              "start": 3,
+              "username": "skeleton_10000"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/cuIc0CrM7b",
+              "end": 43,
+              "expanded_url": "https://x.com/skeleton_10000/status/2124743639339536864/photo/1",
+              "media_key": "3_2124743634528727040",
+              "start": 20,
+              "url": "https://t.co/cuIc0CrM7b"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125459070224330835",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2124743634528727040"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 24
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124743639339536864",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @skeleton_10000: https://t.co/cuIc0CrM7b"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2124743634528727040",
+            "3_2124743634511929346"
+          ]
+        },
+        "author_id": "2112922734082887680",
+        "conversation_id": "2124743639339536864",
+        "created_at": "2026-11-23T05:55:34.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-23T06:55:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124743639339536864"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/cuIc0CrM7b",
+              "end": 23,
+              "expanded_url": "https://x.com/skeleton_10000/status/2124743639339536864/photo/1",
+              "media_key": "3_2124743634528727040",
+              "start": 0,
+              "url": "https://t.co/cuIc0CrM7b"
+            },
+            {
+              "display_url": "pic.x.com/cuIc0CrM7b",
+              "end": 23,
+              "expanded_url": "https://x.com/skeleton_10000/status/2124743639339536864/photo/2",
+              "media_key": "3_2124743634511929346",
+              "start": 0,
+              "url": "https://t.co/cuIc0CrM7b"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124743639339536864",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2124743634528727040"
+          },
+          {
+            "media_key": "3_2124743634511929346"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 4,
+          "impression_count": 476,
+          "like_count": 64,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 24
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/cuIc0CrM7b"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-03-27T17:27:10.000Z",
+        "description": "世界还有很多值得我们逃避的东西",
+        "id": "1243590342911410176",
+        "is_identity_verified": false,
+        "location": "加利福尼亚",
+        "most_recent_tweet_id": "2125459070224330835",
+        "name": "饼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1243590342911410176/1762679177",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043756949473497088/uBMN18oS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1064,
+          "following_count": 1509,
+          "like_count": 77771,
+          "listed_count": 2,
+          "media_count": 136,
+          "tweet_count": 5550
+        },
+        "url": "",
+        "username": "bing2000100830",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-21T15:05:06.000Z",
+        "description": "",
+        "id": "2112922734082887680",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2125430858777858190",
+        "name": "fíkill",
+        "pinned_tweet_id": "2112991812990407139",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2112922734082887680/1792635702",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2118358626935152640/pd6OIADt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 82,
+          "following_count": 91,
+          "like_count": 1641,
+          "listed_count": 0,
+          "media_count": 29,
+          "tweet_count": 995
+        },
+        "url": "",
+        "username": "skeleton_10000",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,325 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1243590342911410176",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Real world events. ",
+          "id": "29",
+          "name": "Events [Entity Service]"
+        },
+        "entity": {
+          "description": "conversation about black friday for all years.\n",
+          "id": "1298599848589983745",
+          "name": "Black Friday"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "conversation about black friday for all years.\n",
+          "id": "1298599848589983745",
+          "name": "Black Friday"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1436053202835689485",
+          "name": "Events"
+        }
+      }
+    ],
+    "conversation_id": "2126565675779170431",
+    "created_at": "2026-11-28T06:35:41.000Z",
+    "display_text_range": [
+      0,
+      61
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-28T07:35:41.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126565675779170431"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1074289445459906568",
+          "start": 3,
+          "username": "1800zooo"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126565675779170431",
+    "lang": "fr",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 168
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126307614250430800",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @1800zooo: les dealers devraient grv faire le black friday"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1243590342911410176",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "description": "conversation about black friday for all years.\n",
+              "id": "1298599848589983745",
+              "name": "Black Friday"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "conversation about black friday for all years.\n",
+              "id": "1298599848589983745",
+              "name": "Black Friday"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1436053202835689485",
+              "name": "Events"
+            }
+          }
+        ],
+        "conversation_id": "2126565675779170431",
+        "created_at": "2026-11-28T06:35:41.000Z",
+        "display_text_range": [
+          0,
+          61
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T07:35:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126565675779170431"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1074289445459906568",
+              "start": 3,
+              "username": "1800zooo"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126565675779170431",
+        "lang": "fr",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 168
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126307614250430800",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @1800zooo: les dealers devraient grv faire le black friday"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1074289445459906568",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "description": "conversation about black friday for all years.\n",
+              "id": "1298599848589983745",
+              "name": "Black Friday"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "conversation about black friday for all years.\n",
+              "id": "1298599848589983745",
+              "name": "Black Friday"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1436053202835689485",
+              "name": "Events"
+            }
+          }
+        ],
+        "conversation_id": "2126307614250430800",
+        "created_at": "2026-11-27T13:30:14.000Z",
+        "display_text_range": [
+          0,
+          47
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T14:30:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126307614250430800"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2126307614250430800",
+        "lang": "fr",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 9,
+          "impression_count": 13253,
+          "like_count": 1343,
+          "quote_count": 18,
+          "reply_count": 14,
+          "retweet_count": 168
+        },
+        "reply_settings": "everyone",
+        "text": "les dealers devraient grv faire le black friday"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-03-27T17:27:10.000Z",
+        "description": "世界还有很多值得我们逃避的东西",
+        "id": "1243590342911410176",
+        "is_identity_verified": false,
+        "location": "Northeast Asisa",
+        "most_recent_tweet_id": "2126565675779170431",
+        "name": "饼",
+        "pinned_tweet_id": "2126034069511442610",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1243590342911410176/1762679177",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043756949473497088/uBMN18oS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1101,
+          "following_count": 1555,
+          "like_count": 79811,
+          "listed_count": 2,
+          "media_count": 138,
+          "tweet_count": 5732
+        },
+        "url": "",
+        "username": "bing2000100830",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2018-12-16T13:05:37.000Z",
+        "description": "fuck l’état et netha(les contros aussi)1800loveuse weedloveuse clopeloveuse procrastinationloveuse hashtagloveuse et loveuse tt cour matcha hater @acabeillexile",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 160,
+                "start": 146,
+                "username": "acabeillexile"
+              }
+            ]
+          }
+        },
+        "id": "1074289445459906568",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2126503037749604466",
+        "name": "l’acabeille bzz bzz",
+        "pinned_tweet_id": "2097016717801042041",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1074289445459906568/1791658144",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2122713683461627904/E3DZ1RpG_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 321,
+          "following_count": 174,
+          "like_count": 12218,
+          "listed_count": 0,
+          "media_count": 268,
+          "tweet_count": 2970
+        },
+        "url": "",
+        "username": "1800zooo",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

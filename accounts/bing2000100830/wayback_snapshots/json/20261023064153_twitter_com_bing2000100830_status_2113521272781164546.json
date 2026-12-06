@@ -1,0 +1,276 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2113148358059864064"
+      ],
+      "media_source_tweet_id": [
+        "2113520546373681286"
+      ]
+    },
+    "author_id": "1243590342911410176",
+    "conversation_id": "2113521272781164546",
+    "created_at": "2026-10-23T06:41:53.000Z",
+    "display_text_range": [
+      0,
+      41
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-23T07:41:53.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2113521272781164546"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "2083431813159251968",
+          "start": 3,
+          "username": "Esdeath_core"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/Ru3jBzMRe3",
+          "end": 41,
+          "expanded_url": "https://x.com/Esdeath_core/status/2113520546373681286/photo/1",
+          "media_key": "3_2113148358059864064",
+          "start": 18,
+          "url": "https://t.co/Ru3jBzMRe3"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113521272781164546",
+    "lang": "zxx",
+    "media_metadata": [
+      {
+        "media_key": "3_2113148358059864064"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1
+    },
+    "referenced_tweets": [
+      {
+        "id": "2113520546373681286",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Esdeath_core: https://t.co/Ru3jBzMRe3"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1483,
+        "media_key": "3_2113148358059864064",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVNpPFfbsAAtcSJ.jpg",
+        "width": 1199
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2113148358059864064"
+          ],
+          "media_source_tweet_id": [
+            "2113520546373681286"
+          ]
+        },
+        "author_id": "1243590342911410176",
+        "conversation_id": "2113521272781164546",
+        "created_at": "2026-10-23T06:41:53.000Z",
+        "display_text_range": [
+          0,
+          41
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-23T07:41:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113521272781164546"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "2083431813159251968",
+              "start": 3,
+              "username": "Esdeath_core"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/Ru3jBzMRe3",
+              "end": 41,
+              "expanded_url": "https://x.com/Esdeath_core/status/2113520546373681286/photo/1",
+              "media_key": "3_2113148358059864064",
+              "start": 18,
+              "url": "https://t.co/Ru3jBzMRe3"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113521272781164546",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2113148358059864064"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113520546373681286",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Esdeath_core: https://t.co/Ru3jBzMRe3"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2113148358059864064"
+          ]
+        },
+        "author_id": "2083431813159251968",
+        "conversation_id": "2113520546373681286",
+        "created_at": "2026-10-23T06:39:00.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-23T07:39:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2113520546373681286"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/Ru3jBzMRe3",
+              "end": 23,
+              "expanded_url": "https://x.com/Esdeath_core/status/2113520546373681286/photo/1",
+              "media_key": "3_2113148358059864064",
+              "start": 0,
+              "url": "https://t.co/Ru3jBzMRe3"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113520546373681286",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2113148358059864064"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 9,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/Ru3jBzMRe3"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-03-27T17:27:10.000Z",
+        "description": "世界还有很多值得我们逃避的东西。",
+        "id": "1243590342911410176",
+        "is_identity_verified": false,
+        "location": "可以躲起来的软软的地方",
+        "most_recent_tweet_id": "2113521272781164546",
+        "name": "饼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1243590342911410176/1762679177",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043756949473497088/uBMN18oS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1013,
+          "following_count": 1442,
+          "like_count": 70403,
+          "listed_count": 0,
+          "media_count": 130,
+          "tweet_count": 4800
+        },
+        "url": "",
+        "username": "bing2000100830",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-01T05:58:11.000Z",
+        "description": "𓆩❄︎𓆪\nEmpire’s Strongest General ⚜︎ Ice Teigu Wielder •  ⚜︎ 「氷」",
+        "id": "2083431813159251968",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2113520546373681286",
+        "name": "⚜︎",
+        "pinned_tweet_id": "2084292316895019117",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2083431813159251968/1785564396",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2083432541722480641/Q3GUNij6_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2606,
+          "following_count": 577,
+          "like_count": 655,
+          "listed_count": 4,
+          "media_count": 772,
+          "tweet_count": 859
+        },
+        "url": "",
+        "username": "Esdeath_core",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

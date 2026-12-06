@@ -1,0 +1,231 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1243590342911410176",
+    "conversation_id": "2122015363370193089",
+    "created_at": "2026-11-15T17:14:22.000Z",
+    "display_text_range": [
+      0,
+      139
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-15T18:14:22.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122015363370193089"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 19,
+          "id": "1875562731241160704",
+          "start": 3,
+          "username": "tastesliekkevin"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122015363370193089",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1
+    },
+    "referenced_tweets": [
+      {
+        "id": "2009733944304947339",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @tastesliekkevin: if you hate on xiuxiu for this video i hate you so much theyre the best band ever and if you think thats a bad or odd…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1243590342911410176",
+        "conversation_id": "2122015363370193089",
+        "created_at": "2026-11-15T17:14:22.000Z",
+        "display_text_range": [
+          0,
+          139
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-15T18:14:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122015363370193089"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 19,
+              "id": "1875562731241160704",
+              "start": 3,
+              "username": "tastesliekkevin"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122015363370193089",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2009733944304947339",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @tastesliekkevin: if you hate on xiuxiu for this video i hate you so much theyre the best band ever and if you think thats a bad or odd…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1875562731241160704",
+        "conversation_id": "2009733944304947339",
+        "created_at": "2026-01-09T21:08:06.000Z",
+        "display_text_range": [
+          0,
+          141
+        ],
+        "edit_controls": {
+          "editable_until": "2026-01-09T22:08:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2009733944304947339"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/ThePublicFeed/…",
+              "end": 165,
+              "expanded_url": "https://twitter.com/ThePublicFeed/status/1855993740319510610",
+              "start": 142,
+              "url": "https://t.co/d38cethkp9"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2009733944304947339",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 271,
+          "like_count": 5,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "1855993740319510610",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "if you hate on xiuxiu for this video i hate you so much theyre the best band ever and if you think thats a bad or odd take to have i hate you https://t.co/d38cethkp9"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-03-27T17:27:10.000Z",
+        "description": "世界还有很多值得我们逃避的东西。",
+        "id": "1243590342911410176",
+        "is_identity_verified": false,
+        "location": "可以躲起来的软软的地方",
+        "most_recent_tweet_id": "2122015363370193089",
+        "name": "饼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1243590342911410176/1762679177",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043756949473497088/uBMN18oS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1043,
+          "following_count": 1472,
+          "like_count": 75081,
+          "listed_count": 1,
+          "media_count": 133,
+          "tweet_count": 5319
+        },
+        "url": "",
+        "username": "bing2000100830",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-01-04T15:20:00.000Z",
+        "description": "hoeish ass bitch",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "yungbarfsnawty.neocities.org",
+                "end": 23,
+                "expanded_url": "https://yungbarfsnawty.neocities.org/",
+                "start": 0,
+                "url": "https://t.co/fp6jTbar5u"
+              }
+            ]
+          }
+        },
+        "id": "1875562731241160704",
+        "is_identity_verified": false,
+        "location": "20 16+",
+        "most_recent_tweet_id": "2122003095865454818",
+        "name": "👾👻 hariBOO",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1875562731241160704/1794409901",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2121241085787676673/dNHJt9GC_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 486,
+          "following_count": 543,
+          "like_count": 160147,
+          "listed_count": 0,
+          "media_count": 2163,
+          "tweet_count": 15875
+        },
+        "url": "https://t.co/fp6jTbar5u",
+        "username": "tastesliekkevin",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

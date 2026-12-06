@@ -1,0 +1,311 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2124267428012023809"
+      ],
+      "media_source_tweet_id": [
+        "2124267438317449495"
+      ]
+    },
+    "author_id": "1243590342911410176",
+    "conversation_id": "2124345805582807542",
+    "created_at": "2026-11-22T03:34:43.000Z",
+    "display_text_range": [
+      0,
+      69
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-22T04:34:43.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124345805582807542"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1172740166546599937",
+          "start": 3,
+          "username": "ameisoffline"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/bL4Wosr8HG",
+          "end": 69,
+          "expanded_url": "https://x.com/ameisoffline/status/2124267438317449495/photo/1",
+          "media_key": "3_2124267428012023809",
+          "start": 46,
+          "url": "https://t.co/bL4Wosr8HG"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124345805582807542",
+    "lang": "en",
+    "media_metadata": [
+      {
+        "media_key": "3_2124267428012023809"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 43
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124267438317449495",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @ameisoffline: me when my oomfies interact https://t.co/bL4Wosr8HG"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 489,
+        "media_key": "3_2124267428012023809",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXrp-I6W4AETWWA.jpg",
+        "width": 735
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2124267428012023809"
+          ],
+          "media_source_tweet_id": [
+            "2124267438317449495"
+          ]
+        },
+        "author_id": "1243590342911410176",
+        "conversation_id": "2124345805582807542",
+        "created_at": "2026-11-22T03:34:43.000Z",
+        "display_text_range": [
+          0,
+          69
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T04:34:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124345805582807542"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1172740166546599937",
+              "start": 3,
+              "username": "ameisoffline"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/bL4Wosr8HG",
+              "end": 69,
+              "expanded_url": "https://x.com/ameisoffline/status/2124267438317449495/photo/1",
+              "media_key": "3_2124267428012023809",
+              "start": 46,
+              "url": "https://t.co/bL4Wosr8HG"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124345805582807542",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2124267428012023809"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 43
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124267438317449495",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @ameisoffline: me when my oomfies interact https://t.co/bL4Wosr8HG"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2124267428012023809"
+          ]
+        },
+        "author_id": "1172740166546599937",
+        "conversation_id": "2124267438317449495",
+        "created_at": "2026-11-21T22:23:18.000Z",
+        "display_text_range": [
+          0,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T23:23:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124267438317449495"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/bL4Wosr8HG",
+              "end": 51,
+              "expanded_url": "https://x.com/ameisoffline/status/2124267438317449495/photo/1",
+              "media_key": "3_2124267428012023809",
+              "start": 28,
+              "url": "https://t.co/bL4Wosr8HG"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124267438317449495",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2124267428012023809"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 20,
+          "impression_count": 1709,
+          "like_count": 294,
+          "quote_count": 1,
+          "reply_count": 1,
+          "retweet_count": 43
+        },
+        "reply_settings": "everyone",
+        "text": "me when my oomfies interact https://t.co/bL4Wosr8HG"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-03-27T17:27:10.000Z",
+        "description": "世界还有很多值得我们逃避的东西",
+        "id": "1243590342911410176",
+        "is_identity_verified": false,
+        "location": "加利福尼亚",
+        "most_recent_tweet_id": "2124345805582807542",
+        "name": "饼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1243590342911410176/1762679177",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043756949473497088/uBMN18oS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1054,
+          "following_count": 1489,
+          "like_count": 76489,
+          "listed_count": 1,
+          "media_count": 136,
+          "tweet_count": 5466
+        },
+        "url": "",
+        "username": "bing2000100830",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2019-09-14T05:13:47.000Z",
+        "description": "if u have nothing nice to say say it anyway\nf23 | @ameisofflinern\nnso, figures & mental illness posting\n#NEEDY_GIRL_OVERDOSE #nsotwt",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 124,
+                "start": 104,
+                "tag": "NEEDY_GIRL_OVERDOSE"
+              },
+              {
+                "end": 132,
+                "start": 125,
+                "tag": "nsotwt"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 65,
+                "start": 50,
+                "username": "ameisofflinern"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ameisoffline.straw.page",
+                "end": 23,
+                "expanded_url": "https://ameisoffline.straw.page",
+                "start": 0,
+                "url": "https://t.co/PI33o3hzfj"
+              }
+            ]
+          }
+        },
+        "id": "1172740166546599937",
+        "is_identity_verified": false,
+        "location": "under psychiatric watch",
+        "most_recent_tweet_id": "2124319275402059951",
+        "name": "ame🪽",
+        "pinned_tweet_id": "2107653274845217017",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1172740166546599937/1791416595",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2107023207844794369/GzCyOAMx_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1783,
+          "following_count": 978,
+          "like_count": 9530,
+          "listed_count": 10,
+          "media_count": 308,
+          "tweet_count": 2844
+        },
+        "url": "https://t.co/PI33o3hzfj",
+        "username": "ameisoffline",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

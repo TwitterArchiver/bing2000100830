@@ -1,0 +1,354 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_1812724223476924416"
+      ],
+      "media_source_tweet_id": [
+        "1812724226002141376"
+      ]
+    },
+    "author_id": "1243590342911410176",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2127382157438116028",
+    "created_at": "2026-11-30T12:40:05.000Z",
+    "display_text_range": [
+      0,
+      117
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-30T13:40:05.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127382157438116028"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 19,
+          "id": "1804587925805596672",
+          "start": 3,
+          "username": "OverSpring_wiki"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "overspeed.wiki/2024/07/15/%E5…",
+          "end": 93,
+          "expanded_url": "https://overspeed.wiki/2024/07/15/%E5%A4%9A%E5%B7%B4%E4%B8%9D%E8%82%BC/",
+          "start": 70,
+          "url": "https://t.co/4q31ZsFNc5"
+        },
+        {
+          "display_url": "pic.x.com/J1MRdBRkZv",
+          "end": 117,
+          "expanded_url": "https://x.com/OverSpeed_Wiki/status/1812724226002141376/photo/1",
+          "media_key": "3_1812724223476924416",
+          "start": 94,
+          "url": "https://t.co/J1MRdBRkZv"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127382157438116028",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_1812724223476924416"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1
+    },
+    "referenced_tweets": [
+      {
+        "id": "1812724226002141376",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @OverSpring_wiki: 多巴丝肼似乎可以通过增加多巴胺储量，反制长期od金刚烷胺导致的多巴胺储量不足。但安全性尚未验证。\nhttps://t.co/4q31ZsFNc5 https://t.co/J1MRdBRkZv"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 800,
+        "media_key": "3_1812724223476924416",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/GSgXE7gWgAABAVs.jpg",
+        "width": 800
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_1812724223476924416"
+          ],
+          "media_source_tweet_id": [
+            "1812724226002141376"
+          ]
+        },
+        "author_id": "1243590342911410176",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2127382157438116028",
+        "created_at": "2026-11-30T12:40:05.000Z",
+        "display_text_range": [
+          0,
+          117
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T13:40:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127382157438116028"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 19,
+              "id": "1804587925805596672",
+              "start": 3,
+              "username": "OverSpring_wiki"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "overspeed.wiki/2024/07/15/%E5…",
+              "end": 93,
+              "expanded_url": "https://overspeed.wiki/2024/07/15/%E5%A4%9A%E5%B7%B4%E4%B8%9D%E8%82%BC/",
+              "start": 70,
+              "url": "https://t.co/4q31ZsFNc5"
+            },
+            {
+              "display_url": "pic.x.com/J1MRdBRkZv",
+              "end": 117,
+              "expanded_url": "https://x.com/OverSpeed_Wiki/status/1812724226002141376/photo/1",
+              "media_key": "3_1812724223476924416",
+              "start": 94,
+              "url": "https://t.co/J1MRdBRkZv"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127382157438116028",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_1812724223476924416"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "1812724226002141376",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @OverSpring_wiki: 多巴丝肼似乎可以通过增加多巴胺储量，反制长期od金刚烷胺导致的多巴胺储量不足。但安全性尚未验证。\nhttps://t.co/4q31ZsFNc5 https://t.co/J1MRdBRkZv"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_1812724223476924416"
+          ]
+        },
+        "author_id": "1804587925805596672",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "1812724226002141376",
+        "created_at": "2024-07-15T05:41:48.000Z",
+        "display_text_range": [
+          0,
+          72
+        ],
+        "edit_controls": {
+          "editable_until": "2024-07-15T06:41:48.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "1812724226002141376"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "overspeed.wiki/2024/07/15/%E5…",
+              "end": 72,
+              "expanded_url": "https://overspeed.wiki/2024/07/15/%E5%A4%9A%E5%B7%B4%E4%B8%9D%E8%82%BC/",
+              "start": 49,
+              "url": "https://t.co/4q31ZsFNc5"
+            },
+            {
+              "display_url": "pic.x.com/J1MRdBRkZv",
+              "end": 96,
+              "expanded_url": "https://x.com/OverSpeed_Wiki/status/1812724226002141376/photo/1",
+              "media_key": "3_1812724223476924416",
+              "start": 73,
+              "url": "https://t.co/J1MRdBRkZv"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1812724226002141376",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_1812724223476924416"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3,
+          "impression_count": 3984,
+          "like_count": 15,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "多巴丝肼似乎可以通过增加多巴胺储量，反制长期od金刚烷胺导致的多巴胺储量不足。但安全性尚未验证。\nhttps://t.co/4q31ZsFNc5 https://t.co/J1MRdBRkZv"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-03-27T17:27:10.000Z",
+        "description": "世界还有很多值得我们逃避的东西",
+        "id": "1243590342911410176",
+        "is_identity_verified": false,
+        "location": "Northeast Asisa",
+        "most_recent_tweet_id": "2127382157438116028",
+        "name": "饼",
+        "pinned_tweet_id": "2126034069511442610",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1243590342911410176/1762679177",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043756949473497088/uBMN18oS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1109,
+          "following_count": 1561,
+          "like_count": 80580,
+          "listed_count": 2,
+          "media_count": 138,
+          "tweet_count": 5770
+        },
+        "url": "",
+        "username": "bing2000100830",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-06-22T18:51:15.000Z",
+        "description": "Friend of transhumanist Yamu (not herself)/Left-market anarchist/Crypto-UBI without gov/Cultural liberty/Agorism/Open source/Non-binary, any pronouns",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "xuyamu.com",
+                "end": 23,
+                "expanded_url": "https://xuyamu.com/",
+                "start": 0,
+                "url": "https://t.co/9RfFlFZcqo"
+              }
+            ]
+          }
+        },
+        "id": "1804587925805596672",
+        "is_identity_verified": false,
+        "location": "Transhumanism Paradise",
+        "most_recent_tweet_id": "2127263703447773458",
+        "name": "OverSpring Wiki (AnH+/acc)🏴",
+        "pinned_tweet_id": "2083654354238652536",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1804587925805596672/1727358791",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116872469415878656/xptn_lqu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4907,
+          "following_count": 1073,
+          "like_count": 40961,
+          "listed_count": 9,
+          "media_count": 577,
+          "tweet_count": 9050
+        },
+        "url": "https://t.co/9RfFlFZcqo",
+        "username": "OverSpring_wiki",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

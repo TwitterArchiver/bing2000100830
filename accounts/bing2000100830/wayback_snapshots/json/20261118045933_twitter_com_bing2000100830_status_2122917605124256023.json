@@ -1,0 +1,489 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2122494715635617792"
+      ],
+      "media_source_tweet_id": [
+        "2122494735973818674"
+      ]
+    },
+    "author_id": "1243590342911410176",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to Pets such as pet food, toys, cleaning",
+          "id": "1557697078762958848",
+          "name": "Pet Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+          "id": "30",
+          "name": "Entities [Entity Service]"
+        },
+        "entity": {
+          "id": "1326539256244838401",
+          "name": "Rabbits"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "839543325212319744",
+          "name": "Animals"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Pets",
+          "id": "852262932607926273",
+          "name": "Pets"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1326539256244838401",
+          "name": "Rabbits"
+        }
+      }
+    ],
+    "conversation_id": "2122917605124256023",
+    "created_at": "2026-11-18T04:59:33.000Z",
+    "display_text_range": [
+      0,
+      52
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-18T05:59:33.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122917605124256023"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "80087715",
+          "start": 3,
+          "username": "migigs"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/AhVgunsMWJ",
+          "end": 52,
+          "expanded_url": "https://x.com/migigs/status/2122494735973818674/video/1",
+          "media_key": "13_2122494715635617792",
+          "start": 29,
+          "url": "https://t.co/AhVgunsMWJ"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122917605124256023",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "13_2122494715635617792"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 3304
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122494735973818674",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @migigs: 餌ぶち撒けるウサギずっと見てる… https://t.co/AhVgunsMWJ"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 1950,
+        "height": 720,
+        "media_key": "13_2122494715635617792",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2122494715635617792/img/0AFFf75OwL6tt818.jpg",
+        "public_metrics": {
+          "view_count": 143694
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 288000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2122494715635617792/vid/avc1/302x270/fJXeyfD1br-NNNtD.mp4?tag=14"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2122494715635617792/vid/avc1/404x360/_ARxQPTI0qGHnu_-.mp4?tag=14"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2122494715635617792/vid/avc1/810x720/-o8PMkzLasqhAx32.mp4?tag=14"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2122494715635617792/pl/3gbPFfa81_EJoTQz.m3u8?tag=14"
+          }
+        ],
+        "width": 810
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2122494715635617792"
+          ],
+          "media_source_tweet_id": [
+            "2122494735973818674"
+          ]
+        },
+        "author_id": "1243590342911410176",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to Pets such as pet food, toys, cleaning",
+              "id": "1557697078762958848",
+              "name": "Pet Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "1326539256244838401",
+              "name": "Rabbits"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "839543325212319744",
+              "name": "Animals"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Pets",
+              "id": "852262932607926273",
+              "name": "Pets"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1326539256244838401",
+              "name": "Rabbits"
+            }
+          }
+        ],
+        "conversation_id": "2122917605124256023",
+        "created_at": "2026-11-18T04:59:33.000Z",
+        "display_text_range": [
+          0,
+          52
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T05:59:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122917605124256023"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "80087715",
+              "start": 3,
+              "username": "migigs"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/AhVgunsMWJ",
+              "end": 52,
+              "expanded_url": "https://x.com/migigs/status/2122494735973818674/video/1",
+              "media_key": "13_2122494715635617792",
+              "start": 29,
+              "url": "https://t.co/AhVgunsMWJ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122917605124256023",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "13_2122494715635617792"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 3304
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122494735973818674",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @migigs: 餌ぶち撒けるウサギずっと見てる… https://t.co/AhVgunsMWJ"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2122494715635617792"
+          ]
+        },
+        "author_id": "80087715",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to Pets such as pet food, toys, cleaning",
+              "id": "1557697078762958848",
+              "name": "Pet Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "1326539256244838401",
+              "name": "Rabbits"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "839543325212319744",
+              "name": "Animals"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Pets",
+              "id": "852262932607926273",
+              "name": "Pets"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1326539256244838401",
+              "name": "Rabbits"
+            }
+          }
+        ],
+        "conversation_id": "2122494735973818674",
+        "created_at": "2026-11-17T00:59:13.000Z",
+        "display_text_range": [
+          0,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T01:59:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122494735973818674"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/AhVgunsMWJ",
+              "end": 40,
+              "expanded_url": "https://x.com/migigs/status/2122494735973818674/video/1",
+              "media_key": "13_2122494715635617792",
+              "start": 17,
+              "url": "https://t.co/AhVgunsMWJ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122494735973818674",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "13_2122494715635617792"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2868,
+          "impression_count": 715728,
+          "like_count": 26107,
+          "quote_count": 267,
+          "reply_count": 25,
+          "retweet_count": 3304
+        },
+        "reply_settings": "everyone",
+        "text": "餌ぶち撒けるウサギずっと見てる… https://t.co/AhVgunsMWJ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-03-27T17:27:10.000Z",
+        "description": "世界还有很多值得我们逃避的东西。",
+        "id": "1243590342911410176",
+        "is_identity_verified": false,
+        "location": "可以躲起来的软软的地方",
+        "most_recent_tweet_id": "2122917605124256023",
+        "name": "饼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1243590342911410176/1762679177",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043756949473497088/uBMN18oS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1044,
+          "following_count": 1481,
+          "like_count": 75439,
+          "listed_count": 1,
+          "media_count": 134,
+          "tweet_count": 5352
+        },
+        "url": "",
+        "username": "bing2000100830",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2009-10-05T18:12:21.000Z",
+        "description": "",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "migigs.com",
+                "end": 22,
+                "expanded_url": "http://www.migigs.com",
+                "start": 0,
+                "url": "http://t.co/5giPAMCwAi"
+              }
+            ]
+          }
+        },
+        "id": "80087715",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2122906258323988485",
+        "name": "りんたろ🩷",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2093490503342080000/vtdXJi7j_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 14346,
+          "following_count": 270,
+          "like_count": 797,
+          "listed_count": 9,
+          "media_count": 468,
+          "tweet_count": 1439
+        },
+        "url": "http://t.co/5giPAMCwAi",
+        "username": "migigs",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

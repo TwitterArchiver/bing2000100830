@@ -1,0 +1,290 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2126067778398433280"
+      ],
+      "media_source_tweet_id": [
+        "2126067784857657639"
+      ]
+    },
+    "author_id": "1243590342911410176",
+    "conversation_id": "2126078847200477605",
+    "created_at": "2026-11-26T22:21:12.000Z",
+    "display_text_range": [
+      0,
+      41
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-26T23:21:12.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126078847200477605"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "2114143669758386176",
+          "start": 3,
+          "username": "OverdoseStar"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/4xg73sqejS",
+          "end": 41,
+          "expanded_url": "https://x.com/OverdoseStar/status/2126067784857657639/photo/1",
+          "media_key": "3_2126067778398433280",
+          "start": 18,
+          "url": "https://t.co/4xg73sqejS"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126078847200477605",
+    "lang": "zxx",
+    "media_metadata": [
+      {
+        "media_key": "3_2126067778398433280"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 8
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126067784857657639",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @OverdoseStar: https://t.co/4xg73sqejS"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 736,
+        "media_key": "3_2126067778398433280",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYFPYUvXsAAupO2.jpg",
+        "width": 736
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2126067778398433280"
+          ],
+          "media_source_tweet_id": [
+            "2126067784857657639"
+          ]
+        },
+        "author_id": "1243590342911410176",
+        "conversation_id": "2126078847200477605",
+        "created_at": "2026-11-26T22:21:12.000Z",
+        "display_text_range": [
+          0,
+          41
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T23:21:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126078847200477605"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "2114143669758386176",
+              "start": 3,
+              "username": "OverdoseStar"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/4xg73sqejS",
+              "end": 41,
+              "expanded_url": "https://x.com/OverdoseStar/status/2126067784857657639/photo/1",
+              "media_key": "3_2126067778398433280",
+              "start": 18,
+              "url": "https://t.co/4xg73sqejS"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126078847200477605",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2126067778398433280"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 8
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126067784857657639",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @OverdoseStar: https://t.co/4xg73sqejS"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2126067778398433280"
+          ]
+        },
+        "author_id": "2114143669758386176",
+        "conversation_id": "2126067784857657639",
+        "created_at": "2026-11-26T21:37:14.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T22:37:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126067784857657639"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/4xg73sqejS",
+              "end": 23,
+              "expanded_url": "https://x.com/OverdoseStar/status/2126067784857657639/photo/1",
+              "media_key": "3_2126067778398433280",
+              "start": 0,
+              "url": "https://t.co/4xg73sqejS"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126067784857657639",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2126067778398433280"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3,
+          "impression_count": 273,
+          "like_count": 34,
+          "quote_count": 1,
+          "reply_count": 1,
+          "retweet_count": 8
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/4xg73sqejS"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-03-27T17:27:10.000Z",
+        "description": "世界还有很多值得我们逃避的东西",
+        "id": "1243590342911410176",
+        "is_identity_verified": false,
+        "location": "Northeast Asisa",
+        "most_recent_tweet_id": "2126078847200477605",
+        "name": "饼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1243590342911410176/1762679177",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043756949473497088/uBMN18oS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1078,
+          "following_count": 1532,
+          "like_count": 78802,
+          "listed_count": 2,
+          "media_count": 138,
+          "tweet_count": 5647
+        },
+        "url": "",
+        "username": "bing2000100830",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-25T00:00:54.000Z",
+        "description": "• she/her 🏳️‍⚧️ •    ☆ taken ☆\n\n~ mi servidor de discord: https://t.co/Kcrv3iNOsD ~",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "discord.gg/h6JDuWQut4",
+                "end": 81,
+                "expanded_url": "https://discord.gg/h6JDuWQut4",
+                "start": 58,
+                "url": "https://t.co/Kcrv3iNOsD"
+              }
+            ]
+          }
+        },
+        "id": "2114143669758386176",
+        "is_identity_verified": false,
+        "location": "(Un)happy End World",
+        "most_recent_tweet_id": "2126074534222778588",
+        "name": "ame 🏳️‍⚧️ Overdose Star",
+        "pinned_tweet_id": "2119161539005501700",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2114143669758386176/1794777485",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114180082000351233/saNuqhAF_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 582,
+          "following_count": 512,
+          "like_count": 3061,
+          "listed_count": 8,
+          "media_count": 204,
+          "tweet_count": 1205
+        },
+        "url": "",
+        "username": "OverdoseStar",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

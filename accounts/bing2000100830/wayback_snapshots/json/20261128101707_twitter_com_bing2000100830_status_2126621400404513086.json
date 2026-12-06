@@ -1,0 +1,302 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2126607479643795457"
+      ],
+      "media_source_tweet_id": [
+        "2126607484748218532"
+      ]
+    },
+    "author_id": "1243590342911410176",
+    "conversation_id": "2126621400404513086",
+    "created_at": "2026-11-28T10:17:07.000Z",
+    "display_text_range": [
+      0,
+      37
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-28T11:17:07.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126621400404513086"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1775443581496614913",
+          "start": 3,
+          "username": "saltt808"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/nuws7zcXo8",
+          "end": 37,
+          "expanded_url": "https://x.com/saltt808/status/2126607484748218532/photo/1",
+          "media_key": "3_2126607479643795457",
+          "start": 14,
+          "url": "https://t.co/nuws7zcXo8"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126621400404513086",
+    "lang": "zxx",
+    "media_metadata": [
+      {
+        "media_key": "3_2126607479643795457"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 14
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126607484748218532",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @saltt808: https://t.co/nuws7zcXo8"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2126607479643795457",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYM6PEjbcAEycDU.jpg",
+        "width": 1366
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2126607479643795457"
+          ],
+          "media_source_tweet_id": [
+            "2126607484748218532"
+          ]
+        },
+        "author_id": "1243590342911410176",
+        "conversation_id": "2126621400404513086",
+        "created_at": "2026-11-28T10:17:07.000Z",
+        "display_text_range": [
+          0,
+          37
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T11:17:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126621400404513086"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1775443581496614913",
+              "start": 3,
+              "username": "saltt808"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/nuws7zcXo8",
+              "end": 37,
+              "expanded_url": "https://x.com/saltt808/status/2126607484748218532/photo/1",
+              "media_key": "3_2126607479643795457",
+              "start": 14,
+              "url": "https://t.co/nuws7zcXo8"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126621400404513086",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2126607479643795457"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 14
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126607484748218532",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @saltt808: https://t.co/nuws7zcXo8"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2126607479643795457"
+          ]
+        },
+        "author_id": "1775443581496614913",
+        "conversation_id": "2126607484748218532",
+        "created_at": "2026-11-28T09:21:49.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T10:21:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126607484748218532"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/nuws7zcXo8",
+              "end": 23,
+              "expanded_url": "https://x.com/saltt808/status/2126607484748218532/photo/1",
+              "media_key": "3_2126607479643795457",
+              "start": 0,
+              "url": "https://t.co/nuws7zcXo8"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126607484748218532",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2126607479643795457"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 7,
+          "impression_count": 1089,
+          "like_count": 96,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 14
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/nuws7zcXo8"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-03-27T17:27:10.000Z",
+        "description": "世界还有很多值得我们逃避的东西",
+        "id": "1243590342911410176",
+        "is_identity_verified": false,
+        "location": "Northeast Asisa",
+        "most_recent_tweet_id": "2126621400404513086",
+        "name": "饼",
+        "pinned_tweet_id": "2126034069511442610",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1243590342911410176/1762679177",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043756949473497088/uBMN18oS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1103,
+          "following_count": 1556,
+          "like_count": 79997,
+          "listed_count": 2,
+          "media_count": 138,
+          "tweet_count": 5739
+        },
+        "url": "",
+        "username": "bing2000100830",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-04-03T08:41:57.000Z",
+        "description": "https://t.co/7vPMJc8mQd",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "chzzk.id/salt",
+                "end": 23,
+                "expanded_url": "https://chzzk.id/salt",
+                "start": 0,
+                "url": "https://t.co/7vPMJc8mQd"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "linktr.ee/saltt808",
+                "end": 23,
+                "expanded_url": "https://linktr.ee/saltt808",
+                "start": 0,
+                "url": "https://t.co/DKyBwLjfIj"
+              }
+            ]
+          }
+        },
+        "id": "1775443581496614913",
+        "is_identity_verified": false,
+        "location": "qkql0808@naver.com",
+        "most_recent_tweet_id": "2126616500480213062",
+        "name": "소금",
+        "pinned_tweet_id": "2119747704637284401",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1775443581496614913/1762941430",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2107462690616864768/m68newLN_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 20071,
+          "following_count": 196,
+          "like_count": 11245,
+          "listed_count": 47,
+          "media_count": 176,
+          "tweet_count": 2400
+        },
+        "url": "https://t.co/DKyBwLjfIj",
+        "username": "saltt808",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,288 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1243590342911410176",
+    "conversation_id": "2126973174000779328",
+    "created_at": "2026-12-02T16:15:01.000Z",
+    "display_text_range": [
+      12,
+      20
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-02T17:15:01.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2128161022079029368"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "2044052419932209152",
+          "start": 0,
+          "username": "philo49627"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128161022079029368",
+    "in_reply_to_user_id": "2044052419932209152",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 1,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126973174000779328",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@philo49627 怎么做到的！求教"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 4096,
+        "media_key": "3_2126973135090339840",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYSGzBPb0AABisb.jpg",
+        "width": 3072
+      },
+      {
+        "height": 1919,
+        "media_key": "3_2126973155558535168",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYSG0NfbsAA-WJi.jpg",
+        "width": 1080
+      },
+      {
+        "height": 1919,
+        "media_key": "3_2126973165461221376",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYSG0yYasAA6YDp.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1243590342911410176",
+        "conversation_id": "2126973174000779328",
+        "created_at": "2026-12-02T16:15:01.000Z",
+        "display_text_range": [
+          12,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-02T17:15:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128161022079029368"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2044052419932209152",
+              "start": 0,
+              "username": "philo49627"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128161022079029368",
+        "in_reply_to_user_id": "2044052419932209152",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126973174000779328",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@philo49627 怎么做到的！求教"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2126973135090339840",
+            "3_2126973155558535168",
+            "3_2126973165461221376"
+          ]
+        },
+        "author_id": "2044052419932209152",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2126973174000779328",
+        "created_at": "2026-11-29T09:34:56.000Z",
+        "display_text_range": [
+          0,
+          59
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T10:34:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126973174000779328"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/DBJA4VPS5l",
+              "end": 83,
+              "expanded_url": "https://x.com/philo49627/status/2126973174000779328/photo/1",
+              "media_key": "3_2126973135090339840",
+              "start": 60,
+              "url": "https://t.co/DBJA4VPS5l"
+            },
+            {
+              "display_url": "pic.x.com/DBJA4VPS5l",
+              "end": 83,
+              "expanded_url": "https://x.com/philo49627/status/2126973174000779328/photo/2",
+              "media_key": "3_2126973155558535168",
+              "start": 60,
+              "url": "https://t.co/DBJA4VPS5l"
+            },
+            {
+              "display_url": "pic.x.com/DBJA4VPS5l",
+              "end": 83,
+              "expanded_url": "https://x.com/philo49627/status/2126973174000779328/photo/3",
+              "media_key": "3_2126973165461221376",
+              "start": 60,
+              "url": "https://t.co/DBJA4VPS5l"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126973174000779328",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2126973135090339840"
+          },
+          {
+            "media_key": "3_2126973155558535168"
+          },
+          {
+            "media_key": "3_2126973165461221376"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 2199,
+          "like_count": 16,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "轻舟已过万重山呀。鱼和熊掌不可兼得，我的时间和经费不够，只能开确定性高的普瑞巴林，没法测试新思路未成年开牛逼药物。。。 https://t.co/DBJA4VPS5l"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-03-27T17:27:10.000Z",
+        "description": "世界还有很多值得我们逃避的东西",
+        "id": "1243590342911410176",
+        "is_identity_verified": false,
+        "location": "Northeast Asisa",
+        "most_recent_tweet_id": "2128161022079029368",
+        "name": "饼",
+        "pinned_tweet_id": "2126034069511442610",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1243590342911410176/1762679177",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043756949473497088/uBMN18oS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1118,
+          "following_count": 1564,
+          "like_count": 81138,
+          "listed_count": 2,
+          "media_count": 139,
+          "tweet_count": 5804
+        },
+        "url": "",
+        "username": "bing2000100830",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-04-14T13:57:39.000Z",
+        "description": "2012.04.22 山东小伙 然后呢，我的浮木不要了我 我的前途无疑是灰暗的 空悲切，，，",
+        "id": "2044052419932209152",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2127779520493310434",
+        "name": "NPC.#绪",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109198504698802176/Xnp0iJ_c_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 111,
+          "following_count": 231,
+          "like_count": 274,
+          "listed_count": 0,
+          "media_count": 13,
+          "tweet_count": 158
+        },
+        "url": "",
+        "username": "philo49627",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,201 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1243590342911410176",
+    "conversation_id": "2116470101449097527",
+    "created_at": "2026-10-31T09:59:28.000Z",
+    "display_text_range": [
+      0,
+      38
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-31T10:59:28.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2116470101449097527"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "2001948980524285953",
+          "start": 3,
+          "username": "8b01u"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116470101449097527",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 15
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116296055302353243",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @8b01u: 縛られながら犯されたい絶対気持ちい壊れるまで犯されたい"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1243590342911410176",
+        "conversation_id": "2116470101449097527",
+        "created_at": "2026-10-31T09:59:28.000Z",
+        "display_text_range": [
+          0,
+          38
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-31T10:59:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116470101449097527"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "2001948980524285953",
+              "start": 3,
+              "username": "8b01u"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116470101449097527",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 15
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116296055302353243",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @8b01u: 縛られながら犯されたい絶対気持ちい壊れるまで犯されたい"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2001948980524285953",
+        "conversation_id": "2116296055302353243",
+        "created_at": "2026-10-30T22:27:53.000Z",
+        "display_text_range": [
+          0,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-30T23:27:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116296055302353243"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2116296055302353243",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 20,
+          "impression_count": 14986,
+          "like_count": 462,
+          "quote_count": 0,
+          "reply_count": 25,
+          "retweet_count": 15
+        },
+        "reply_settings": "everyone",
+        "text": "縛られながら犯されたい絶対気持ちい壊れるまで犯されたい"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-03-27T17:27:10.000Z",
+        "description": "世界还有很多值得我们逃避的东西。",
+        "id": "1243590342911410176",
+        "is_identity_verified": false,
+        "location": "可以躲起来的软软的地方",
+        "most_recent_tweet_id": "2116470101449097527",
+        "name": "饼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1243590342911410176/1762679177",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043756949473497088/uBMN18oS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1016,
+          "following_count": 1446,
+          "like_count": 71878,
+          "listed_count": 0,
+          "media_count": 131,
+          "tweet_count": 4950
+        },
+        "url": "",
+        "username": "bing2000100830",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-12-19T09:33:53.000Z",
+        "description": "24🚺152cm40㌔",
+        "id": "2001948980524285953",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2116296055302353243",
+        "name": "りあ",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2009669174482866176/JckykU86_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 602,
+          "following_count": 38,
+          "like_count": 324,
+          "listed_count": 1,
+          "media_count": 1,
+          "tweet_count": 172
+        },
+        "url": "",
+        "username": "8b01u",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

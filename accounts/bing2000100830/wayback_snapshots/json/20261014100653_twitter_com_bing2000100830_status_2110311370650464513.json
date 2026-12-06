@@ -1,0 +1,255 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1243590342911410176",
+    "conversation_id": "2109853308122980532",
+    "created_at": "2026-10-14T10:06:53.000Z",
+    "display_text_range": [
+      18,
+      24
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-14T11:06:53.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2110311370650464513"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "1955969450752270346",
+          "start": 0,
+          "username": "Foki_03"
+        },
+        {
+          "end": 17,
+          "id": "2024727555832762371",
+          "start": 9,
+          "username": "tu38972"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2110311370650464513",
+    "in_reply_to_user_id": "1955969450752270346",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2110120189958439238",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Foki_03 @tu38972 健全b无敌了"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1243590342911410176",
+        "conversation_id": "2109853308122980532",
+        "created_at": "2026-10-14T10:06:53.000Z",
+        "display_text_range": [
+          18,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-14T11:06:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110311370650464513"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "1955969450752270346",
+              "start": 0,
+              "username": "Foki_03"
+            },
+            {
+              "end": 17,
+              "id": "2024727555832762371",
+              "start": 9,
+              "username": "tu38972"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110311370650464513",
+        "in_reply_to_user_id": "1955969450752270346",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110120189958439238",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Foki_03 @tu38972 健全b无敌了"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1955969450752270346",
+        "conversation_id": "2109853308122980532",
+        "created_at": "2026-10-13T21:27:12.000Z",
+        "display_text_range": [
+          9,
+          80
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-13T22:27:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110120189958439238"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "2024727555832762371",
+              "start": 0,
+              "username": "tu38972"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110120189958439238",
+        "in_reply_to_user_id": "1955969450752270346",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 777,
+          "like_count": 12,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110056486634422566",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@tu38972 这也要喷我，我又不是医生我怎么知道那些东西。\n再说了，我也是在疑惑，我开头第一句就问号了。\n我有没有辱骂和歧视任何人，我就发了一句话，要喷我。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-03-27T17:27:10.000Z",
+        "description": "世界还有很多值得我们逃避的东西。",
+        "id": "1243590342911410176",
+        "is_identity_verified": false,
+        "location": "可以躲起来的软软的地方",
+        "most_recent_tweet_id": "2110311370650464513",
+        "name": "饼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1243590342911410176/1762679177",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043756949473497088/uBMN18oS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1027,
+          "following_count": 1450,
+          "like_count": 69641,
+          "listed_count": 2,
+          "media_count": 130,
+          "tweet_count": 4721
+        },
+        "url": "",
+        "username": "bing2000100830",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-08-14T12:27:27.000Z",
+        "description": "",
+        "id": "1955969450752270346",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2110233805554696530",
+        "name": "枫绮",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2107184714754695169/8q00a3jo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 20,
+          "following_count": 3,
+          "like_count": 610,
+          "listed_count": 0,
+          "media_count": 21,
+          "tweet_count": 858
+        },
+        "url": "",
+        "username": "Foki_03",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-02-20T06:07:28.000Z",
+        "description": "08年大一女生，情绪稳定，行为抽象，偶尔上网发疯疯，做公益只是为了不让第二个我出现，没有吃流量的意思，不要说什么可怜我之类的话，很神经",
+        "id": "2024727555832762371",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2110284061902254497",
+        "name": "涵",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2024727659947970561/IzgPloUC_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 711,
+          "following_count": 42,
+          "like_count": 11,
+          "listed_count": 0,
+          "media_count": 1,
+          "tweet_count": 31
+        },
+        "url": "",
+        "username": "tu38972",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,201 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1243590342911410176",
+    "conversation_id": "2121533005617598659",
+    "created_at": "2026-11-14T09:17:39.000Z",
+    "display_text_range": [
+      0,
+      76
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-14T10:17:39.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121533005617598659"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2055687775312060416",
+          "start": 3,
+          "username": "ninisrven"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121533005617598659",
+    "lang": "pt",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 79
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121342685311344982",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @ninisrven: Queria poder passar 24hrs chapada sem ser julgada socialmente"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1243590342911410176",
+        "conversation_id": "2121533005617598659",
+        "created_at": "2026-11-14T09:17:39.000Z",
+        "display_text_range": [
+          0,
+          76
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T10:17:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121533005617598659"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2055687775312060416",
+              "start": 3,
+              "username": "ninisrven"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121533005617598659",
+        "lang": "pt",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 79
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121342685311344982",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @ninisrven: Queria poder passar 24hrs chapada sem ser julgada socialmente"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2055687775312060416",
+        "conversation_id": "2121342685311344982",
+        "created_at": "2026-11-13T20:41:23.000Z",
+        "display_text_range": [
+          0,
+          61
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T21:41:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121342685311344982"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2121342685311344982",
+        "lang": "pt",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 5,
+          "impression_count": 6583,
+          "like_count": 413,
+          "quote_count": 6,
+          "reply_count": 5,
+          "retweet_count": 79
+        },
+        "reply_settings": "everyone",
+        "text": "Queria poder passar 24hrs chapada sem ser julgada socialmente"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-03-27T17:27:10.000Z",
+        "description": "世界还有很多值得我们逃避的东西。",
+        "id": "1243590342911410176",
+        "is_identity_verified": false,
+        "location": "可以躲起来的软软的地方",
+        "most_recent_tweet_id": "2121533005617598659",
+        "name": "饼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1243590342911410176/1762679177",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043756949473497088/uBMN18oS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1036,
+          "following_count": 1467,
+          "like_count": 74826,
+          "listed_count": 1,
+          "media_count": 133,
+          "tweet_count": 5295
+        },
+        "url": "",
+        "username": "bing2000100830",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-05-16T16:33:18.000Z",
+        "description": "fumo maconha, sou hipocrita exponho minha vida e meus sentimentos pessoais",
+        "id": "2055687775312060416",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2121440632707125366",
+        "name": "nini🍁",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2055687775312060416/1787449043",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2119074618166153216/Fb8VLPbY_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 790,
+          "following_count": 163,
+          "like_count": 22203,
+          "listed_count": 0,
+          "media_count": 108,
+          "tweet_count": 1704
+        },
+        "url": "",
+        "username": "ninisrven",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

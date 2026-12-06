@@ -1,0 +1,374 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2100985311979343872"
+      ],
+      "media_source_tweet_id": [
+        "2100985939107450965"
+      ]
+    },
+    "author_id": "1243590342911410176",
+    "conversation_id": "2123282401384153504",
+    "created_at": "2026-11-19T05:09:07.000Z",
+    "display_text_range": [
+      0,
+      102
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-19T06:09:07.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123282401384153504"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1545869989323882496",
+          "start": 3,
+          "username": "babarusz"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/pypbcl1SfS",
+          "end": 102,
+          "expanded_url": "https://x.com/Ykmusky/status/2100985939107450965/video/1",
+          "media_key": "13_2100985311979343872",
+          "start": 79,
+          "url": "https://t.co/pypbcl1SfS"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123282401384153504",
+    "lang": "pt",
+    "media_metadata": [
+      {
+        "media_key": "13_2100985311979343872"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 8835
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123019065874624598",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @babarusz: como as pessoas me tratam quando estou em um episódio depressivo https://t.co/pypbcl1SfS"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 61440,
+        "height": 1280,
+        "media_key": "13_2100985311979343872",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2100985311979343872/img/tsqSpEBTvcgDrpC_.jpg",
+        "public_metrics": {
+          "view_count": 13436348
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2100985311979343872/vid/avc1/320x568/U9_G6n_ixJ55fIt0.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2100985311979343872/vid/avc1/480x852/h2cM_9ly_4pSiuzr.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2100985311979343872/vid/avc1/720x1280/HbN884GvcP2XHzT9.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2100985311979343872/pl/E1j_gk7RraDQubEg.m3u8?v=cfc"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2100985311979343872"
+          ],
+          "media_source_tweet_id": [
+            "2100985939107450965"
+          ]
+        },
+        "author_id": "1243590342911410176",
+        "conversation_id": "2123282401384153504",
+        "created_at": "2026-11-19T05:09:07.000Z",
+        "display_text_range": [
+          0,
+          102
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T06:09:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123282401384153504"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1545869989323882496",
+              "start": 3,
+              "username": "babarusz"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/pypbcl1SfS",
+              "end": 102,
+              "expanded_url": "https://x.com/Ykmusky/status/2100985939107450965/video/1",
+              "media_key": "13_2100985311979343872",
+              "start": 79,
+              "url": "https://t.co/pypbcl1SfS"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123282401384153504",
+        "lang": "pt",
+        "media_metadata": [
+          {
+            "media_key": "13_2100985311979343872"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 8835
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123019065874624598",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @babarusz: como as pessoas me tratam quando estou em um episódio depressivo https://t.co/pypbcl1SfS"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2100985311979343872"
+          ],
+          "media_source_tweet_id": [
+            "2100985939107450965"
+          ]
+        },
+        "author_id": "1545869989323882496",
+        "conversation_id": "2123019065874624598",
+        "created_at": "2026-11-18T11:42:43.000Z",
+        "display_text_range": [
+          0,
+          88
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T12:42:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123019065874624598"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/pypbcl1SfS",
+              "end": 88,
+              "expanded_url": "https://x.com/Ykmusky/status/2100985939107450965/video/1",
+              "media_key": "13_2100985311979343872",
+              "start": 65,
+              "url": "https://t.co/pypbcl1SfS"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123019065874624598",
+        "lang": "pt",
+        "media_metadata": [
+          {
+            "media_key": "13_2100985311979343872"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1597,
+          "impression_count": 349668,
+          "like_count": 32747,
+          "quote_count": 460,
+          "reply_count": 59,
+          "retweet_count": 8835
+        },
+        "reply_settings": "everyone",
+        "text": "como as pessoas me tratam quando estou em um episódio depressivo https://t.co/pypbcl1SfS"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2100985311979343872"
+          ]
+        },
+        "author_id": "2361742381",
+        "conversation_id": "2100985939107450965",
+        "created_at": "2026-09-18T16:30:56.000Z",
+        "display_text_range": [
+          0,
+          46
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-18T17:30:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2100985939107450965"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/QHh42IwUtU",
+              "end": 70,
+              "expanded_url": "https://x.com/Ykmusky/status/2100985939107450965/video/1",
+              "media_key": "13_2100985311979343872",
+              "start": 47,
+              "url": "https://t.co/QHh42IwUtU"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2100985939107450965",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "13_2100985311979343872"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3207,
+          "impression_count": 20942810,
+          "like_count": 16607,
+          "quote_count": 110,
+          "reply_count": 168,
+          "retweet_count": 776
+        },
+        "reply_settings": "everyone",
+        "text": "When they started opening the fridge i lost it https://t.co/QHh42IwUtU"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-03-27T17:27:10.000Z",
+        "description": "世界还有很多值得我们逃避的东西。",
+        "id": "1243590342911410176",
+        "is_identity_verified": false,
+        "location": "可以躲起来的软软的地方",
+        "most_recent_tweet_id": "2123282401384153504",
+        "name": "饼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1243590342911410176/1762679177",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043756949473497088/uBMN18oS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1046,
+          "following_count": 1482,
+          "like_count": 75671,
+          "listed_count": 1,
+          "media_count": 134,
+          "tweet_count": 5371
+        },
+        "url": "",
+        "username": "bing2000100830",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-07-09T20:38:32.000Z",
+        "description": "ִ↠ 𝖵𝗈𝗂𝖼𝖾 𝖠𝖼𝗍𝗈𝗋. \nִ↠ Ⓐ\n↠ ✧ Non Binary ✧\n↠19y \n↠https://t.co/VH1abf6iH6",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "instagram.com/kalelkkk?igsh=…",
+                "end": 69,
+                "expanded_url": "https://www.instagram.com/kalelkkk?igsh=d24zcmpmajg3bXd0",
+                "start": 46,
+                "url": "https://t.co/VH1abf6iH6"
+              }
+            ]
+          }
+        },
+        "id": "1545869989323882496",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2123236097090027980",
+        "name": "Kalel Violência",
+        "pinned_tweet_id": "2120301291343626444",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1545869989323882496/1793841082",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2118149136117571585/hF75iEy-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 710,
+          "following_count": 499,
+          "like_count": 107885,
+          "listed_count": 3,
+          "media_count": 1934,
+          "tweet_count": 42440
+        },
+        "url": "",
+        "username": "babarusz",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

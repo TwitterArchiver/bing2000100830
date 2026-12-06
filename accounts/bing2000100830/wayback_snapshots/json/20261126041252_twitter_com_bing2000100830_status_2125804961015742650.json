@@ -1,0 +1,281 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1243590342911410176",
+    "conversation_id": "2125804961015742650",
+    "created_at": "2026-11-26T04:12:52.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-26T05:12:52.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125804961015742650"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1848456058391457792",
+          "start": 3,
+          "username": "reaviose"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "amandeep.ca/tco",
+          "end": 139,
+          "expanded_url": "http://amandeep.ca/tco",
+          "start": 125,
+          "status": 404,
+          "unwound_url": "http://amandeep.ca/tco",
+          "url": "https://t.co/A"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125804961015742650",
+    "lang": "pl",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 51
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125249003197473200",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @reaviose: Ja w wieku 12 lat kiedy moja rodzina obrażała osoby lgbt nie wiedząc, że wróg jest bliżej niż im się wydawało  https://t.co/A…"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 121920,
+        "height": 720,
+        "media_key": "13_2124879800984559616",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2124879800984559616/img/YzqowLSjuidXDAxC.jpg",
+        "public_metrics": {
+          "view_count": 258485
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2124879800984559616/vid/avc1/360x270/wWJffCGvn9uwy5xY.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2124879800984559616/vid/avc1/480x360/FCFKeldqLCL-qXn6.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2124879800984559616/vid/avc1/960x720/DBJ9Wx7maKfuws2q.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2124879800984559616/pl/Y_vrePILrvZ73ptO.m3u8?v=cfc"
+          }
+        ],
+        "width": 960
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1243590342911410176",
+        "conversation_id": "2125804961015742650",
+        "created_at": "2026-11-26T04:12:52.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T05:12:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125804961015742650"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1848456058391457792",
+              "start": 3,
+              "username": "reaviose"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "amandeep.ca/tco",
+              "end": 139,
+              "expanded_url": "http://amandeep.ca/tco",
+              "start": 125,
+              "status": 404,
+              "unwound_url": "http://amandeep.ca/tco",
+              "url": "https://t.co/A"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125804961015742650",
+        "lang": "pl",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 51
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125249003197473200",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @reaviose: Ja w wieku 12 lat kiedy moja rodzina obrażała osoby lgbt nie wiedząc, że wróg jest bliżej niż im się wydawało  https://t.co/A…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2124879800984559616"
+          ],
+          "media_source_tweet_id": [
+            "2124879844475392465"
+          ]
+        },
+        "author_id": "1848456058391457792",
+        "conversation_id": "2125249003197473200",
+        "created_at": "2026-11-24T15:23:42.000Z",
+        "display_text_range": [
+          0,
+          134
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T16:23:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125249003197473200"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/AeE6OlHB9P",
+              "end": 134,
+              "expanded_url": "https://x.com/fairytypelillie/status/2124879844475392465/video/1?a=UbjbvDbBSkR6Ap9eEMs&s=19",
+              "media_key": "13_2124879800984559616",
+              "start": 111,
+              "url": "https://t.co/AeE6OlHB9P"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125249003197473200",
+        "lang": "pl",
+        "media_metadata": [
+          {
+            "media_key": "13_2124879800984559616"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 12,
+          "impression_count": 2795,
+          "like_count": 403,
+          "quote_count": 2,
+          "reply_count": 1,
+          "retweet_count": 51
+        },
+        "reply_settings": "everyone",
+        "text": "Ja w wieku 12 lat kiedy moja rodzina obrażała osoby lgbt nie wiedząc, że wróg jest bliżej niż im się wydawało  https://t.co/AeE6OlHB9P"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-03-27T17:27:10.000Z",
+        "description": "世界还有很多值得我们逃避的东西",
+        "id": "1243590342911410176",
+        "is_identity_verified": false,
+        "location": "加利福尼亚",
+        "most_recent_tweet_id": "2125804961015742650",
+        "name": "饼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1243590342911410176/1762679177",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043756949473497088/uBMN18oS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1067,
+          "following_count": 1518,
+          "like_count": 78272,
+          "listed_count": 2,
+          "media_count": 136,
+          "tweet_count": 5592
+        },
+        "url": "",
+        "username": "bing2000100830",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-10-21T20:08:02.000Z",
+        "description": "czytam książki i fanfiki",
+        "id": "1848456058391457792",
+        "is_identity_verified": false,
+        "location": "she",
+        "most_recent_tweet_id": "2125667993879203909",
+        "name": "els ᥫ᭡ˊˎ-๋ ࣭ ⭑",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1848456058391457792/1781976811",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2123051271204601857/x5qrhs9p_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 180,
+          "following_count": 98,
+          "like_count": 34068,
+          "listed_count": 1,
+          "media_count": 520,
+          "tweet_count": 1882
+        },
+        "url": "",
+        "username": "reaviose",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,299 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2117365868598345728"
+      ],
+      "media_source_tweet_id": [
+        "2117365878077747691"
+      ]
+    },
+    "author_id": "1243590342911410176",
+    "conversation_id": "2117379775014826081",
+    "created_at": "2026-11-02T22:14:12.000Z",
+    "display_text_range": [
+      0,
+      39
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-02T23:14:12.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2117379775014826081"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1772058587134631937",
+          "start": 3,
+          "username": "meowjaaiii"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/BCtxVdL2JA",
+          "end": 39,
+          "expanded_url": "https://x.com/meowjaaiii/status/2117365878077747691/photo/1",
+          "media_key": "3_2117365868598345728",
+          "start": 16,
+          "url": "https://t.co/BCtxVdL2JA"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117379775014826081",
+    "lang": "zxx",
+    "media_metadata": [
+      {
+        "media_key": "3_2117365868598345728"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 48
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117365878077747691",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @meowjaaiii: https://t.co/BCtxVdL2JA"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1885,
+        "media_key": "3_2117365868598345728",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWJlCglXQAAUsWZ.jpg",
+        "width": 1388
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2117365868598345728"
+          ],
+          "media_source_tweet_id": [
+            "2117365878077747691"
+          ]
+        },
+        "author_id": "1243590342911410176",
+        "conversation_id": "2117379775014826081",
+        "created_at": "2026-11-02T22:14:12.000Z",
+        "display_text_range": [
+          0,
+          39
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-02T23:14:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117379775014826081"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1772058587134631937",
+              "start": 3,
+              "username": "meowjaaiii"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/BCtxVdL2JA",
+              "end": 39,
+              "expanded_url": "https://x.com/meowjaaiii/status/2117365878077747691/photo/1",
+              "media_key": "3_2117365868598345728",
+              "start": 16,
+              "url": "https://t.co/BCtxVdL2JA"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117379775014826081",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2117365868598345728"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 48
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117365878077747691",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @meowjaaiii: https://t.co/BCtxVdL2JA"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2117365868598345728"
+          ]
+        },
+        "author_id": "1772058587134631937",
+        "conversation_id": "2117365878077747691",
+        "created_at": "2026-11-02T21:18:58.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-02T22:18:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117365878077747691"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/BCtxVdL2JA",
+              "end": 23,
+              "expanded_url": "https://x.com/meowjaaiii/status/2117365878077747691/photo/1",
+              "media_key": "3_2117365868598345728",
+              "start": 0,
+              "url": "https://t.co/BCtxVdL2JA"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117365878077747691",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2117365868598345728"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 9,
+          "impression_count": 985,
+          "like_count": 167,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 48
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/BCtxVdL2JA"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-03-27T17:27:10.000Z",
+        "description": "世界还有很多值得我们逃避的东西。",
+        "id": "1243590342911410176",
+        "is_identity_verified": false,
+        "location": "可以躲起来的软软的地方",
+        "most_recent_tweet_id": "2117379775014826081",
+        "name": "饼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1243590342911410176/1762679177",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043756949473497088/uBMN18oS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1014,
+          "following_count": 1445,
+          "like_count": 72262,
+          "listed_count": 0,
+          "media_count": 131,
+          "tweet_count": 5001
+        },
+        "url": "",
+        "username": "bing2000100830",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-03-25T00:31:17.000Z",
+        "description": "estabilidad mental y plata son 2 cosas q no tengo\n#obstwt 🇺🇾",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 57,
+                "start": 50,
+                "tag": "obstwt"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "tiktok.com/@amecidio?_r=1…",
+                "end": 23,
+                "expanded_url": "https://www.tiktok.com/@amecidio?_r=1&_t=ZS-98VWo45Pa89",
+                "start": 0,
+                "url": "https://t.co/7PhwaNWHro"
+              }
+            ]
+          }
+        },
+        "id": "1772058587134631937",
+        "is_identity_verified": false,
+        "location": "momazos ame chan",
+        "most_recent_tweet_id": "2117369394175135793",
+        "name": "ame :3",
+        "pinned_tweet_id": "2058672775301083478",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1772058587134631937/1792034324",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2056108293173526528/n7HXLCjl_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3433,
+          "following_count": 365,
+          "like_count": 32670,
+          "listed_count": 5,
+          "media_count": 851,
+          "tweet_count": 18205
+        },
+        "url": "https://t.co/7PhwaNWHro",
+        "username": "meowjaaiii",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

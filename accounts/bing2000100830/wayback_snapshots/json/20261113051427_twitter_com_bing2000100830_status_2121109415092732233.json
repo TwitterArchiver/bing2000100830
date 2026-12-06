@@ -1,0 +1,461 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2121095074914222080"
+      ],
+      "media_source_tweet_id": [
+        "2121095079603372050"
+      ]
+    },
+    "author_id": "1243590342911410176",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+          "id": "1557696802391859201",
+          "name": "Entertainment & Leisure Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+          "id": "130",
+          "name": "Multimedia Franchise"
+        },
+        "entity": {
+          "id": "1232762440460275712",
+          "name": "No Matter How I Look at It, It's You Guys' Fault I'm Not Popular!"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1074757527995277313",
+          "name": "Entertainment franchises"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1232762440460275712",
+          "name": "No Matter How I Look at It, It's You Guys' Fault I'm Not Popular!"
+        }
+      }
+    ],
+    "conversation_id": "2121109415092732233",
+    "created_at": "2026-11-13T05:14:27.000Z",
+    "display_text_range": [
+      0,
+      64
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-13T06:14:27.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121109415092732233"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 40,
+          "start": 19,
+          "tag": "私がモテないのはどう考えてもお前らが悪い"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 11,
+          "id": "2054007230349918209",
+          "start": 3,
+          "username": "sx4cide"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/thisbodgnu",
+          "end": 64,
+          "expanded_url": "https://x.com/sx4cide/status/2121095079603372050/photo/1",
+          "media_key": "3_2121095074914222080",
+          "start": 41,
+          "url": "https://t.co/thisbodgnu"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121109415092732233",
+    "lang": "en",
+    "media_metadata": [
+      {
+        "media_key": "3_2121095074914222080"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 59
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121095079603372050",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @sx4cide: Shame\n#私がモテないのはどう考えてもお前らが悪い https://t.co/thisbodgnu"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1972,
+        "media_key": "3_2121095074914222080",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW-ku4sXwAA-o3T.jpg",
+        "width": 1294
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2121095074914222080"
+          ],
+          "media_source_tweet_id": [
+            "2121095079603372050"
+          ]
+        },
+        "author_id": "1243590342911410176",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+              "id": "130",
+              "name": "Multimedia Franchise"
+            },
+            "entity": {
+              "id": "1232762440460275712",
+              "name": "No Matter How I Look at It, It's You Guys' Fault I'm Not Popular!"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1074757527995277313",
+              "name": "Entertainment franchises"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1232762440460275712",
+              "name": "No Matter How I Look at It, It's You Guys' Fault I'm Not Popular!"
+            }
+          }
+        ],
+        "conversation_id": "2121109415092732233",
+        "created_at": "2026-11-13T05:14:27.000Z",
+        "display_text_range": [
+          0,
+          64
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T06:14:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121109415092732233"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 40,
+              "start": 19,
+              "tag": "私がモテないのはどう考えてもお前らが悪い"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2054007230349918209",
+              "start": 3,
+              "username": "sx4cide"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/thisbodgnu",
+              "end": 64,
+              "expanded_url": "https://x.com/sx4cide/status/2121095079603372050/photo/1",
+              "media_key": "3_2121095074914222080",
+              "start": 41,
+              "url": "https://t.co/thisbodgnu"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121109415092732233",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2121095074914222080"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 59
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121095079603372050",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @sx4cide: Shame\n#私がモテないのはどう考えてもお前らが悪い https://t.co/thisbodgnu"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2121095074914222080"
+          ]
+        },
+        "author_id": "2054007230349918209",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+              "id": "130",
+              "name": "Multimedia Franchise"
+            },
+            "entity": {
+              "id": "1232762440460275712",
+              "name": "No Matter How I Look at It, It's You Guys' Fault I'm Not Popular!"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1074757527995277313",
+              "name": "Entertainment franchises"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1232762440460275712",
+              "name": "No Matter How I Look at It, It's You Guys' Fault I'm Not Popular!"
+            }
+          }
+        ],
+        "conversation_id": "2121095079603372050",
+        "created_at": "2026-11-13T04:17:29.000Z",
+        "display_text_range": [
+          0,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T05:17:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121095079603372050"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 27,
+              "start": 6,
+              "tag": "私がモテないのはどう考えてもお前らが悪い"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/thisbodgnu",
+              "end": 51,
+              "expanded_url": "https://x.com/sx4cide/status/2121095079603372050/photo/1",
+              "media_key": "3_2121095074914222080",
+              "start": 28,
+              "url": "https://t.co/thisbodgnu"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121095079603372050",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2121095074914222080"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 70,
+          "impression_count": 2160,
+          "like_count": 520,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 59
+        },
+        "reply_settings": "everyone",
+        "text": "Shame\n#私がモテないのはどう考えてもお前らが悪い https://t.co/thisbodgnu"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-03-27T17:27:10.000Z",
+        "description": "世界还有很多值得我们逃避的东西。",
+        "id": "1243590342911410176",
+        "is_identity_verified": false,
+        "location": "可以躲起来的软软的地方",
+        "most_recent_tweet_id": "2121109415092732233",
+        "name": "饼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1243590342911410176/1762679177",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043756949473497088/uBMN18oS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1029,
+          "following_count": 1458,
+          "like_count": 74505,
+          "listed_count": 1,
+          "media_count": 132,
+          "tweet_count": 5247
+        },
+        "url": "",
+        "username": "bing2000100830",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T01:14:33.000Z",
+        "description": "🎧🌸 She/Her ꒰ა⚰︎໒꒱ |  . Priv : @sx4vival\nISFP Sx4 EFVL RLOEI | ৎ𝄢",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 39,
+                "start": 30,
+                "username": "sx4vival"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ririchans.straw.page",
+                "end": 23,
+                "expanded_url": "https://ririchans.straw.page",
+                "start": 0,
+                "url": "https://t.co/vLvb2fA5fN"
+              }
+            ]
+          }
+        },
+        "id": "2054007230349918209",
+        "is_identity_verified": false,
+        "location": "18",
+        "most_recent_tweet_id": "2121095079603372050",
+        "name": "꒰ . 🪽 。Riri ◟ `` ˖",
+        "pinned_tweet_id": "2120349636397277296",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054007230349918209/1794171786",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2120255746902233088/DaJ0ve-G_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3259,
+          "following_count": 254,
+          "like_count": 17996,
+          "listed_count": 12,
+          "media_count": 98,
+          "tweet_count": 847
+        },
+        "url": "https://t.co/vLvb2fA5fN",
+        "username": "sx4cide",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

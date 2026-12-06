@@ -1,0 +1,276 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2107885627429793792"
+      ],
+      "media_source_tweet_id": [
+        "2107885633398260075"
+      ]
+    },
+    "author_id": "1243590342911410176",
+    "conversation_id": "2108045218008408426",
+    "created_at": "2026-10-08T04:02:00.000Z",
+    "display_text_range": [
+      0,
+      52
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-08T05:02:00.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2108045218008408426"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "2063602699049025538",
+          "start": 3,
+          "username": "mvwymd"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/xm5CumQmX3",
+          "end": 52,
+          "expanded_url": "https://x.com/mvwymd/status/2107885633398260075/photo/1",
+          "media_key": "3_2107885627429793792",
+          "start": 29,
+          "url": "https://t.co/xm5CumQmX3"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2108045218008408426",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2107885627429793792"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 16
+    },
+    "referenced_tweets": [
+      {
+        "id": "2107885633398260075",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @mvwymd: 超絶最かわてんしちゃん 病み配信 https://t.co/xm5CumQmX3"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1905,
+        "media_key": "3_2107885627429793792",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUC2z2IasAAkYjA.jpg",
+        "width": 1518
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2107885627429793792"
+          ],
+          "media_source_tweet_id": [
+            "2107885633398260075"
+          ]
+        },
+        "author_id": "1243590342911410176",
+        "conversation_id": "2108045218008408426",
+        "created_at": "2026-10-08T04:02:00.000Z",
+        "display_text_range": [
+          0,
+          52
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-08T05:02:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2108045218008408426"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "2063602699049025538",
+              "start": 3,
+              "username": "mvwymd"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/xm5CumQmX3",
+              "end": 52,
+              "expanded_url": "https://x.com/mvwymd/status/2107885633398260075/photo/1",
+              "media_key": "3_2107885627429793792",
+              "start": 29,
+              "url": "https://t.co/xm5CumQmX3"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108045218008408426",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2107885627429793792"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 16
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107885633398260075",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @mvwymd: 超絶最かわてんしちゃん 病み配信 https://t.co/xm5CumQmX3"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2107885627429793792"
+          ]
+        },
+        "author_id": "2063602699049025538",
+        "conversation_id": "2107885633398260075",
+        "created_at": "2026-10-07T17:27:52.000Z",
+        "display_text_range": [
+          0,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-07T18:27:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2107885633398260075"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/xm5CumQmX3",
+              "end": 40,
+              "expanded_url": "https://x.com/mvwymd/status/2107885633398260075/photo/1",
+              "media_key": "3_2107885627429793792",
+              "start": 17,
+              "url": "https://t.co/xm5CumQmX3"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107885633398260075",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2107885627429793792"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 16,
+          "impression_count": 1189,
+          "like_count": 153,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 16
+        },
+        "reply_settings": "everyone",
+        "text": "超絶最かわてんしちゃん 病み配信 https://t.co/xm5CumQmX3"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-03-27T17:27:10.000Z",
+        "description": "世界还有很多值得我们逃避的东西。",
+        "id": "1243590342911410176",
+        "is_identity_verified": false,
+        "location": "可以躲起来的软软的地方",
+        "most_recent_tweet_id": "2108045218008408426",
+        "name": "饼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1243590342911410176/1762679177",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043756949473497088/uBMN18oS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1017,
+          "following_count": 1445,
+          "like_count": 68587,
+          "listed_count": 2,
+          "media_count": 130,
+          "tweet_count": 4586
+        },
+        "url": "",
+        "username": "bing2000100830",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-07T12:44:06.000Z",
+        "description": "（てぃra）♱ 女の子が君をドブから救ってくれるよ\n꙳✴︎*.oc, madoka☆magica, ngod\n絵描き様、繋がって",
+        "id": "2063602699049025538",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2107885633398260075",
+        "name": "みぃーみ",
+        "pinned_tweet_id": "2071172309214273907",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2063602699049025538/1785148170",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2107174418904764417/ea2MIF0Z_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 67,
+          "following_count": 20,
+          "like_count": 339,
+          "listed_count": 0,
+          "media_count": 58,
+          "tweet_count": 134
+        },
+        "url": "",
+        "username": "mvwymd",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

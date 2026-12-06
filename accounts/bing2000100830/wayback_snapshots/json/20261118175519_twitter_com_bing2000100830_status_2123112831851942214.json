@@ -1,0 +1,362 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2119851717709746176"
+      ],
+      "media_source_tweet_id": [
+        "2119851742863020355"
+      ]
+    },
+    "author_id": "1243590342911410176",
+    "conversation_id": "2123112831851942214",
+    "created_at": "2026-11-18T17:55:19.000Z",
+    "display_text_range": [
+      0,
+      107
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-18T18:55:19.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123112831851942214"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "1337902475609690113",
+          "start": 3,
+          "username": "killmyaffairs"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/nHqi0bk8L3",
+          "end": 107,
+          "expanded_url": "https://x.com/miyarah_/status/2119851742863020355/video/1",
+          "media_key": "13_2119851717709746176",
+          "start": 84,
+          "url": "https://t.co/nHqi0bk8L3"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123112831851942214",
+    "lang": "es",
+    "media_metadata": [
+      {
+        "media_key": "13_2119851717709746176"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1997
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122778860483662177",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @killmyaffairs: como se siente q tu amigo d internet t diga \"aca estoy para vos\" https://t.co/nHqi0bk8L3"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 7663,
+        "height": 620,
+        "media_key": "13_2119851717709746176",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2119851717709746176/img/oxeI3QBoK4oTd-9V.jpg",
+        "public_metrics": {
+          "view_count": 1517491
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2119851717709746176/vid/avc1/524x270/evmlv9JizQRF28aI.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2119851717709746176/vid/avc1/700x360/N4EnEIML0VgL2BHP.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2119851717709746176/vid/avc1/1206x620/mL47uYJSFO9_NcuI.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2119851717709746176/pl/Oiz4uGchNGmrNxYL.m3u8"
+          }
+        ],
+        "width": 1206
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2119851717709746176"
+          ],
+          "media_source_tweet_id": [
+            "2119851742863020355"
+          ]
+        },
+        "author_id": "1243590342911410176",
+        "conversation_id": "2123112831851942214",
+        "created_at": "2026-11-18T17:55:19.000Z",
+        "display_text_range": [
+          0,
+          107
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T18:55:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123112831851942214"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "1337902475609690113",
+              "start": 3,
+              "username": "killmyaffairs"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/nHqi0bk8L3",
+              "end": 107,
+              "expanded_url": "https://x.com/miyarah_/status/2119851742863020355/video/1",
+              "media_key": "13_2119851717709746176",
+              "start": 84,
+              "url": "https://t.co/nHqi0bk8L3"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123112831851942214",
+        "lang": "es",
+        "media_metadata": [
+          {
+            "media_key": "13_2119851717709746176"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1997
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122778860483662177",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @killmyaffairs: como se siente q tu amigo d internet t diga \"aca estoy para vos\" https://t.co/nHqi0bk8L3"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2119851717709746176"
+          ],
+          "media_source_tweet_id": [
+            "2119851742863020355"
+          ]
+        },
+        "author_id": "1337902475609690113",
+        "conversation_id": "2122778860483662177",
+        "created_at": "2026-11-17T19:48:14.000Z",
+        "display_text_range": [
+          0,
+          88
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T20:48:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122778860483662177"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/nHqi0bk8L3",
+              "end": 88,
+              "expanded_url": "https://x.com/miyarah_/status/2119851742863020355/video/1",
+              "media_key": "13_2119851717709746176",
+              "start": 65,
+              "url": "https://t.co/nHqi0bk8L3"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122778860483662177",
+        "lang": "es",
+        "media_metadata": [
+          {
+            "media_key": "13_2119851717709746176"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1087,
+          "impression_count": 167184,
+          "like_count": 17631,
+          "quote_count": 60,
+          "reply_count": 22,
+          "retweet_count": 1997
+        },
+        "reply_settings": "everyone",
+        "text": "como se siente q tu amigo d internet t diga \"aca estoy para vos\" https://t.co/nHqi0bk8L3"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2119851717709746176"
+          ]
+        },
+        "author_id": "1750468126972559360",
+        "conversation_id": "2119851742863020355",
+        "created_at": "2026-11-09T17:56:55.000Z",
+        "display_text_range": [
+          0,
+          73
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-09T18:56:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119851742863020355"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/BOGhwmRmEk",
+              "end": 97,
+              "expanded_url": "https://x.com/miyarah_/status/2119851742863020355/video/1",
+              "media_key": "13_2119851717709746176",
+              "start": 74,
+              "url": "https://t.co/BOGhwmRmEk"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119851742863020355",
+        "lang": "es",
+        "media_metadata": [
+          {
+            "media_key": "13_2119851717709746176"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 22960,
+          "impression_count": 2903878,
+          "like_count": 298608,
+          "quote_count": 1396,
+          "reply_count": 554,
+          "retweet_count": 48432
+        },
+        "reply_settings": "everyone",
+        "text": "como se siente estar triste y que tu amigo de internet venga a consolarte https://t.co/BOGhwmRmEk"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-03-27T17:27:10.000Z",
+        "description": "世界还有很多值得我们逃避的东西。",
+        "id": "1243590342911410176",
+        "is_identity_verified": false,
+        "location": "可以躲起来的软软的地方",
+        "most_recent_tweet_id": "2123112831851942214",
+        "name": "饼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1243590342911410176/1762679177",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043756949473497088/uBMN18oS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1046,
+          "following_count": 1482,
+          "like_count": 75613,
+          "listed_count": 1,
+          "media_count": 134,
+          "tweet_count": 5365
+        },
+        "url": "",
+        "username": "bing2000100830",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-12-12T23:29:54.000Z",
+        "description": "mi vida por el satosugu",
+        "id": "1337902475609690113",
+        "is_identity_verified": false,
+        "location": "she/her ",
+        "most_recent_tweet_id": "2122944322689470523",
+        "name": "karen novia d ale",
+        "pinned_tweet_id": "1819448945611100167",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1337902475609690113/1778556850",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109004723277709312/GKaM9-mZ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 30178,
+          "following_count": 14901,
+          "like_count": 48195,
+          "listed_count": 36,
+          "media_count": 8156,
+          "tweet_count": 282840
+        },
+        "url": "",
+        "username": "killmyaffairs",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

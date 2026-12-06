@@ -1,0 +1,203 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1243590342911410176",
+    "conversation_id": "2117907301487300657",
+    "created_at": "2026-11-04T09:10:24.000Z",
+    "display_text_range": [
+      0,
+      54
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-04T10:10:24.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2117907301487300657"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2044745659581177856",
+          "start": 3,
+          "username": "sounya_ann"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117907301487300657",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 567
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117617310404132890",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @sounya_ann: あのね、レズセックスって抜く対象じゃなくて涙を流しながら鑑賞するものだから。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1243590342911410176",
+        "conversation_id": "2117907301487300657",
+        "created_at": "2026-11-04T09:10:24.000Z",
+        "display_text_range": [
+          0,
+          54
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T10:10:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117907301487300657"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2044745659581177856",
+              "start": 3,
+              "username": "sounya_ann"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117907301487300657",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 567
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117617310404132890",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @sounya_ann: あのね、レズセックスって抜く対象じゃなくて涙を流しながら鑑賞するものだから。"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2044745659581177856",
+        "conversation_id": "2117617310404132890",
+        "created_at": "2026-11-03T13:58:04.000Z",
+        "display_text_range": [
+          0,
+          38
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-03T14:58:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117617310404132890"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2117617310404132890",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 363,
+          "impression_count": 141946,
+          "like_count": 7418,
+          "quote_count": 71,
+          "reply_count": 27,
+          "retweet_count": 567
+        },
+        "reply_settings": "everyone",
+        "text": "あのね、レズセックスって抜く対象じゃなくて涙を流しながら鑑賞するものだから。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-03-27T17:27:10.000Z",
+        "description": "世界还有很多值得我们逃避的东西。",
+        "id": "1243590342911410176",
+        "is_identity_verified": false,
+        "location": "可以躲起来的软软的地方",
+        "most_recent_tweet_id": "2117907301487300657",
+        "name": "饼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1243590342911410176/1762679177",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043756949473497088/uBMN18oS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1016,
+          "following_count": 1445,
+          "like_count": 72642,
+          "listed_count": 0,
+          "media_count": 131,
+          "tweet_count": 5073
+        },
+        "url": "",
+        "username": "bing2000100830",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-04-16T11:53:21.000Z",
+        "description": "趣味は女性声優バンドのライブに行くことです",
+        "id": "2044745659581177856",
+        "is_identity_verified": false,
+        "location": "りーう教強欲担当",
+        "most_recent_tweet_id": "2117902351986254272",
+        "name": "損",
+        "pinned_tweet_id": "2113585932763037982",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2044745659581177856/1792752077",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113986969206452224/rrLTyDcn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 191,
+          "following_count": 182,
+          "like_count": 600,
+          "listed_count": 2,
+          "media_count": 25,
+          "tweet_count": 403
+        },
+        "url": "",
+        "username": "sounya_ann",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,216 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1243590342911410176",
+    "conversation_id": "2117393459141316643",
+    "created_at": "2026-11-02T23:08:34.000Z",
+    "display_text_range": [
+      0,
+      49
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-03T00:08:34.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2117393459141316643"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 19,
+          "id": "2001776202672218112",
+          "start": 3,
+          "username": "lilpeepestavivo"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117393459141316643",
+    "lang": "pt",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 922
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117044447087063247",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @lilpeepestavivo: galera depressao ta vencendo"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1243590342911410176",
+        "conversation_id": "2117393459141316643",
+        "created_at": "2026-11-02T23:08:34.000Z",
+        "display_text_range": [
+          0,
+          49
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-03T00:08:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117393459141316643"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 19,
+              "id": "2001776202672218112",
+              "start": 3,
+              "username": "lilpeepestavivo"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117393459141316643",
+        "lang": "pt",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 922
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117044447087063247",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @lilpeepestavivo: galera depressao ta vencendo"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2001776202672218112",
+        "conversation_id": "2117044447087063247",
+        "created_at": "2026-11-02T00:01:43.000Z",
+        "display_text_range": [
+          0,
+          28
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-02T01:01:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117044447087063247"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2117044447087063247",
+        "lang": "pt",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 52,
+          "impression_count": 32593,
+          "like_count": 2703,
+          "quote_count": 27,
+          "reply_count": 16,
+          "retweet_count": 922
+        },
+        "reply_settings": "everyone",
+        "text": "galera depressao ta vencendo"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-03-27T17:27:10.000Z",
+        "description": "世界还有很多值得我们逃避的东西。",
+        "id": "1243590342911410176",
+        "is_identity_verified": false,
+        "location": "可以躲起来的软软的地方",
+        "most_recent_tweet_id": "2117393459141316643",
+        "name": "饼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1243590342911410176/1762679177",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043756949473497088/uBMN18oS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1014,
+          "following_count": 1446,
+          "like_count": 72292,
+          "listed_count": 0,
+          "media_count": 131,
+          "tweet_count": 5013
+        },
+        "url": "",
+        "username": "bing2000100830",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-12-18T22:07:01.000Z",
+        "description": "Java.lang.NullPointerException",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "instagram.com/pablozrrr",
+                "end": 23,
+                "expanded_url": "https://www.instagram.com/pablozrrr",
+                "start": 0,
+                "url": "https://t.co/rC7mahHPs0"
+              }
+            ]
+          }
+        },
+        "id": "2001776202672218112",
+        "is_identity_verified": false,
+        "location": "neetgirl enjoyer",
+        "most_recent_tweet_id": "2117393418875736507",
+        "name": "Ikigai",
+        "pinned_tweet_id": "2022089890008330513",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2001776202672218112/1780349941",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2112395117621366784/GYQa5Z59_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 558,
+          "following_count": 526,
+          "like_count": 10274,
+          "listed_count": 0,
+          "media_count": 401,
+          "tweet_count": 10457
+        },
+        "url": "https://t.co/rC7mahHPs0",
+        "username": "lilpeepestavivo",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

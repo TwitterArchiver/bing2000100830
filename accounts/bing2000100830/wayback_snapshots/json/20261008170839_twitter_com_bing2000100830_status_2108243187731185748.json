@@ -1,0 +1,216 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1243590342911410176",
+    "conversation_id": "2108243187731185748",
+    "created_at": "2026-10-08T17:08:39.000Z",
+    "display_text_range": [
+      0,
+      82
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-08T18:08:39.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2108243187731185748"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1907996985895870464",
+          "start": 3,
+          "username": "jisgjinie"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2108243187731185748",
+    "lang": "es",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 3014
+    },
+    "referenced_tweets": [
+      {
+        "id": "2107708102552310259",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @jisgjinie: Tal vez yo morí en noviembre de 2025 y todo esto es una alucinación"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1243590342911410176",
+        "conversation_id": "2108243187731185748",
+        "created_at": "2026-10-08T17:08:39.000Z",
+        "display_text_range": [
+          0,
+          82
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-08T18:08:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2108243187731185748"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1907996985895870464",
+              "start": 3,
+              "username": "jisgjinie"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108243187731185748",
+        "lang": "es",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 3014
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107708102552310259",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @jisgjinie: Tal vez yo morí en noviembre de 2025 y todo esto es una alucinación"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1907996985895870464",
+        "conversation_id": "2107708102552310259",
+        "created_at": "2026-10-07T05:42:25.000Z",
+        "display_text_range": [
+          0,
+          67
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-07T06:42:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2107708102552310259"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2107708102552310259",
+        "lang": "es",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 339,
+          "impression_count": 143671,
+          "like_count": 9265,
+          "quote_count": 371,
+          "reply_count": 25,
+          "retweet_count": 3014
+        },
+        "reply_settings": "everyone",
+        "text": "Tal vez yo morí en noviembre de 2025 y todo esto es una alucinación"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-03-27T17:27:10.000Z",
+        "description": "世界还有很多值得我们逃避的东西。",
+        "id": "1243590342911410176",
+        "is_identity_verified": false,
+        "location": "可以躲起来的软软的地方",
+        "most_recent_tweet_id": "2108243187731185748",
+        "name": "饼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1243590342911410176/1762679177",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043756949473497088/uBMN18oS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1019,
+          "following_count": 1443,
+          "like_count": 68758,
+          "listed_count": 2,
+          "media_count": 130,
+          "tweet_count": 4606
+        },
+        "url": "",
+        "username": "bing2000100830",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-04-04T03:22:08.000Z",
+        "description": "me  +  hyunsung  =  ❤︎",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ot8.co",
+                "end": 23,
+                "expanded_url": "http://ot8.co",
+                "start": 0,
+                "url": "https://t.co/XRg2YHByuB"
+              }
+            ]
+          }
+        },
+        "id": "1907996985895870464",
+        "is_identity_verified": false,
+        "location": "hyunsung ville | him ",
+        "most_recent_tweet_id": "2108094866177609944",
+        "name": "nick ₊ﾟ୭",
+        "pinned_tweet_id": "2040946892469604614",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1907996985895870464/1791419363",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2107992381433733120/O4nM0TYY_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1619,
+          "following_count": 990,
+          "like_count": 25897,
+          "listed_count": 21,
+          "media_count": 683,
+          "tweet_count": 16650
+        },
+        "url": "https://t.co/XRg2YHByuB",
+        "username": "jisgjinie",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

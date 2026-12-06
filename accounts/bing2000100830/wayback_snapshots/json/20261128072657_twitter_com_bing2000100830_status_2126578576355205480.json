@@ -1,0 +1,331 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2053756092812083200"
+      ],
+      "media_source_tweet_id": [
+        "2053756096117195083"
+      ]
+    },
+    "author_id": "1243590342911410176",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Top level interests and hobbies groupings, like Food or Travel",
+          "id": "65",
+          "name": "Interests and Hobbies Vertical"
+        },
+        "entity": {
+          "description": "Wellness & Health",
+          "id": "903303816698671104",
+          "name": "Wellness and health"
+        }
+      }
+    ],
+    "conversation_id": "2126578576355205480",
+    "created_at": "2026-11-28T07:26:57.000Z",
+    "display_text_range": [
+      0,
+      103
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-28T08:26:57.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126578576355205480"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2029908828125548546",
+          "start": 3,
+          "username": "expcat1010"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/fDyU5jkUIM",
+          "end": 103,
+          "expanded_url": "https://x.com/bui_tu46916/status/2053756096117195083/photo/1",
+          "media_key": "3_2053756092812083200",
+          "start": 80,
+          "url": "https://t.co/fDyU5jkUIM"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126578576355205480",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2053756092812083200"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 6
+    },
+    "referenced_tweets": [
+      {
+        "id": "2053756096117195083",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @expcat1010: oder三千,药师八百。\n23年旧OD wiki时期形容o圈势力庞大，青少年身心健康不容忽视，但在老广进度看来终究是蚍蜉撼树。 https://t.co/fDyU5jkUIM"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1672,
+        "media_key": "3_2053756092812083200",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HIBoSP9bwAAXiU9.jpg",
+        "width": 941
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2053756092812083200"
+          ],
+          "media_source_tweet_id": [
+            "2053756096117195083"
+          ]
+        },
+        "author_id": "1243590342911410176",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "description": "Wellness & Health",
+              "id": "903303816698671104",
+              "name": "Wellness and health"
+            }
+          }
+        ],
+        "conversation_id": "2126578576355205480",
+        "created_at": "2026-11-28T07:26:57.000Z",
+        "display_text_range": [
+          0,
+          103
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T08:26:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126578576355205480"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2029908828125548546",
+              "start": 3,
+              "username": "expcat1010"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/fDyU5jkUIM",
+              "end": 103,
+              "expanded_url": "https://x.com/bui_tu46916/status/2053756096117195083/photo/1",
+              "media_key": "3_2053756092812083200",
+              "start": 80,
+              "url": "https://t.co/fDyU5jkUIM"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126578576355205480",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2053756092812083200"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 6
+        },
+        "referenced_tweets": [
+          {
+            "id": "2053756096117195083",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @expcat1010: oder三千,药师八百。\n23年旧OD wiki时期形容o圈势力庞大，青少年身心健康不容忽视，但在老广进度看来终究是蚍蜉撼树。 https://t.co/fDyU5jkUIM"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2053756092812083200"
+          ]
+        },
+        "author_id": "2029908828125548546",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "description": "Wellness & Health",
+              "id": "903303816698671104",
+              "name": "Wellness and health"
+            }
+          }
+        ],
+        "conversation_id": "2053756096117195083",
+        "created_at": "2026-05-11T08:36:24.000Z",
+        "display_text_range": [
+          0,
+          63
+        ],
+        "edit_controls": {
+          "editable_until": "2026-05-11T09:36:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2053756096117195083"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/fDyU5jkUIM",
+              "end": 87,
+              "expanded_url": "https://x.com/bui_tu46916/status/2053756096117195083/photo/1",
+              "media_key": "3_2053756092812083200",
+              "start": 64,
+              "url": "https://t.co/fDyU5jkUIM"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2053756096117195083",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2053756092812083200"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 4,
+          "impression_count": 7698,
+          "like_count": 96,
+          "quote_count": 3,
+          "reply_count": 10,
+          "retweet_count": 6
+        },
+        "reply_settings": "everyone",
+        "text": "oder三千,药师八百。\n23年旧OD wiki时期形容o圈势力庞大，青少年身心健康不容忽视，但在老广进度看来终究是蚍蜉撼树。 https://t.co/fDyU5jkUIM"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-03-27T17:27:10.000Z",
+        "description": "世界还有很多值得我们逃避的东西",
+        "id": "1243590342911410176",
+        "is_identity_verified": false,
+        "location": "Northeast Asisa",
+        "most_recent_tweet_id": "2126578576355205480",
+        "name": "饼",
+        "pinned_tweet_id": "2126034069511442610",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1243590342911410176/1762679177",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043756949473497088/uBMN18oS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1103,
+          "following_count": 1556,
+          "like_count": 79885,
+          "listed_count": 2,
+          "media_count": 138,
+          "tweet_count": 5735
+        },
+        "url": "",
+        "username": "bing2000100830",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-03-06T13:16:07.000Z",
+        "description": "OD警告⚠|情绪阴晴不定|看情况回fo\n有时产出视频 妈妈 @yelai431420\n不合格产品",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 42,
+                "start": 30,
+                "username": "yelai431420"
+              }
+            ]
+          }
+        },
+        "id": "2029908828125548546",
+        "is_identity_verified": false,
+        "location": "硫磺岛",
+        "most_recent_tweet_id": "2126555155336507430",
+        "name": "Exp cat",
+        "pinned_tweet_id": "2100942513586794811",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2029908828125548546/1789611876",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2078736394483294208/1-oskrGy_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 587,
+          "following_count": 447,
+          "like_count": 717,
+          "listed_count": 3,
+          "media_count": 89,
+          "tweet_count": 1770
+        },
+        "url": "",
+        "username": "expcat1010",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
